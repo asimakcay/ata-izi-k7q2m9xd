@@ -1,0 +1,221 @@
+{
+ "id": "cankurtaran-yuzme-egitmeni",
+ "ad": "Cankurtaran ve Yüzme Eğitmeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "cankurtaran",
+  "yuzme hocasi",
+  "yuzme antrenoru"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "spor-hareket"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
+ "gunlukIsler": [
+  "Su güvenliğini izler",
+  "Acil durumda kurtarma yapar",
+  "Yüzme dersleri verir"
+ ],
+ "calismaKosullari": [
+  "Sürekli dikkatli olmak gerekir",
+  "Yaz aylarında iş yoğunlaşır"
+ ],
+ "rotaIdleri": [
+  "cankurtaran-yuzme-egitmeni-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "spor-hareket",
+   "ad": "Spor ve Hareket"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sporda-performans",
+  "ad": "Spor"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "cankurtaran-yuzme-egitmeni-rota-1",
+   "meslekId": "cankurtaran-yuzme-egitmeni",
+   "ad": "Lise → Ön lisans (Cankurtaranlık)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Spor Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Spor liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "spor-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Cankurtaranlık ya da Su Sporları (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla)",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [
+    "Ayrıca gerekebilir: Cankurtaran ve eğitmen belgeleri"
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yüzme becerisi",
+  "Dikkat",
+  "Sorumluluk",
+  "Hızlı karar verme",
+  "İlk yardım"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Cankurtaran ve Yüzme Eğitmeni: Ne İş Yapar?",
+   "description": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
+   "og:title": "Cankurtaran ve Yüzme Eğitmeni: Ne İş Yapar?",
+   "og:description": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Cankurtaran ve Yüzme Eğitmeni nedir?",
+    "satirlar": [
+     "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
+     "Alan",
+     "Spor",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Cankurtaranlık)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Spor Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Su güvenliğini izler",
+     "Acil durumda kurtarma yapar",
+     "Yüzme dersleri verir",
+     "Çalışma koşulları",
+     "Sürekli dikkatli olmak gerekir",
+     "Yaz aylarında iş yoğunlaşır",
+     "Gereken beceriler",
+     "Yüzme becerisi, Dikkat, Sorumluluk, Hızlı karar verme, İlk yardım"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Cankurtaranlık)"
+    ]
+   },
+   {
+    "baslik": "Cankurtaran ve Yüzme Eğitmeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Cankurtaran ve Yüzme Eğitmeni ne iş yapar?",
+     "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir. Başlıca işleri: su güvenliğini izler; acil durumda kurtarma yapar; yüzme dersleri verir.",
+     "Cankurtaran ve Yüzme Eğitmeni nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Spor Lisesi (4 yıl) → Cankurtaranlık ya da Su Sporları (ön lisans) (2 yıl).",
+     "Cankurtaran ve Yüzme Eğitmeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Spor Lisesi.",
+     "Cankurtaran ve Yüzme Eğitmeni için hangi beceriler gerekir?",
+     "Yüzme becerisi, Dikkat, Sorumluluk, Hızlı karar verme, İlk yardım."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Cankurtaran ve Yüzme Eğitmeni ne iş yapar?",
+    "cevap": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir. Başlıca işleri: su güvenliğini izler; acil durumda kurtarma yapar; yüzme dersleri verir."
+   },
+   {
+    "soru": "Cankurtaran ve Yüzme Eğitmeni nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Spor Lisesi (4 yıl) → Cankurtaranlık ya da Su Sporları (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Cankurtaran ve Yüzme Eğitmeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Spor Lisesi."
+   },
+   {
+    "soru": "Cankurtaran ve Yüzme Eğitmeni için hangi beceriler gerekir?",
+    "cevap": "Yüzme becerisi, Dikkat, Sorumluluk, Hızlı karar verme, İlk yardım."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Cankurtaran ve Yüzme Eğitmeni",
+   "description": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
+   "responsibilities": "Su güvenliğini izler; Acil durumda kurtarma yapar; Yüzme dersleri verir",
+   "skills": "Yüzme becerisi, Dikkat, Sorumluluk, Hızlı karar verme, İlk yardım"
+  },
+  "ilgili_meslekler": {
+   "Spor alanındaki diğer meslekler": [
+    "futbolcu",
+    "antrenor",
+    "basketbolcu",
+    "voleybolcu",
+    "tenisci",
+    "atlet"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "yuzucu",
+    "arama-kurtarma-gorevlisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Havuzlar",
+   "Plajlar ve oteller",
+   "Yüzme okulları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Su güvenliğini izler"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Acil durumda kurtarma yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Yüzme dersleri verir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Spor",
+  "ad": "Cankurtaran ve Yüzme Eğitmeni",
+  "kisa": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "profesyonel-sofor",
+ "ad": "Profesyonel Şoför (Otobüs, Kamyon, Taksi)",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "sofor",
+  "otobus soforu",
+  "kamyon soforu",
+  "taksici"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "ulasim-havacilik-uzay"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
+ "gunlukIsler": [
+  "Aracı güvenle kullanır",
+  "Rota ve zamanı planlar",
+  "Araç bakımı ve evrak kontrolü yapar"
+ ],
+ "calismaKosullari": [
+  "Uzun saatler direksiyon başında oturulur",
+  "Gece ve hafta sonu çalışmak yaygındır"
+ ],
+ "rotaIdleri": [
+  "profesyonel-sofor-rota-1",
+  "profesyonel-sofor-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "ulasim-havacilik-uzay",
+   "ad": "Ulaşım, Havacılık ve Uzay"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ulasim-denizcilik",
+  "ad": "Ulaşım ve denizcilik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "profesyonel-sofor-rota-1",
+   "meslekId": "profesyonel-sofor",
+   "ad": "Lise (Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı))",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Bu meslek lise düzeyinde mesleki eğitimle öğrenilebilir.",
+   "uyarilar": [
+    "Ticari araç kullanmak için yaşa uygun sürücü belgesi ve SRC belgesi gerekir; bunlar 18 yaşından sonra alınır."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "profesyonel-sofor-rota-2",
+   "meslekId": "profesyonel-sofor",
+   "ad": "MESEM (usta-çırak)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "mesleki-egitim-merkezi",
+     "programAdi": "Mesleki Eğitim Merkezi (MESEM)",
+     "sureYil": 4,
+     "girisKosulu": "Ortaokul mezuniyeti ve bir işletmeyle çıraklık sözleşmesi",
+     "kazanilanUnvanBelge": "Kalfalık ve ustalık belgesi (fark dersleriyle lise diploması da alınabilir)",
+     "liseTuruIdleri": [
+      "mesem"
+     ]
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "Haftanın büyük bölümü işletmede çalışarak ve ücret alarak meslek öğrenilir.",
+   "uyarilar": [
+    "Ticari araç kullanmak için yaşa uygun sürücü belgesi ve SRC belgesi gerekir; bunlar 18 yaşından sonra alınır."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dikkat",
+  "Sorumluluk",
+  "Sakinlik",
+  "Yön bulma",
+  "Dayanıklılık"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Profesyonel Şoför (Otobüs, Kamyon, Taksi): Ne İş Yapar?",
+   "description": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
+   "og:title": "Profesyonel Şoför (Otobüs, Kamyon, Taksi): Ne İş Yapar?",
+   "og:description": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) nedir?",
+    "satirlar": [
+     "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
+     "Alan",
+     "Ulaşım ve denizcilik",
+     "Eğitim yolu",
+     "Lise (Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı))",
+     "Toplam",
+     "4",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Aracı güvenle kullanır",
+     "Rota ve zamanı planlar",
+     "Araç bakımı ve evrak kontrolü yapar",
+     "Çalışma koşulları",
+     "Uzun saatler direksiyon başında oturulur",
+     "Gece ve hafta sonu çalışmak yaygındır",
+     "Gereken beceriler",
+     "Dikkat, Sorumluluk, Sakinlik, Yön bulma, Dayanıklılık"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise (Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı))",
+     "MESEM (usta-çırak)"
+    ]
+   },
+   {
+    "baslik": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) hakkında sık sorulan sorular",
+    "satirlar": [
+     "Profesyonel Şoför (Otobüs, Kamyon, Taksi) ne iş yapar?",
+     "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır. Başlıca işleri: aracı güvenle kullanır; rota ve zamanı planlar; araç bakımı ve evrak kontrolü yapar.",
+     "Profesyonel Şoför (Otobüs, Kamyon, Taksi) nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı) (4 yıl).",
+     "Profesyonel Şoför (Otobüs, Kamyon, Taksi) olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM).",
+     "Profesyonel Şoför (Otobüs, Kamyon, Taksi) için hangi beceriler gerekir?",
+     "Dikkat, Sorumluluk, Sakinlik, Yön bulma, Dayanıklılık."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) ne iş yapar?",
+    "cevap": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır. Başlıca işleri: aracı güvenle kullanır; rota ve zamanı planlar; araç bakımı ve evrak kontrolü yapar."
+   },
+   {
+    "soru": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Motorlu Araçlar Teknolojisi alanı) (4 yıl)."
+   },
+   {
+    "soru": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)."
+   },
+   {
+    "soru": "Profesyonel Şoför (Otobüs, Kamyon, Taksi) için hangi beceriler gerekir?",
+    "cevap": "Dikkat, Sorumluluk, Sakinlik, Yön bulma, Dayanıklılık."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Profesyonel Şoför (Otobüs, Kamyon, Taksi)",
+   "description": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
+   "responsibilities": "Aracı güvenle kullanır; Rota ve zamanı planlar; Araç bakımı ve evrak kontrolü yapar",
+   "skills": "Dikkat, Sorumluluk, Sakinlik, Yön bulma, Dayanıklılık"
+  },
+  "ilgili_meslekler": {
+   "Ulaşım ve denizcilik alanındaki diğer meslekler": [
+    "gemi-kaptani",
+    "denizci",
+    "makinist",
+    "kurye",
+    "dalgic",
+    "gemi-makineleri-isletme-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "otobus-soforu",
+    "tir-soforu",
+    "taksi-soforu"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Ulaşım ve lojistik firmaları",
+   "Belediyeler",
+   "Taksi işletmeleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Aracı güvenle kullanır"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Rota ve zamanı planlar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Araç bakımı ve evrak kontrolü yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Ulaşım ve denizcilik",
+  "ad": "Profesyonel Şoför (Otobüs, Kamyon, Taksi)",
+  "kisa": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır."
+ }
+}

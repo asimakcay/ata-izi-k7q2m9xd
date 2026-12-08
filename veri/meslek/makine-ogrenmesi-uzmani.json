@@ -1,0 +1,216 @@
+{
+ "id": "makine-ogrenmesi-uzmani",
+ "ad": "Makine Öğrenmesi Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "makine ogrenmesi muhendisi",
+  "ml muhendisi"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
+ "gunlukIsler": [
+  "Eğitim verisi hazırlar",
+  "Öğrenme modelleri kurar ve geliştirir",
+  "Sonuçları ölçüp iyileştirir"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında veri ve modellerle çalışılır"
+ ],
+ "rotaIdleri": [
+  "makine-ogrenmesi-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "soyut-cozumleme",
+  "ad": "Bilgisayar ve teknoloji"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "makine-ogrenmesi-uzmani-rota-1",
+   "meslekId": "makine-ogrenmesi-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Bilgisayar ya da Yapay Zekâ ya da Matematik ya da İstatistik (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Makine Öğrenmesi Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Matematik",
+  "Programlama",
+  "Analiz",
+  "Sabır",
+  "Problem çözme"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Makine Öğrenmesi Uzmanı: Ne İş Yapar?",
+   "description": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
+   "og:title": "Makine Öğrenmesi Uzmanı: Ne İş Yapar?",
+   "og:description": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Makine Öğrenmesi Uzmanı nedir?",
+    "satirlar": [
+     "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
+     "Alan",
+     "Bilgisayar ve teknoloji",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Eğitim verisi hazırlar",
+     "Öğrenme modelleri kurar ve geliştirir",
+     "Sonuçları ölçüp iyileştirir",
+     "Çalışma koşulları",
+     "Bilgisayar başında veri ve modellerle çalışılır",
+     "Gereken beceriler",
+     "Matematik, Programlama, Analiz, Sabır, Problem çözme"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Makine Öğrenmesi Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Makine Öğrenmesi Uzmanı ne iş yapar?",
+     "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar. Başlıca işleri: eğitim verisi hazırlar; öğrenme modelleri kurar ve geliştirir; sonuçları ölçüp iyileştirir.",
+     "Makine Öğrenmesi Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Bilgisayar ya da Yapay Zekâ ya da Matematik ya da İstatistik (lisans) (4 yıl).",
+     "Makine Öğrenmesi Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi.",
+     "Makine Öğrenmesi Uzmanı için hangi beceriler gerekir?",
+     "Matematik, Programlama, Analiz, Sabır, Problem çözme."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Makine Öğrenmesi Uzmanı ne iş yapar?",
+    "cevap": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar. Başlıca işleri: eğitim verisi hazırlar; öğrenme modelleri kurar ve geliştirir; sonuçları ölçüp iyileştirir."
+   },
+   {
+    "soru": "Makine Öğrenmesi Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Bilgisayar ya da Yapay Zekâ ya da Matematik ya da İstatistik (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Makine Öğrenmesi Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi."
+   },
+   {
+    "soru": "Makine Öğrenmesi Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Matematik, Programlama, Analiz, Sabır, Problem çözme."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Makine Öğrenmesi Uzmanı",
+   "description": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
+   "responsibilities": "Eğitim verisi hazırlar; Öğrenme modelleri kurar ve geliştirir; Sonuçları ölçüp iyileştirir",
+   "skills": "Matematik, Programlama, Analiz, Sabır, Problem çözme"
+  },
+  "ilgili_meslekler": {
+   "Bilgisayar ve teknoloji alanındaki diğer meslekler": [
+    "yazilim-gelistirici",
+    "bilgisayar-muhendisi",
+    "bilgisayar-teknik-servis",
+    "siber-guvenlik-uzmani",
+    "robotik-muhendisi",
+    "forward-deployed-engineer"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "yapay-zeka-uzmani",
+    "veri-bilimci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Teknoloji şirketleri",
+   "Bankalar ve büyük şirketlerin veri ekipleri",
+   "Üniversiteler"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Eğitim verisi hazırlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Öğrenme modelleri kurar ve geliştirir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Sonuçları ölçüp iyileştirir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Bilgisayar ve teknoloji",
+  "ad": "Makine Öğrenmesi Uzmanı",
+  "kisa": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar."
+ }
+}

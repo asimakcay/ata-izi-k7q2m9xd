@@ -1,0 +1,261 @@
+{
+ "id": "restoran-kafe-isletmecisi",
+ "ad": "Restoran ve Kafe İşletmecisi",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "restoran sahibi",
+  "kafe sahibi"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "turizm-misafir-hizmetleri",
+  "is-ticaret-girisimcilik",
+  "gida-mutfak"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
+ "gunlukIsler": [
+  "Menü ve fiyatları belirler",
+  "Personel ve stok yönetimi yapar",
+  "Müşteri deneyimini iyileştirir"
+ ],
+ "calismaKosullari": [
+  "Akşam ve hafta sonları yoğun çalışılır",
+  "İşletmenin maddi riskini taşımak gerekir"
+ ],
+ "rotaIdleri": [
+  "restoran-kafe-isletmecisi-rota-1",
+  "restoran-kafe-isletmecisi-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "turizm-misafir-hizmetleri",
+   "ad": "Turizm ve Misafir Hizmetleri"
+  },
+  {
+   "id": "is-ticaret-girisimcilik",
+   "ad": "İş, Ticaret ve Girişimcilik"
+  },
+  {
+   "id": "gida-mutfak",
+   "ad": "Gıda ve Mutfak"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ticaret-girisim",
+  "ad": "Ticaret, işletme ve girişimcilik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "restoran-kafe-isletmecisi-rota-1",
+   "meslekId": "restoran-kafe-isletmecisi",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Gastronomi ve Mutfak Sanatları ya da Turizm İşletmeciliği ya da İşletme (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Restoran ve Kafe İşletmecisi olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "restoran-kafe-isletmecisi-rota-2",
+   "meslekId": "restoran-kafe-isletmecisi",
+   "ad": "Lise → Ön lisans (Yiyecek İçecek İşletmeciliği)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Yiyecek İçecek Hizmetleri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Yiyecek İçecek İşletmeciliği (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Liderlik",
+  "Organizasyon",
+  "İletişim",
+  "Planlama",
+  "Müşteri ilişkileri"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Restoran ve Kafe İşletmecisi: Ne İş Yapar?",
+   "description": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
+   "og:title": "Restoran ve Kafe İşletmecisi: Ne İş Yapar?",
+   "og:description": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Restoran ve Kafe İşletmecisi nedir?",
+    "satirlar": [
+     "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
+     "Alan",
+     "Ticaret, işletme ve girişimcilik",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Menü ve fiyatları belirler",
+     "Personel ve stok yönetimi yapar",
+     "Müşteri deneyimini iyileştirir",
+     "Çalışma koşulları",
+     "Akşam ve hafta sonları yoğun çalışılır",
+     "İşletmenin maddi riskini taşımak gerekir",
+     "Gereken beceriler",
+     "Liderlik, Organizasyon, İletişim, Planlama, Müşteri ilişkileri"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Yiyecek İçecek İşletmeciliği)"
+    ]
+   },
+   {
+    "baslik": "Restoran ve Kafe İşletmecisi hakkında sık sorulan sorular",
+    "satirlar": [
+     "Restoran ve Kafe İşletmecisi ne iş yapar?",
+     "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir. Başlıca işleri: menü ve fiyatları belirler; personel ve stok yönetimi yapar; müşteri deneyimini iyileştirir.",
+     "Restoran ve Kafe İşletmecisi nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Gastronomi ve Mutfak Sanatları ya da Turizm İşletmeciliği ya da İşletme (lisans) (4 yıl).",
+     "Restoran ve Kafe İşletmecisi olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Restoran ve Kafe İşletmecisi için hangi beceriler gerekir?",
+     "Liderlik, Organizasyon, İletişim, Planlama, Müşteri ilişkileri."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Restoran ve Kafe İşletmecisi ne iş yapar?",
+    "cevap": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir. Başlıca işleri: menü ve fiyatları belirler; personel ve stok yönetimi yapar; müşteri deneyimini iyileştirir."
+   },
+   {
+    "soru": "Restoran ve Kafe İşletmecisi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Gastronomi ve Mutfak Sanatları ya da Turizm İşletmeciliği ya da İşletme (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Restoran ve Kafe İşletmecisi olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Restoran ve Kafe İşletmecisi için hangi beceriler gerekir?",
+    "cevap": "Liderlik, Organizasyon, İletişim, Planlama, Müşteri ilişkileri."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Restoran ve Kafe İşletmecisi",
+   "description": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
+   "responsibilities": "Menü ve fiyatları belirler; Personel ve stok yönetimi yapar; Müşteri deneyimini iyileştirir",
+   "skills": "Liderlik, Organizasyon, İletişim, Planlama, Müşteri ilişkileri"
+  },
+  "ilgili_meslekler": {
+   "Ticaret, işletme ve girişimcilik alanındaki diğer meslekler": [
+    "girisimci",
+    "esnaf",
+    "e-ticaret-isletmecisi",
+    "emlak-danismani",
+    "satis-danismani",
+    "reklamci"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "restoran-isletmecisi",
+    "kafe-isletmecisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Restoranlar ve kafeler"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Menü ve fiyatları belirler"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Personel ve stok yönetimi yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Müşteri deneyimini iyileştirir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Ticaret, işletme ve girişimcilik",
+  "ad": "Restoran ve Kafe İşletmecisi",
+  "kisa": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir."
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "dijital-saglik-uzmani",
+ "ad": "Dijital Sağlık Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "saglik teknolojileri uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "saglik-bakim",
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
+ "gunlukIsler": [
+  "Sağlık uygulamalarının tasarımına katkı sağlar",
+  "Hasta verilerinin güvenli kullanımını izler",
+  "Doktor ve yazılımcılar arasında köprü kurar"
+ ],
+ "calismaKosullari": [
+  "Çoğunlukla bilgisayar başında, sağlık çalışanları ve yazılımcılarla birlikte çalışılır"
+ ],
+ "rotaIdleri": [
+  "dijital-saglik-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  },
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "dijital-saglik-uzmani-rota-1",
+   "meslekId": "dijital-saglik-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Sağlık Bilgi Sistemleri ya da Biyomedikal Mühendisliği ya da Sağlık Yönetimi (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Dijital Sağlık Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dijital okuryazarlık",
+  "Analiz",
+  "İletişim",
+  "Problem çözme",
+  "Etik duyarlılık"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Dijital Sağlık Uzmanı: Ne İş Yapar?",
+   "description": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
+   "og:title": "Dijital Sağlık Uzmanı: Ne İş Yapar?",
+   "og:description": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Dijital Sağlık Uzmanı nedir?",
+    "satirlar": [
+     "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
+     "Alan",
+     "Sağlık",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Sağlık uygulamalarının tasarımına katkı sağlar",
+     "Hasta verilerinin güvenli kullanımını izler",
+     "Doktor ve yazılımcılar arasında köprü kurar",
+     "Çalışma koşulları",
+     "Çoğunlukla bilgisayar başında, sağlık çalışanları ve yazılımcılarla birlikte çalışılır",
+     "Gereken beceriler",
+     "Dijital okuryazarlık, Analiz, İletişim, Problem çözme, Etik duyarlılık"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Dijital Sağlık Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Dijital Sağlık Uzmanı ne iş yapar?",
+     "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir. Başlıca işleri: sağlık uygulamalarının tasarımına katkı sağlar; hasta verilerinin güvenli kullanımını izler; doktor ve yazılımcılar arasında köprü kurar.",
+     "Dijital Sağlık Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Sağlık Bilgi Sistemleri ya da Biyomedikal Mühendisliği ya da Sağlık Yönetimi (lisans) (4 yıl).",
+     "Dijital Sağlık Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Dijital Sağlık Uzmanı için hangi beceriler gerekir?",
+     "Dijital okuryazarlık, Analiz, İletişim, Problem çözme, Etik duyarlılık."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Dijital Sağlık Uzmanı ne iş yapar?",
+    "cevap": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir. Başlıca işleri: sağlık uygulamalarının tasarımına katkı sağlar; hasta verilerinin güvenli kullanımını izler; doktor ve yazılımcılar arasında köprü kurar."
+   },
+   {
+    "soru": "Dijital Sağlık Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Sağlık Bilgi Sistemleri ya da Biyomedikal Mühendisliği ya da Sağlık Yönetimi (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Dijital Sağlık Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Dijital Sağlık Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Dijital okuryazarlık, Analiz, İletişim, Problem çözme, Etik duyarlılık."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Dijital Sağlık Uzmanı",
+   "description": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
+   "responsibilities": "Sağlık uygulamalarının tasarımına katkı sağlar; Hasta verilerinin güvenli kullanımını izler; Doktor ve yazılımcılar arasında köprü kurar",
+   "skills": "Dijital okuryazarlık, Analiz, İletişim, Problem çözme, Etik duyarlılık"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "doktor",
+    "eczaci",
+    "hemsire",
+    "dis-hekimi",
+    "diyetisyen",
+    "fizyoterapist"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "saglik-bilgi-sistemleri-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastaneler",
+   "Sağlık teknolojisi şirketleri",
+   "Kamu sağlık kurumları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Sağlık uygulamalarının tasarımına katkı sağlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Hasta verilerinin güvenli kullanımını izler"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Doktor ve yazılımcılar arasında köprü kurar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Sağlık",
+  "ad": "Dijital Sağlık Uzmanı",
+  "kisa": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir."
+ }
+}

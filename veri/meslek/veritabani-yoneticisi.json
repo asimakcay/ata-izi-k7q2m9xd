@@ -1,0 +1,252 @@
+{
+ "id": "veritabani-yoneticisi",
+ "ad": "Veritabanı Yöneticisi",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "veri tabani yoneticisi",
+  "dba"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
+ "gunlukIsler": [
+  "Veritabanlarını kurar ve düzenler",
+  "Yedekleme ve güvenlik işlemlerini yapar",
+  "Sorguları hızlandırır"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında çalışılır",
+  "Verilerin güvenliği büyük sorumluluk gerektirir"
+ ],
+ "rotaIdleri": [
+  "veritabani-yoneticisi-rota-1",
+  "veritabani-yoneticisi-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "soyut-cozumleme",
+  "ad": "Bilgisayar ve teknoloji"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "veritabani-yoneticisi-rota-1",
+   "meslekId": "veritabani-yoneticisi",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Bilgisayar ya da Yönetim Bilişim Sistemleri (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Veritabanı Yöneticisi olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "veritabani-yoneticisi-rota-2",
+   "meslekId": "veritabani-yoneticisi",
+   "ad": "Lise → Ön lisans (Bilgisayar Programcılığı)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Bilgisayar Programcılığı (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dikkat",
+  "Düzenli çalışma",
+  "Analiz",
+  "Programlama",
+  "Sorumluluk"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Veritabanı Yöneticisi: Ne İş Yapar?",
+   "description": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
+   "og:title": "Veritabanı Yöneticisi: Ne İş Yapar?",
+   "og:description": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Veritabanı Yöneticisi nedir?",
+    "satirlar": [
+     "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
+     "Alan",
+     "Bilgisayar ve teknoloji",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Veritabanlarını kurar ve düzenler",
+     "Yedekleme ve güvenlik işlemlerini yapar",
+     "Sorguları hızlandırır",
+     "Çalışma koşulları",
+     "Bilgisayar başında çalışılır",
+     "Verilerin güvenliği büyük sorumluluk gerektirir",
+     "Gereken beceriler",
+     "Dikkat, Düzenli çalışma, Analiz, Programlama, Sorumluluk"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Bilgisayar Programcılığı)"
+    ]
+   },
+   {
+    "baslik": "Veritabanı Yöneticisi hakkında sık sorulan sorular",
+    "satirlar": [
+     "Veritabanı Yöneticisi ne iş yapar?",
+     "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar. Başlıca işleri: veritabanlarını kurar ve düzenler; yedekleme ve güvenlik işlemlerini yapar; sorguları hızlandırır.",
+     "Veritabanı Yöneticisi nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Bilgisayar ya da Yönetim Bilişim Sistemleri (lisans) (4 yıl).",
+     "Veritabanı Yöneticisi olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Veritabanı Yöneticisi için hangi beceriler gerekir?",
+     "Dikkat, Düzenli çalışma, Analiz, Programlama, Sorumluluk."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Veritabanı Yöneticisi ne iş yapar?",
+    "cevap": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar. Başlıca işleri: veritabanlarını kurar ve düzenler; yedekleme ve güvenlik işlemlerini yapar; sorguları hızlandırır."
+   },
+   {
+    "soru": "Veritabanı Yöneticisi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Bilgisayar ya da Yönetim Bilişim Sistemleri (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Veritabanı Yöneticisi olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Veritabanı Yöneticisi için hangi beceriler gerekir?",
+    "cevap": "Dikkat, Düzenli çalışma, Analiz, Programlama, Sorumluluk."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Veritabanı Yöneticisi",
+   "description": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
+   "responsibilities": "Veritabanlarını kurar ve düzenler; Yedekleme ve güvenlik işlemlerini yapar; Sorguları hızlandırır",
+   "skills": "Dikkat, Düzenli çalışma, Analiz, Programlama, Sorumluluk"
+  },
+  "ilgili_meslekler": {
+   "Bilgisayar ve teknoloji alanındaki diğer meslekler": [
+    "yazilim-gelistirici",
+    "bilgisayar-muhendisi",
+    "bilgisayar-teknik-servis",
+    "yapay-zeka-uzmani",
+    "siber-guvenlik-uzmani",
+    "robotik-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "veri-muhendisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Bankalar",
+   "Kamu kurumları",
+   "Yazılım şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Veritabanlarını kurar ve düzenler"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Yedekleme ve güvenlik işlemlerini yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Sorguları hızlandırır"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Bilgisayar ve teknoloji",
+  "ad": "Veritabanı Yöneticisi",
+  "kisa": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar."
+ }
+}

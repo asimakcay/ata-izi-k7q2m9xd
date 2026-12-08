@@ -1,0 +1,257 @@
+{
+ "id": "e-ticaret-uzmani",
+ "ad": "E-Ticaret Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "eticaret uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "is-ticaret-girisimcilik",
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
+ "gunlukIsler": [
+  "Ürün ve fiyatları yönetir",
+  "Siparişleri ve stokları takip eder",
+  "Reklam ve satış verilerini analiz eder"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında çalışılır",
+  "Kampanya dönemlerinde yoğunluk artar"
+ ],
+ "rotaIdleri": [
+  "e-ticaret-uzmani-rota-1",
+  "e-ticaret-uzmani-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "is-ticaret-girisimcilik",
+   "ad": "İş, Ticaret ve Girişimcilik"
+  },
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ticaret-girisim",
+  "ad": "Ticaret, işletme ve girişimcilik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "e-ticaret-uzmani-rota-1",
+   "meslekId": "e-ticaret-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İşletme ya da Yönetim Bilişim Sistemleri ya da Pazarlama (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "E-Ticaret Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "e-ticaret-uzmani-rota-2",
+   "meslekId": "e-ticaret-uzmani",
+   "ad": "Lise → Ön lisans (E-Ticaret ve Pazarlama)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "E-Ticaret ve Pazarlama (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Analiz",
+  "Planlama",
+  "Dijital beceri",
+  "Yaratıcılık",
+  "İletişim"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "E-Ticaret Uzmanı: Ne İş Yapar?",
+   "description": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
+   "og:title": "E-Ticaret Uzmanı: Ne İş Yapar?",
+   "og:description": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "E-Ticaret Uzmanı nedir?",
+    "satirlar": [
+     "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
+     "Alan",
+     "Ticaret, işletme ve girişimcilik",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Ürün ve fiyatları yönetir",
+     "Siparişleri ve stokları takip eder",
+     "Reklam ve satış verilerini analiz eder",
+     "Çalışma koşulları",
+     "Bilgisayar başında çalışılır",
+     "Kampanya dönemlerinde yoğunluk artar",
+     "Gereken beceriler",
+     "Analiz, Planlama, Dijital beceri, Yaratıcılık, İletişim"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (E-Ticaret ve Pazarlama)"
+    ]
+   },
+   {
+    "baslik": "E-Ticaret Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "E-Ticaret Uzmanı ne iş yapar?",
+     "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür. Başlıca işleri: ürün ve fiyatları yönetir; siparişleri ve stokları takip eder; reklam ve satış verilerini analiz eder.",
+     "E-Ticaret Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İşletme ya da Yönetim Bilişim Sistemleri ya da Pazarlama (lisans) (4 yıl).",
+     "E-Ticaret Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi.",
+     "E-Ticaret Uzmanı için hangi beceriler gerekir?",
+     "Analiz, Planlama, Dijital beceri, Yaratıcılık, İletişim."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "E-Ticaret Uzmanı ne iş yapar?",
+    "cevap": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür. Başlıca işleri: ürün ve fiyatları yönetir; siparişleri ve stokları takip eder; reklam ve satış verilerini analiz eder."
+   },
+   {
+    "soru": "E-Ticaret Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İşletme ya da Yönetim Bilişim Sistemleri ya da Pazarlama (lisans) (4 yıl)."
+   },
+   {
+    "soru": "E-Ticaret Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "E-Ticaret Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Analiz, Planlama, Dijital beceri, Yaratıcılık, İletişim."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "E-Ticaret Uzmanı",
+   "description": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
+   "responsibilities": "Ürün ve fiyatları yönetir; Siparişleri ve stokları takip eder; Reklam ve satış verilerini analiz eder",
+   "skills": "Analiz, Planlama, Dijital beceri, Yaratıcılık, İletişim"
+  },
+  "ilgili_meslekler": {
+   "Ticaret, işletme ve girişimcilik alanındaki diğer meslekler": [
+    "girisimci",
+    "esnaf",
+    "restoran-isletmecisi",
+    "kafe-isletmecisi",
+    "emlak-danismani",
+    "satis-danismani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "e-ticaret-isletmecisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "E-ticaret şirketleri",
+   "Markaların dijital satış birimleri",
+   "Kendi işini kurma"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Ürün ve fiyatları yönetir"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Siparişleri ve stokları takip eder"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Reklam ve satış verilerini analiz eder"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Ticaret, işletme ve girişimcilik",
+  "ad": "E-Ticaret Uzmanı",
+  "kisa": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür."
+ }
+}

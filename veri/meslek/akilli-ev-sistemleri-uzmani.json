@@ -1,0 +1,221 @@
+{
+ "id": "akilli-ev-sistemleri-uzmani",
+ "ad": "Akıllı Ev ve Bina Otomasyon Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "bina otomasyon uzmani",
+  "akilli ev teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "teknoloji-uretim",
+  "yapi-mekan"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
+ "gunlukIsler": [
+  "Sensörlü sistemleri kurar",
+  "Telefon uygulaması ile kontrol eder",
+  "Sistemin bakımını yapar"
+ ],
+ "calismaKosullari": [
+  "Binalarda sahada kurulum yapılır",
+  "Bilgisayarla programlama gerekir"
+ ],
+ "rotaIdleri": [
+  "akilli-ev-sistemleri-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  },
+  {
+   "id": "yapi-mekan",
+   "ad": "Yapı ve Mekân"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sistem-kurma",
+  "ad": "Tamir, teknik işler ve üretim"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "akilli-ev-sistemleri-uzmani-rota-1",
+   "meslekId": "akilli-ev-sistemleri-uzmani",
+   "ad": "Lise → Ön lisans (Bina Otomasyon)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Elektrik-Elektronik Teknolojisi, Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Bina Otomasyon ya da Elektrik ya da Mekatronik (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Teknik beceri",
+  "Elektrik bilgisi",
+  "Problem çözme",
+  "İletişim",
+  "Dikkat"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Akıllı Ev ve Bina Otomasyon Uzmanı: Ne İş Yapar?",
+   "description": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
+   "og:title": "Akıllı Ev ve Bina Otomasyon Uzmanı: Ne İş Yapar?",
+   "og:description": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Akıllı Ev ve Bina Otomasyon Uzmanı nedir?",
+    "satirlar": [
+     "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
+     "Alan",
+     "Tamir, teknik işler ve üretim",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Bina Otomasyon)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Sensörlü sistemleri kurar",
+     "Telefon uygulaması ile kontrol eder",
+     "Sistemin bakımını yapar",
+     "Çalışma koşulları",
+     "Binalarda sahada kurulum yapılır",
+     "Bilgisayarla programlama gerekir",
+     "Gereken beceriler",
+     "Teknik beceri, Elektrik bilgisi, Problem çözme, İletişim, Dikkat"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Bina Otomasyon)"
+    ]
+   },
+   {
+    "baslik": "Akıllı Ev ve Bina Otomasyon Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Akıllı Ev ve Bina Otomasyon Uzmanı ne iş yapar?",
+     "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir. Başlıca işleri: sensörlü sistemleri kurar; telefon uygulaması ile kontrol eder; sistemin bakımını yapar.",
+     "Akıllı Ev ve Bina Otomasyon Uzmanı nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Elektrik-Elektronik Teknolojisi, Bilişim Teknolojileri alanı) (4 yıl) → Bina Otomasyon ya da Elektrik ya da Mekatronik (ön lisans) (2 yıl).",
+     "Akıllı Ev ve Bina Otomasyon Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi.",
+     "Akıllı Ev ve Bina Otomasyon Uzmanı için hangi beceriler gerekir?",
+     "Teknik beceri, Elektrik bilgisi, Problem çözme, İletişim, Dikkat."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Akıllı Ev ve Bina Otomasyon Uzmanı ne iş yapar?",
+    "cevap": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir. Başlıca işleri: sensörlü sistemleri kurar; telefon uygulaması ile kontrol eder; sistemin bakımını yapar."
+   },
+   {
+    "soru": "Akıllı Ev ve Bina Otomasyon Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Elektrik-Elektronik Teknolojisi, Bilişim Teknolojileri alanı) (4 yıl) → Bina Otomasyon ya da Elektrik ya da Mekatronik (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Akıllı Ev ve Bina Otomasyon Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Akıllı Ev ve Bina Otomasyon Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Teknik beceri, Elektrik bilgisi, Problem çözme, İletişim, Dikkat."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Akıllı Ev ve Bina Otomasyon Uzmanı",
+   "description": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
+   "responsibilities": "Sensörlü sistemleri kurar; Telefon uygulaması ile kontrol eder; Sistemin bakımını yapar",
+   "skills": "Teknik beceri, Elektrik bilgisi, Problem çözme, İletişim, Dikkat"
+  },
+  "ilgili_meslekler": {
+   "Tamir, teknik işler ve üretim alanındaki diğer meslekler": [
+    "tesisatci",
+    "araba-tamircisi",
+    "motosiklet-tamircisi",
+    "telefon-tamircisi",
+    "klima-tamircisi",
+    "beyaz-esya-tamircisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "nesnelerin-interneti-uzmani",
+    "elektrik-teknisyeni"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Bina otomasyon firmaları",
+   "Elektrik ve elektronik firmaları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Sensörlü sistemleri kurar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Telefon uygulaması ile kontrol eder"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Sistemin bakımını yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tamir, teknik işler ve üretim",
+  "ad": "Akıllı Ev ve Bina Otomasyon Uzmanı",
+  "kisa": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir."
+ }
+}

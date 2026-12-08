@@ -1,0 +1,216 @@
+{
+ "id": "karbon-ayak-izi-uzmani",
+ "ad": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "enerji verimliligi uzmani",
+  "karbon uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "doga-tarim-cevre"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
+ "gunlukIsler": [
+  "Enerji ve karbon ölçümleri yapar",
+  "Tasarruf önerileri sunar",
+  "Raporlar ve belgeler hazırlar"
+ ],
+ "calismaKosullari": [
+  "Veri analizi ile tesis ziyaretleri birlikte yürür"
+ ],
+ "rotaIdleri": [
+  "karbon-ayak-izi-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "doga-tarim-cevre",
+   "ad": "Doğa, Tarım ve Çevre"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "bilim-doga",
+  "ad": "Bilim, doğa ve çevre"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "karbon-ayak-izi-uzmani-rota-1",
+   "meslekId": "karbon-ayak-izi-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Enerji ya da Çevre ya da Makine ya da Elektrik Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Analiz",
+  "Ölçme",
+  "Raporlama",
+  "Doğaya duyarlılık",
+  "Problem çözme"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı: Ne İş Yapar?",
+   "description": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
+   "og:title": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı: Ne İş Yapar?",
+   "og:description": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı nedir?",
+    "satirlar": [
+     "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
+     "Alan",
+     "Bilim, doğa ve çevre",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Enerji ve karbon ölçümleri yapar",
+     "Tasarruf önerileri sunar",
+     "Raporlar ve belgeler hazırlar",
+     "Çalışma koşulları",
+     "Veri analizi ile tesis ziyaretleri birlikte yürür",
+     "Gereken beceriler",
+     "Analiz, Ölçme, Raporlama, Doğaya duyarlılık, Problem çözme"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı ne iş yapar?",
+     "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir. Başlıca işleri: enerji ve karbon ölçümleri yapar; tasarruf önerileri sunar; raporlar ve belgeler hazırlar.",
+     "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Enerji ya da Çevre ya da Makine ya da Elektrik Mühendisliği (lisans) (4 yıl).",
+     "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı için hangi beceriler gerekir?",
+     "Analiz, Ölçme, Raporlama, Doğaya duyarlılık, Problem çözme."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı ne iş yapar?",
+    "cevap": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir. Başlıca işleri: enerji ve karbon ölçümleri yapar; tasarruf önerileri sunar; raporlar ve belgeler hazırlar."
+   },
+   {
+    "soru": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Enerji ya da Çevre ya da Makine ya da Elektrik Mühendisliği (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Analiz, Ölçme, Raporlama, Doğaya duyarlılık, Problem çözme."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı",
+   "description": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
+   "responsibilities": "Enerji ve karbon ölçümleri yapar; Tasarruf önerileri sunar; Raporlar ve belgeler hazırlar",
+   "skills": "Analiz, Ölçme, Raporlama, Doğaya duyarlılık, Problem çözme"
+  },
+  "ilgili_meslekler": {
+   "Bilim, doğa ve çevre alanındaki diğer meslekler": [
+    "bilim-insani",
+    "biyolog",
+    "kimyager",
+    "fizikci",
+    "astronom",
+    "cevre-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "surdurulebilirlik-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Danışmanlık şirketleri",
+   "Sanayi kuruluşları",
+   "Enerji şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Enerji ve karbon ölçümleri yapar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Tasarruf önerileri sunar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Raporlar ve belgeler hazırlar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Bilim, doğa ve çevre",
+  "ad": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı",
+  "kisa": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir."
+ }
+}

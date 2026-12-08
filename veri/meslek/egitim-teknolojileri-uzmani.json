@@ -1,0 +1,225 @@
+{
+ "id": "egitim-teknolojileri-uzmani",
+ "ad": "Eğitim Teknolojileri Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "ogretim teknolojileri uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "egitim-destek",
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
+ "gunlukIsler": [
+  "Dijital ders içerikleri tasarlar",
+  "Eğitim platformlarını yönetir",
+  "Öğretmenlere teknoloji eğitimi verir"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında dijital ders içerikleri hazırlanır",
+  "Öğretmenlere eğitim ve destek verilir"
+ ],
+ "rotaIdleri": [
+  "egitim-teknolojileri-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "egitim-destek",
+   "ad": "Eğitim ve İnsanlara Destek"
+  },
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ogretmenlik",
+  "ad": "Öğretmenlik ve eğitim"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "egitim-teknolojileri-uzmani-rota-1",
+   "meslekId": "egitim-teknolojileri-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Bilgisayar ve Öğretim Teknolojileri ya da Eğitim Bilimleri ya da Yazılım (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Eğitim Teknolojileri Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "Teknoloji bilgisi",
+  "İletişim",
+  "Planlama",
+  "Empati"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Eğitim Teknolojileri Uzmanı: Ne İş Yapar?",
+   "description": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
+   "og:title": "Eğitim Teknolojileri Uzmanı: Ne İş Yapar?",
+   "og:description": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Eğitim Teknolojileri Uzmanı nedir?",
+    "satirlar": [
+     "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
+     "Alan",
+     "Öğretmenlik ve eğitim",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Dijital ders içerikleri tasarlar",
+     "Eğitim platformlarını yönetir",
+     "Öğretmenlere teknoloji eğitimi verir",
+     "Çalışma koşulları",
+     "Bilgisayar başında dijital ders içerikleri hazırlanır",
+     "Öğretmenlere eğitim ve destek verilir",
+     "Gereken beceriler",
+     "Yaratıcılık, Teknoloji bilgisi, İletişim, Planlama, Empati"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Eğitim Teknolojileri Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Eğitim Teknolojileri Uzmanı ne iş yapar?",
+     "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir. Başlıca işleri: dijital ders içerikleri tasarlar; eğitim platformlarını yönetir; öğretmenlere teknoloji eğitimi verir.",
+     "Eğitim Teknolojileri Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Bilgisayar ve Öğretim Teknolojileri ya da Eğitim Bilimleri ya da Yazılım (lisans) (4 yıl).",
+     "Eğitim Teknolojileri Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Eğitim Teknolojileri Uzmanı için hangi beceriler gerekir?",
+     "Yaratıcılık, Teknoloji bilgisi, İletişim, Planlama, Empati."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Eğitim Teknolojileri Uzmanı ne iş yapar?",
+    "cevap": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir. Başlıca işleri: dijital ders içerikleri tasarlar; eğitim platformlarını yönetir; öğretmenlere teknoloji eğitimi verir."
+   },
+   {
+    "soru": "Eğitim Teknolojileri Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Bilgisayar ve Öğretim Teknolojileri ya da Eğitim Bilimleri ya da Yazılım (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Eğitim Teknolojileri Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Eğitim Teknolojileri Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, Teknoloji bilgisi, İletişim, Planlama, Empati."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Eğitim Teknolojileri Uzmanı",
+   "description": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
+   "responsibilities": "Dijital ders içerikleri tasarlar; Eğitim platformlarını yönetir; Öğretmenlere teknoloji eğitimi verir",
+   "skills": "Yaratıcılık, Teknoloji bilgisi, İletişim, Planlama, Empati"
+  },
+  "ilgili_meslekler": {
+   "Öğretmenlik ve eğitim alanındaki diğer meslekler": [
+    "beden-egitimi-ogretmeni",
+    "ogretmen",
+    "sinif-ogretmeni",
+    "okul-oncesi-ogretmeni",
+    "matematik-ogretmeni",
+    "turkce-ogretmeni"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "bilisim-teknolojileri-ogretmeni"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Okullar",
+   "Eğitim teknolojisi şirketleri",
+   "Üniversiteler ve kamu kurumları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Dijital ders içerikleri tasarlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Eğitim platformlarını yönetir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Öğretmenlere teknoloji eğitimi verir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Öğretmenlik ve eğitim",
+  "ad": "Eğitim Teknolojileri Uzmanı",
+  "kisa": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir."
+ }
+}

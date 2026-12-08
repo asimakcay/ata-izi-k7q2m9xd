@@ -1,0 +1,46 @@
+{
+ "aciklama": "Atabot maskotu: her poz tek görsel (assets/maskot/pozlar/<poz>-govde.webp, 512x512, şeffaf). Katmanlı animasyon yok; uygulama hafif zıplama/gezinme CSS animasyonu kullanır.",
+ "ad": "Atabot",
+ "genislik": 512,
+ "yukseklik": 512,
+ "pozlar": {
+  "selam": {
+   "govde": "selam-govde",
+   "kanatlar": [],
+   "gozler": []
+  },
+  "dusunuyor": {
+   "govde": "dusunuyor-govde",
+   "kanatlar": [],
+   "gozler": []
+  },
+  "merak": {
+   "govde": "merak-govde",
+   "kanatlar": [],
+   "gozler": []
+  },
+  "kutlama": {
+   "govde": "kutlama-govde",
+   "kanatlar": [],
+   "gozler": []
+  },
+  "sunum": {
+   "govde": "sunum-govde",
+   "kanatlar": [],
+   "gozler": []
+  },
+  "destek": {
+   "govde": "destek-govde",
+   "kanatlar": [],
+   "gozler": []
+  }
+ },
+ "animasyon": {
+  "selam": [],
+  "dusunuyor": [],
+  "merak": [],
+  "kutlama": [],
+  "sunum": [],
+  "destek": []
+ }
+}

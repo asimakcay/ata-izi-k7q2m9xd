@@ -1,0 +1,239 @@
+{
+ "id": "fiber-telekom-teknisyeni",
+ "ad": "Fiber İnternet ve Telekom Teknisyeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "fiber teknisyeni",
+  "telekom teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "teknoloji-uretim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
+ "gunlukIsler": [
+  "Fiber kablo ve baz istasyonu kurar",
+  "Bağlantı arızalarını bulur",
+  "Müşteri evinde kurulum yapar"
+ ],
+ "calismaKosullari": [
+  "Sahada, bazen yüksekte ve açık havada çalışılır"
+ ],
+ "rotaIdleri": [
+  "fiber-telekom-teknisyeni-rota-1",
+  "fiber-telekom-teknisyeni-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sistem-kurma",
+  "ad": "Tamir, teknik işler ve üretim"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "fiber-telekom-teknisyeni-rota-1",
+   "meslekId": "fiber-telekom-teknisyeni",
+   "ad": "Lise → Ön lisans (Haberleşme Teknolojileri)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri, Elektrik-Elektronik Teknolojisi alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Haberleşme Teknolojileri ya da Elektronik Haberleşme (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "fiber-telekom-teknisyeni-rota-2",
+   "meslekId": "fiber-telekom-teknisyeni",
+   "ad": "MESEM (usta-çırak)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "mesleki-egitim-merkezi",
+     "programAdi": "Mesleki Eğitim Merkezi (MESEM)",
+     "sureYil": 4,
+     "girisKosulu": "Ortaokul mezuniyeti ve bir işletmeyle çıraklık sözleşmesi",
+     "kazanilanUnvanBelge": "Kalfalık ve ustalık belgesi (fark dersleriyle lise diploması da alınabilir)",
+     "liseTuruIdleri": [
+      "mesem"
+     ]
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "Haftanın büyük bölümü işletmede çalışarak ve ücret alarak meslek öğrenilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Teknik beceri",
+  "Dikkat",
+  "Fiziksel dayanıklılık",
+  "Güvenlik bilinci",
+  "Problem çözme"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Fiber İnternet ve Telekom Teknisyeni: Ne İş Yapar?",
+   "description": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
+   "og:title": "Fiber İnternet ve Telekom Teknisyeni: Ne İş Yapar?",
+   "og:description": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Fiber İnternet ve Telekom Teknisyeni nedir?",
+    "satirlar": [
+     "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
+     "Alan",
+     "Tamir, teknik işler ve üretim",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Haberleşme Teknolojileri)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Fiber kablo ve baz istasyonu kurar",
+     "Bağlantı arızalarını bulur",
+     "Müşteri evinde kurulum yapar",
+     "Çalışma koşulları",
+     "Sahada, bazen yüksekte ve açık havada çalışılır",
+     "Gereken beceriler",
+     "Teknik beceri, Dikkat, Fiziksel dayanıklılık, Güvenlik bilinci, Problem çözme"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Haberleşme Teknolojileri)",
+     "MESEM (usta-çırak)"
+    ]
+   },
+   {
+    "baslik": "Fiber İnternet ve Telekom Teknisyeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Fiber İnternet ve Telekom Teknisyeni ne iş yapar?",
+     "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar. Başlıca işleri: fiber kablo ve baz istasyonu kurar; bağlantı arızalarını bulur; müşteri evinde kurulum yapar.",
+     "Fiber İnternet ve Telekom Teknisyeni nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri, Elektrik-Elektronik Teknolojisi alanı) (4 yıl) → Haberleşme Teknolojileri ya da Elektronik Haberleşme (ön lisans) (2 yıl).",
+     "Fiber İnternet ve Telekom Teknisyeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM).",
+     "Fiber İnternet ve Telekom Teknisyeni için hangi beceriler gerekir?",
+     "Teknik beceri, Dikkat, Fiziksel dayanıklılık, Güvenlik bilinci, Problem çözme."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Fiber İnternet ve Telekom Teknisyeni ne iş yapar?",
+    "cevap": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar. Başlıca işleri: fiber kablo ve baz istasyonu kurar; bağlantı arızalarını bulur; müşteri evinde kurulum yapar."
+   },
+   {
+    "soru": "Fiber İnternet ve Telekom Teknisyeni nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri, Elektrik-Elektronik Teknolojisi alanı) (4 yıl) → Haberleşme Teknolojileri ya da Elektronik Haberleşme (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Fiber İnternet ve Telekom Teknisyeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)."
+   },
+   {
+    "soru": "Fiber İnternet ve Telekom Teknisyeni için hangi beceriler gerekir?",
+    "cevap": "Teknik beceri, Dikkat, Fiziksel dayanıklılık, Güvenlik bilinci, Problem çözme."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Fiber İnternet ve Telekom Teknisyeni",
+   "description": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
+   "responsibilities": "Fiber kablo ve baz istasyonu kurar; Bağlantı arızalarını bulur; Müşteri evinde kurulum yapar",
+   "skills": "Teknik beceri, Dikkat, Fiziksel dayanıklılık, Güvenlik bilinci, Problem çözme"
+  },
+  "ilgili_meslekler": {
+   "Tamir, teknik işler ve üretim alanındaki diğer meslekler": [
+    "elektrik-teknisyeni",
+    "tesisatci",
+    "araba-tamircisi",
+    "motosiklet-tamircisi",
+    "telefon-tamircisi",
+    "klima-tamircisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "elektronik-teknikeri",
+    "ag-ve-sistem-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "İnternet ve telekom şirketleri",
+   "Altyapı firmaları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Fiber kablo ve baz istasyonu kurar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Bağlantı arızalarını bulur"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Müşteri evinde kurulum yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tamir, teknik işler ve üretim",
+  "ad": "Fiber İnternet ve Telekom Teknisyeni",
+  "kisa": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar."
+ }
+}

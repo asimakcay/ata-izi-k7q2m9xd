@@ -1,0 +1,221 @@
+{
+ "id": "protez-ortez-teknisyeni",
+ "ad": "Protez ve Ortez Teknisyeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "ortez protez teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "saglik-bakim",
+  "teknoloji-uretim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
+ "gunlukIsler": [
+  "Kişinin vücut ölçüsünü alır",
+  "Protez veya ortezi tasarlar ve üretir",
+  "Kişiye kullanımını öğretir"
+ ],
+ "calismaKosullari": [
+  "Atölyede el aletleri ve makinelerle çalışılır",
+  "Hastalarla birebir ölçü ve prova yapılır"
+ ],
+ "rotaIdleri": [
+  "protez-ortez-teknisyeni-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  },
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "protez-ortez-teknisyeni-rota-1",
+   "meslekId": "protez-ortez-teknisyeni",
+   "ad": "Lise → Ön lisans (Ortopedik Protez ve Ortez)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Sağlık Hizmetleri, Makine Teknolojisi alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Ortopedik Protez ve Ortez (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "El becerisi",
+  "Tasarım",
+  "Empati",
+  "Teknik çizim",
+  "Sabır"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Protez ve Ortez Teknisyeni: Ne İş Yapar?",
+   "description": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
+   "og:title": "Protez ve Ortez Teknisyeni: Ne İş Yapar?",
+   "og:description": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Protez ve Ortez Teknisyeni nedir?",
+    "satirlar": [
+     "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
+     "Alan",
+     "Sağlık",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Ortopedik Protez ve Ortez)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Kişinin vücut ölçüsünü alır",
+     "Protez veya ortezi tasarlar ve üretir",
+     "Kişiye kullanımını öğretir",
+     "Çalışma koşulları",
+     "Atölyede el aletleri ve makinelerle çalışılır",
+     "Hastalarla birebir ölçü ve prova yapılır",
+     "Gereken beceriler",
+     "El becerisi, Tasarım, Empati, Teknik çizim, Sabır"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Ortopedik Protez ve Ortez)"
+    ]
+   },
+   {
+    "baslik": "Protez ve Ortez Teknisyeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Protez ve Ortez Teknisyeni ne iş yapar?",
+     "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar. Başlıca işleri: kişinin vücut ölçüsünü alır; protez veya ortezi tasarlar ve üretir; kişiye kullanımını öğretir.",
+     "Protez ve Ortez Teknisyeni nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Sağlık Hizmetleri, Makine Teknolojisi alanı) (4 yıl) → Ortopedik Protez ve Ortez (ön lisans) (2 yıl).",
+     "Protez ve Ortez Teknisyeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi.",
+     "Protez ve Ortez Teknisyeni için hangi beceriler gerekir?",
+     "El becerisi, Tasarım, Empati, Teknik çizim, Sabır."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Protez ve Ortez Teknisyeni ne iş yapar?",
+    "cevap": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar. Başlıca işleri: kişinin vücut ölçüsünü alır; protez veya ortezi tasarlar ve üretir; kişiye kullanımını öğretir."
+   },
+   {
+    "soru": "Protez ve Ortez Teknisyeni nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Sağlık Hizmetleri, Makine Teknolojisi alanı) (4 yıl) → Ortopedik Protez ve Ortez (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Protez ve Ortez Teknisyeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Protez ve Ortez Teknisyeni için hangi beceriler gerekir?",
+    "cevap": "El becerisi, Tasarım, Empati, Teknik çizim, Sabır."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Protez ve Ortez Teknisyeni",
+   "description": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
+   "responsibilities": "Kişinin vücut ölçüsünü alır; Protez veya ortezi tasarlar ve üretir; Kişiye kullanımını öğretir",
+   "skills": "El becerisi, Tasarım, Empati, Teknik çizim, Sabır"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "doktor",
+    "eczaci",
+    "hemsire",
+    "dis-hekimi",
+    "diyetisyen",
+    "fizyoterapist"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "ortez-protez-teknikeri",
+    "ortez-protez-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Ortez-protez merkezleri",
+   "Fizik tedavi ve rehabilitasyon merkezleri",
+   "Hastaneler"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kişinin vücut ölçüsünü alır"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Protez veya ortezi tasarlar ve üretir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kişiye kullanımını öğretir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Sağlık",
+  "ad": "Protez ve Ortez Teknisyeni",
+  "kisa": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar."
+ }
+}

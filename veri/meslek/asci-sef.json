@@ -1,0 +1,275 @@
+{
+ "id": "asci-sef",
+ "ad": "Aşçı ve Şef",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "asci",
+  "sef",
+  "ahci"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "gida-mutfak"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
+ "gunlukIsler": [
+  "Malzemeleri seçer ve hazırlar",
+  "Yemekleri pişirir",
+  "Mutfak ekibini yönetir"
+ ],
+ "calismaKosullari": [
+  "Sıcak mutfakta uzun süre ayakta çalışılır",
+  "Akşam, hafta sonu ve bayramlarda çalışmak yaygındır"
+ ],
+ "rotaIdleri": [
+  "asci-sef-rota-1",
+  "asci-sef-rota-2",
+  "asci-sef-rota-3"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "gida-mutfak",
+   "ad": "Gıda ve Mutfak"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "yemek-pastacilik",
+  "ad": "Yemek ve pastacılık"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "asci-sef-rota-1",
+   "meslekId": "asci-sef",
+   "ad": "Lise → Gastronomi ve Mutfak Sanatları",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Gastronomi ve Mutfak Sanatları (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Aşçı ve Şef mesleğine en doğrudan Gastronomi ve Mutfak Sanatları programından ulaşılır.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "asci-sef-rota-2",
+   "meslekId": "asci-sef",
+   "ad": "Lise → Ön lisans (Aşçılık)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Yiyecek İçecek Hizmetleri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Aşçılık (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "asci-sef-rota-3",
+   "meslekId": "asci-sef",
+   "ad": "MESEM (usta-çırak)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "mesleki-egitim-merkezi",
+     "programAdi": "Mesleki Eğitim Merkezi (MESEM)",
+     "sureYil": 4,
+     "girisKosulu": "Ortaokul mezuniyeti ve bir işletmeyle çıraklık sözleşmesi",
+     "kazanilanUnvanBelge": "Kalfalık ve ustalık belgesi (fark dersleriyle lise diploması da alınabilir)",
+     "liseTuruIdleri": [
+      "mesem"
+     ]
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "Haftanın büyük bölümü işletmede çalışarak ve ücret alarak meslek öğrenilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "El becerisi",
+  "Hijyen bilinci",
+  "Takım çalışması",
+  "Dayanıklılık"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Aşçı ve Şef: Ne İş Yapar?",
+   "description": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
+   "og:title": "Aşçı ve Şef: Ne İş Yapar?",
+   "og:description": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Aşçı ve Şef nedir?",
+    "satirlar": [
+     "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
+     "Alan",
+     "Yemek ve pastacılık",
+     "Eğitim yolu",
+     "Lise → Gastronomi ve Mutfak Sanatları",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Malzemeleri seçer ve hazırlar",
+     "Yemekleri pişirir",
+     "Mutfak ekibini yönetir",
+     "Çalışma koşulları",
+     "Sıcak mutfakta uzun süre ayakta çalışılır",
+     "Akşam, hafta sonu ve bayramlarda çalışmak yaygındır",
+     "Gereken beceriler",
+     "Yaratıcılık, El becerisi, Hijyen bilinci, Takım çalışması, Dayanıklılık"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Gastronomi ve Mutfak Sanatları",
+     "Lise → Ön lisans (Aşçılık)",
+     "MESEM (usta-çırak)"
+    ]
+   },
+   {
+    "baslik": "Aşçı ve Şef hakkında sık sorulan sorular",
+    "satirlar": [
+     "Aşçı ve Şef ne iş yapar?",
+     "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir. Başlıca işleri: malzemeleri seçer ve hazırlar; yemekleri pişirir; mutfak ekibini yönetir.",
+     "Aşçı ve Şef nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Gastronomi ve Mutfak Sanatları (lisans) (4 yıl).",
+     "Aşçı ve Şef olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM).",
+     "Aşçı ve Şef için hangi beceriler gerekir?",
+     "Yaratıcılık, El becerisi, Hijyen bilinci, Takım çalışması, Dayanıklılık."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Aşçı ve Şef ne iş yapar?",
+    "cevap": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir. Başlıca işleri: malzemeleri seçer ve hazırlar; yemekleri pişirir; mutfak ekibini yönetir."
+   },
+   {
+    "soru": "Aşçı ve Şef nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Gastronomi ve Mutfak Sanatları (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Aşçı ve Şef olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)."
+   },
+   {
+    "soru": "Aşçı ve Şef için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, El becerisi, Hijyen bilinci, Takım çalışması, Dayanıklılık."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Aşçı ve Şef",
+   "description": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
+   "responsibilities": "Malzemeleri seçer ve hazırlar; Yemekleri pişirir; Mutfak ekibini yönetir",
+   "skills": "Yaratıcılık, El becerisi, Hijyen bilinci, Takım çalışması, Dayanıklılık"
+  },
+  "ilgili_meslekler": {
+   "Yemek ve pastacılık alanındaki diğer meslekler": [
+    "pastaci",
+    "firinci",
+    "pizzaci",
+    "dondurmaci",
+    "barista"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "asci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Restoran ve oteller",
+   "Toplu yemek şirketleri",
+   "Kendi işletmesi"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Malzemeleri seçer ve hazırlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Yemekleri pişirir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Mutfak ekibini yönetir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Yemek ve pastacılık",
+  "ad": "Aşçı ve Şef",
+  "kisa": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir."
+ }
+}

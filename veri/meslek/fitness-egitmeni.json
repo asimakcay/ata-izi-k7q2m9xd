@@ -1,0 +1,221 @@
+{
+ "id": "fitness-egitmeni",
+ "ad": "Fitness ve Spor Eğitmeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "fitness hocasi",
+  "spor egitmeni",
+  "personal trainer"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "spor-hareket"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
+ "gunlukIsler": [
+  "Kişiye uygun egzersiz planı yapar",
+  "Doğru hareket tekniğini gösterir",
+  "İnsanları motive eder"
+ ],
+ "calismaKosullari": [
+  "Gün boyu hareket hâlinde çalışılır",
+  "Akşam ve hafta sonu çalışmak yaygındır"
+ ],
+ "rotaIdleri": [
+  "fitness-egitmeni-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "spor-hareket",
+   "ad": "Spor ve Hareket"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sporda-performans",
+  "ad": "Spor"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "fitness-egitmeni-rota-1",
+   "meslekId": "fitness-egitmeni",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Spor Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Spor liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "spor-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Antrenörlük ya da Spor Bilimleri (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Fitness ve Spor Eğitmeni olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir.",
+    "Ayrıca gerekebilir: Eğitmen sertifikaları"
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "İletişim",
+  "Motivasyon verme",
+  "Fiziksel yeterlilik",
+  "Sabır",
+  "Bilgi"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Fitness ve Spor Eğitmeni: Ne İş Yapar?",
+   "description": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
+   "og:title": "Fitness ve Spor Eğitmeni: Ne İş Yapar?",
+   "og:description": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Fitness ve Spor Eğitmeni nedir?",
+    "satirlar": [
+     "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
+     "Alan",
+     "Spor",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Spor Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Kişiye uygun egzersiz planı yapar",
+     "Doğru hareket tekniğini gösterir",
+     "İnsanları motive eder",
+     "Çalışma koşulları",
+     "Gün boyu hareket hâlinde çalışılır",
+     "Akşam ve hafta sonu çalışmak yaygındır",
+     "Gereken beceriler",
+     "İletişim, Motivasyon verme, Fiziksel yeterlilik, Sabır, Bilgi"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Fitness ve Spor Eğitmeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Fitness ve Spor Eğitmeni ne iş yapar?",
+     "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir. Başlıca işleri: kişiye uygun egzersiz planı yapar; doğru hareket tekniğini gösterir; i̇nsanları motive eder.",
+     "Fitness ve Spor Eğitmeni nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Spor Lisesi (4 yıl) → Antrenörlük ya da Spor Bilimleri (lisans) (4 yıl).",
+     "Fitness ve Spor Eğitmeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Spor Lisesi.",
+     "Fitness ve Spor Eğitmeni için hangi beceriler gerekir?",
+     "İletişim, Motivasyon verme, Fiziksel yeterlilik, Sabır, Bilgi."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Fitness ve Spor Eğitmeni ne iş yapar?",
+    "cevap": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir. Başlıca işleri: kişiye uygun egzersiz planı yapar; doğru hareket tekniğini gösterir; i̇nsanları motive eder."
+   },
+   {
+    "soru": "Fitness ve Spor Eğitmeni nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Spor Lisesi (4 yıl) → Antrenörlük ya da Spor Bilimleri (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Fitness ve Spor Eğitmeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Spor Lisesi."
+   },
+   {
+    "soru": "Fitness ve Spor Eğitmeni için hangi beceriler gerekir?",
+    "cevap": "İletişim, Motivasyon verme, Fiziksel yeterlilik, Sabır, Bilgi."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Fitness ve Spor Eğitmeni",
+   "description": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
+   "responsibilities": "Kişiye uygun egzersiz planı yapar; Doğru hareket tekniğini gösterir; İnsanları motive eder",
+   "skills": "İletişim, Motivasyon verme, Fiziksel yeterlilik, Sabır, Bilgi"
+  },
+  "ilgili_meslekler": {
+   "Spor alanındaki diğer meslekler": [
+    "futbolcu",
+    "antrenor",
+    "basketbolcu",
+    "voleybolcu",
+    "tenisci",
+    "yuzucu"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "fitness-antrenoru"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Spor salonları",
+   "Spor merkezleri ve oteller",
+   "Online eğitim"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kişiye uygun egzersiz planı yapar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Doğru hareket tekniğini gösterir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "İnsanları motive eder"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Spor",
+  "ad": "Fitness ve Spor Eğitmeni",
+  "kisa": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir."
+ }
+}

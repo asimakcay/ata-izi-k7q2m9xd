@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1d3d">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ata İzi · Eskişehir Özel Atayurt Ortaokulu</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="atla-baglanti" href="#ana-icerik">İçeriğe geç</a>
+
+  <header class="ust-cubuk" id="ust-cubuk">
+    <div class="ust-ic">
+      <a class="logo" href="#/" aria-label="Ata İzi ana sayfa" data-ata="aria-ana">
+        <img class="logo-sembol" id="logo-sembol" src="assets/okul-logo.png" alt="" width="40" height="40">
+        <span class="logo-yazi">
+          <span class="logo-ad" data-ata="logo">Ata <b>İzi</b></span>
+          <span class="logo-okul">Eskişehir Özel Atayurt Ortaokulu</span>
+        </span>
+      </a>
+      <nav class="adim-gezinme" id="adim-gezinme" aria-label="Adım gezinmesi" hidden></nav>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu">
+        <span class="menu-cizgi" aria-hidden="true"></span><span class="gorunmez">Menü</span>
+      </button>
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <a class="pill pill-cizgi" href="#/meslekler">Tüm meslekleri incele</a>
+        <a class="pill pill-cizgi" href="#/gelecegin-meslekleri">Geleceğin mesleklerini keşfet</a>
+        <a class="pill pill-cizgi" href="#/lise-turleri">Lise türleri</a>
+        <a class="pill pill-cizgi" id="ogrenci-menu" href="#/ogrenci/giris">Öğrenci girişi</a>
+        <a class="pill pill-koyu" href="#/rehber">Rehber girişi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="ana-icerik" class="ana-icerik" tabindex="-1">
+    <div class="yukleniyor" id="ilk-yukleme" role="status">
+      <span class="donen" aria-hidden="true"></span>
+      <span>Yükleniyor…</span>
+    </div>
+  </main>
+
+  <footer class="alt-bilgi" id="alt-bilgi">
+    <div class="alt-ic">
+      <div class="alt-marka">
+        <strong data-ata="alt">Ata İzi · Eskişehir Özel Atayurt Ortaokulu</strong>
+        <span>Eskişehir Özel Atayurt Ortaokulu Rehberlik Servisi · Yapay Zekâ ve Eğitim Teknolojileri Koordinatörlüğü</span>
+      </div>
+      <nav class="alt-baglantilar" aria-label="Alt bilgi bağlantıları">
+        <a href="#/basla">Teste başla</a>
+        <a href="#/meslekler">Tüm meslekler</a>
+        <a href="#/alanlar">İlgi alanları</a>
+        <a href="#/lise-turleri">Lise türleri</a>
+        <a href="#/kvkk">Kişisel verilerin korunması</a>
+      </nav>
+      <p class="alt-not">Bu uygulama yalnızca okul içi kullanım içindir. Veriler yalnızca bu cihazda tutulur; hiçbir sunucuya gönderilmez.</p>
+      <span class="depo-rozet" id="depo-rozet" role="status"></span>
+    </div>
+  </footer>
+
+  <div id="baykus-kok" class="baykus-kok" aria-live="polite"></div>
+  <div id="katman-kok"></div>
+
+  <noscript>
+    <p class="noscript">Bu uygulama JavaScript gerektirir. Lütfen tarayıcında JavaScript'i aç.</p>
+  </noscript>
+
+  <script src="js/ayar.js"></script>
+  <script src="js/puanlama.js"></script>
+  <script src="js/temel.js"></script>
+  <script src="js/test.js"></script>
+  <script src="js/sayfalar.js"></script>
+  <script src="js/rehber.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

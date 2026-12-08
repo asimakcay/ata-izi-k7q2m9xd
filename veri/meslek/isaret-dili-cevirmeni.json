@@ -1,0 +1,257 @@
+{
+ "id": "isaret-dili-cevirmeni",
+ "ad": "İşaret Dili Çevirmeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "isaret dili tercumani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "medya-dil-iletisim",
+  "egitim-destek"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
+ "gunlukIsler": [
+  "Konuşmaları işaret diline çevirir",
+  "Okul, hastane ve adliyede çeviri yapar",
+  "Etkinlik ve haberlerde tercümanlık yapar"
+ ],
+ "calismaKosullari": [
+  "Konuşmaları anında çevirmek yoğun dikkat ister"
+ ],
+ "rotaIdleri": [
+  "isaret-dili-cevirmeni-rota-1",
+  "isaret-dili-cevirmeni-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "medya-dil-iletisim",
+   "ad": "Medya, Dil ve İletişim"
+  },
+  {
+   "id": "egitim-destek",
+   "ad": "Eğitim ve İnsanlara Destek"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "dil-tarih-kultur",
+  "ad": "Dil, tarih ve kültür"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "isaret-dili-cevirmeni-rota-1",
+   "meslekId": "isaret-dili-cevirmeni",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İşaret Dili Çevirmenliği ya da Özel Eğitim (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İşaret Dili Çevirmeni olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "isaret-dili-cevirmeni-rota-2",
+   "meslekId": "isaret-dili-cevirmeni",
+   "ad": "Lise → Ön lisans (İşaret Dili)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "İşaret Dili (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla)",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "İletişim",
+  "Dikkat",
+  "Empati",
+  "Hızlı düşünme",
+  "Gizlilik bilinci"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "İşaret Dili Çevirmeni: Ne İş Yapar?",
+   "description": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
+   "og:title": "İşaret Dili Çevirmeni: Ne İş Yapar?",
+   "og:description": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "İşaret Dili Çevirmeni nedir?",
+    "satirlar": [
+     "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
+     "Alan",
+     "Dil, tarih ve kültür",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Konuşmaları işaret diline çevirir",
+     "Okul, hastane ve adliyede çeviri yapar",
+     "Etkinlik ve haberlerde tercümanlık yapar",
+     "Çalışma koşulları",
+     "Konuşmaları anında çevirmek yoğun dikkat ister",
+     "Gereken beceriler",
+     "İletişim, Dikkat, Empati, Hızlı düşünme, Gizlilik bilinci"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (İşaret Dili)"
+    ]
+   },
+   {
+    "baslik": "İşaret Dili Çevirmeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "İşaret Dili Çevirmeni ne iş yapar?",
+     "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar. Başlıca işleri: konuşmaları işaret diline çevirir; okul, hastane ve adliyede çeviri yapar; etkinlik ve haberlerde tercümanlık yapar.",
+     "İşaret Dili Çevirmeni nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İşaret Dili Çevirmenliği ya da Özel Eğitim (lisans) (4 yıl).",
+     "İşaret Dili Çevirmeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
+     "İşaret Dili Çevirmeni için hangi beceriler gerekir?",
+     "İletişim, Dikkat, Empati, Hızlı düşünme, Gizlilik bilinci."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "İşaret Dili Çevirmeni ne iş yapar?",
+    "cevap": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar. Başlıca işleri: konuşmaları işaret diline çevirir; okul, hastane ve adliyede çeviri yapar; etkinlik ve haberlerde tercümanlık yapar."
+   },
+   {
+    "soru": "İşaret Dili Çevirmeni nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İşaret Dili Çevirmenliği ya da Özel Eğitim (lisans) (4 yıl)."
+   },
+   {
+    "soru": "İşaret Dili Çevirmeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "İşaret Dili Çevirmeni için hangi beceriler gerekir?",
+    "cevap": "İletişim, Dikkat, Empati, Hızlı düşünme, Gizlilik bilinci."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "İşaret Dili Çevirmeni",
+   "description": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
+   "responsibilities": "Konuşmaları işaret diline çevirir; Okul, hastane ve adliyede çeviri yapar; Etkinlik ve haberlerde tercümanlık yapar",
+   "skills": "İletişim, Dikkat, Empati, Hızlı düşünme, Gizlilik bilinci"
+  },
+  "ilgili_meslekler": {
+   "Dil, tarih ve kültür alanındaki diğer meslekler": [
+    "arkeolog",
+    "tarihci",
+    "kutuphaneci",
+    "dil-ve-edebiyat-uzmani",
+    "dilbilimci",
+    "sanat-tarihcisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "cevirmen"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Kamu kurumları",
+   "Televizyon kanalları",
+   "Okullar ve hastaneler"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Konuşmaları işaret diline çevirir"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Okul, hastane ve adliyede çeviri yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Etkinlik ve haberlerde tercümanlık yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Dil, tarih ve kültür",
+  "ad": "İşaret Dili Çevirmeni",
+  "kisa": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar."
+ }
+}

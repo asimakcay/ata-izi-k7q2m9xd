@@ -1,0 +1,220 @@
+{
+ "id": "aile-danismani",
+ "ad": "Aile Danışmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": null,
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "egitim-destek"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
+ "gunlukIsler": [
+  "Aile üyeleriyle görüşür",
+  "Çatışma ve iletişim sorunlarını anlar",
+  "Çözüm yolları önerir"
+ ],
+ "calismaKosullari": [
+  "Ailelerle birebir ve gizlilik içinde görüşülür"
+ ],
+ "rotaIdleri": [
+  "aile-danismani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "egitim-destek",
+   "ad": "Eğitim ve İnsanlara Destek"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "psikoloji-destek",
+  "ad": "Psikoloji ve insanlara destek"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "aile-danismani-rota-1",
+   "meslekId": "aile-danismani",
+   "ad": "Lise → Lisans → Aile danışmanlığı eğitimi",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Psikoloji ya da Psikolojik Danışmanlık ya da Sosyal Hizmet (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    },
+    {
+     "sira": 3,
+     "seviye": "sertifika",
+     "programAdi": "Aile danışmanlığı eğitimi",
+     "sureYil": null,
+     "girisKosulu": null,
+     "kazanilanUnvanBelge": null
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Aile Danışmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dinleme",
+  "Empati",
+  "İletişim",
+  "Tarafsızlık",
+  "Gizlilik bilinci"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Aile Danışmanı: Ne İş Yapar?",
+   "description": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
+   "og:title": "Aile Danışmanı: Ne İş Yapar?",
+   "og:description": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Aile Danışmanı nedir?",
+    "satirlar": [
+     "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
+     "Alan",
+     "Psikoloji ve insanlara destek",
+     "Eğitim yolu",
+     "Lise → Lisans → Aile danışmanlığı eğitimi",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Aile üyeleriyle görüşür",
+     "Çatışma ve iletişim sorunlarını anlar",
+     "Çözüm yolları önerir",
+     "Çalışma koşulları",
+     "Ailelerle birebir ve gizlilik içinde görüşülür",
+     "Gereken beceriler",
+     "Dinleme, Empati, İletişim, Tarafsızlık, Gizlilik bilinci"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans → Aile danışmanlığı eğitimi"
+    ]
+   },
+   {
+    "baslik": "Aile Danışmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Aile Danışmanı ne iş yapar?",
+     "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder. Başlıca işleri: aile üyeleriyle görüşür; çatışma ve iletişim sorunlarını anlar; çözüm yolları önerir.",
+     "Aile Danışmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Psikoloji ya da Psikolojik Danışmanlık ya da Sosyal Hizmet (lisans) (4 yıl) → Aile danışmanlığı eğitimi.",
+     "Aile Danışmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Aile Danışmanı için hangi beceriler gerekir?",
+     "Dinleme, Empati, İletişim, Tarafsızlık, Gizlilik bilinci."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Aile Danışmanı ne iş yapar?",
+    "cevap": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder. Başlıca işleri: aile üyeleriyle görüşür; çatışma ve iletişim sorunlarını anlar; çözüm yolları önerir."
+   },
+   {
+    "soru": "Aile Danışmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Psikoloji ya da Psikolojik Danışmanlık ya da Sosyal Hizmet (lisans) (4 yıl) → Aile danışmanlığı eğitimi."
+   },
+   {
+    "soru": "Aile Danışmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Aile Danışmanı için hangi beceriler gerekir?",
+    "cevap": "Dinleme, Empati, İletişim, Tarafsızlık, Gizlilik bilinci."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Aile Danışmanı",
+   "description": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
+   "responsibilities": "Aile üyeleriyle görüşür; Çatışma ve iletişim sorunlarını anlar; Çözüm yolları önerir",
+   "skills": "Dinleme, Empati, İletişim, Tarafsızlık, Gizlilik bilinci"
+  },
+  "ilgili_meslekler": {
+   "Psikoloji ve insanlara destek alanındaki diğer meslekler": [
+    "rehber-ogretmen",
+    "gerontolog",
+    "cocuk-gelisimi-uzmani",
+    "cocuk-bakim-uzmani",
+    "golge-ogretici"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "psikolog",
+    "sosyal-hizmet-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Aile danışma merkezleri",
+   "Belediyeler ve kamu kurumları",
+   "Özel danışmanlık büroları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Aile üyeleriyle görüşür"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Çatışma ve iletişim sorunlarını anlar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Çözüm yolları önerir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Psikoloji ve insanlara destek",
+  "ad": "Aile Danışmanı",
+  "kisa": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder."
+ }
+}

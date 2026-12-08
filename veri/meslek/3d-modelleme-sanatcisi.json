@@ -1,0 +1,253 @@
+{
+ "id": "3d-modelleme-sanatcisi",
+ "ad": "3D Modelleme Sanatçısı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "3 boyutlu modelleme",
+  "3d modelci",
+  "3d tasarimci"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "tasarim-sanat"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
+ "gunlukIsler": [
+  "Bilgisayarda 3D model oluşturur",
+  "Kaplama ve ışık düzenler",
+  "Modeli oyun veya animasyon ekibine verir"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında uzun süre çalışılır"
+ ],
+ "rotaIdleri": [
+  "3d-modelleme-sanatcisi-rota-1",
+  "3d-modelleme-sanatcisi-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "tasarim-gorsel",
+  "ad": "Tasarım ve görsel sanatlar"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "3d-modelleme-sanatcisi-rota-1",
+   "meslekId": "3d-modelleme-sanatcisi",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal",
+      "guzel-sanatlar-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Animasyon ya da Grafik Tasarım ya da Oyun Tasarımı (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "3D Modelleme Sanatçısı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "3d-modelleme-sanatcisi-rota-2",
+   "meslekId": "3d-modelleme-sanatcisi",
+   "ad": "Lise → Ön lisans (Bilgisayar Oyunları ve Animasyon)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Bilgisayar Oyunları ve Animasyon (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "3D düşünme",
+  "Yaratıcılık",
+  "Sabır",
+  "Dikkat",
+  "Yazılım kullanma"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "3D Modelleme Sanatçısı: Ne İş Yapar?",
+   "description": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
+   "og:title": "3D Modelleme Sanatçısı: Ne İş Yapar?",
+   "og:description": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "3D Modelleme Sanatçısı nedir?",
+    "satirlar": [
+     "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
+     "Alan",
+     "Tasarım ve görsel sanatlar",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Bilgisayarda 3D model oluşturur",
+     "Kaplama ve ışık düzenler",
+     "Modeli oyun veya animasyon ekibine verir",
+     "Çalışma koşulları",
+     "Bilgisayar başında uzun süre çalışılır",
+     "Gereken beceriler",
+     "3D düşünme, Yaratıcılık, Sabır, Dikkat, Yazılım kullanma"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Bilgisayar Oyunları ve Animasyon)"
+    ]
+   },
+   {
+    "baslik": "3D Modelleme Sanatçısı hakkında sık sorulan sorular",
+    "satirlar": [
+     "3D Modelleme Sanatçısı ne iş yapar?",
+     "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller. Başlıca işleri: bilgisayarda 3D model oluşturur; kaplama ve ışık düzenler; modeli oyun veya animasyon ekibine verir.",
+     "3D Modelleme Sanatçısı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Animasyon ya da Grafik Tasarım ya da Oyun Tasarımı (lisans) (4 yıl).",
+     "3D Modelleme Sanatçısı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi.",
+     "3D Modelleme Sanatçısı için hangi beceriler gerekir?",
+     "3D düşünme, Yaratıcılık, Sabır, Dikkat, Yazılım kullanma."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "3D Modelleme Sanatçısı ne iş yapar?",
+    "cevap": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller. Başlıca işleri: bilgisayarda 3D model oluşturur; kaplama ve ışık düzenler; modeli oyun veya animasyon ekibine verir."
+   },
+   {
+    "soru": "3D Modelleme Sanatçısı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Animasyon ya da Grafik Tasarım ya da Oyun Tasarımı (lisans) (4 yıl)."
+   },
+   {
+    "soru": "3D Modelleme Sanatçısı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi."
+   },
+   {
+    "soru": "3D Modelleme Sanatçısı için hangi beceriler gerekir?",
+    "cevap": "3D düşünme, Yaratıcılık, Sabır, Dikkat, Yazılım kullanma."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "3D Modelleme Sanatçısı",
+   "description": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
+   "responsibilities": "Bilgisayarda 3D model oluşturur; Kaplama ve ışık düzenler; Modeli oyun veya animasyon ekibine verir",
+   "skills": "3D düşünme, Yaratıcılık, Sabır, Dikkat, Yazılım kullanma"
+  },
+  "ilgili_meslekler": {
+   "Tasarım ve görsel sanatlar alanındaki diğer meslekler": [
+    "grafik-tasarimci",
+    "moda-tasarimcisi",
+    "ressam",
+    "heykeltiras",
+    "fotografci",
+    "taki-tasarimcisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "animasyon-sanatcisi",
+    "oyun-tasarimcisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Oyun ve animasyon stüdyoları",
+   "Reklam ajansları",
+   "Mimari görselleştirme firmaları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Bilgisayarda 3D model oluşturur"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Kaplama ve ışık düzenler"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Modeli oyun veya animasyon ekibine verir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tasarım ve görsel sanatlar",
+  "ad": "3D Modelleme Sanatçısı",
+  "kisa": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller."
+ }
+}

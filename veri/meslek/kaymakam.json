@@ -1,0 +1,223 @@
+{
+ "id": "kaymakam",
+ "ad": "Kaymakam (Kamu Yöneticisi)",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "mulki idare amiri"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "hukuk-guvenlik-toplum"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
+ "gunlukIsler": [
+  "İlçedeki kamu hizmetlerini koordine eder",
+  "Vatandaşların sorunlarını dinler",
+  "Afet ve güvenlik durumlarında yönetimi sağlar"
+ ],
+ "calismaKosullari": [
+  "Mesai saatleri dışında da görev çağrısı olabilir",
+  "Görev yeri ülke genelinde değişebilir"
+ ],
+ "rotaIdleri": [
+  "kaymakam-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "hukuk-guvenlik-toplum",
+   "ad": "Hukuk, Güvenlik ve Toplum"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "hukuk-adalet",
+  "ad": "Hukuk ve adalet"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "kaymakam-rota-1",
+   "meslekId": "kaymakam",
+   "ad": "Lise → Lisans → Kaymakamlık sınavı",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Hukuk ya da Siyasal Bilgiler ya da İktisat ya da İşletme (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    },
+    {
+     "sira": 3,
+     "seviye": "sertifika",
+     "programAdi": "Kaymakamlık sınavı",
+     "sureYil": null,
+     "girisKosulu": null,
+     "kazanilanUnvanBelge": null
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Kaymakam (Kamu Yöneticisi) olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Liderlik",
+  "İletişim",
+  "Karar verme",
+  "Organizasyon",
+  "Sorumluluk"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Kaymakam (Kamu Yöneticisi): Ne İş Yapar?",
+   "description": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
+   "og:title": "Kaymakam (Kamu Yöneticisi): Ne İş Yapar?",
+   "og:description": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Kaymakam (Kamu Yöneticisi) nedir?",
+    "satirlar": [
+     "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
+     "Alan",
+     "Hukuk ve adalet",
+     "Eğitim yolu",
+     "Lise → Lisans → Kaymakamlık sınavı",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "İlçedeki kamu hizmetlerini koordine eder",
+     "Vatandaşların sorunlarını dinler",
+     "Afet ve güvenlik durumlarında yönetimi sağlar",
+     "Çalışma koşulları",
+     "Mesai saatleri dışında da görev çağrısı olabilir",
+     "Görev yeri ülke genelinde değişebilir",
+     "Gereken beceriler",
+     "Liderlik, İletişim, Karar verme, Organizasyon, Sorumluluk"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans → Kaymakamlık sınavı"
+    ]
+   },
+   {
+    "baslik": "Kaymakam (Kamu Yöneticisi) hakkında sık sorulan sorular",
+    "satirlar": [
+     "Kaymakam (Kamu Yöneticisi) ne iş yapar?",
+     "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar. Başlıca işleri: i̇lçedeki kamu hizmetlerini koordine eder; vatandaşların sorunlarını dinler; afet ve güvenlik durumlarında yönetimi sağlar.",
+     "Kaymakam (Kamu Yöneticisi) nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk ya da Siyasal Bilgiler ya da İktisat ya da İşletme (lisans) (4 yıl) → Kaymakamlık sınavı.",
+     "Kaymakam (Kamu Yöneticisi) olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Kaymakam (Kamu Yöneticisi) için hangi beceriler gerekir?",
+     "Liderlik, İletişim, Karar verme, Organizasyon, Sorumluluk."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Kaymakam (Kamu Yöneticisi) ne iş yapar?",
+    "cevap": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar. Başlıca işleri: i̇lçedeki kamu hizmetlerini koordine eder; vatandaşların sorunlarını dinler; afet ve güvenlik durumlarında yönetimi sağlar."
+   },
+   {
+    "soru": "Kaymakam (Kamu Yöneticisi) nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk ya da Siyasal Bilgiler ya da İktisat ya da İşletme (lisans) (4 yıl) → Kaymakamlık sınavı."
+   },
+   {
+    "soru": "Kaymakam (Kamu Yöneticisi) olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Kaymakam (Kamu Yöneticisi) için hangi beceriler gerekir?",
+    "cevap": "Liderlik, İletişim, Karar verme, Organizasyon, Sorumluluk."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Kaymakam (Kamu Yöneticisi)",
+   "description": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
+   "responsibilities": "İlçedeki kamu hizmetlerini koordine eder; Vatandaşların sorunlarını dinler; Afet ve güvenlik durumlarında yönetimi sağlar",
+   "skills": "Liderlik, İletişim, Karar verme, Organizasyon, Sorumluluk"
+  },
+  "ilgili_meslekler": {
+   "Hukuk ve adalet alanındaki diğer meslekler": [
+    "avukat",
+    "hakim",
+    "savci",
+    "uluslararasi-iliskiler-uzmani",
+    "siyaset-bilimci",
+    "adliye-kalem-gorevlisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "kamu-yoneticisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "İlçe kaymakamlıkları",
+   "İçişleri Bakanlığı"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "İlçedeki kamu hizmetlerini koordine eder"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Vatandaşların sorunlarını dinler"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Afet ve güvenlik durumlarında yönetimi sağlar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Hukuk ve adalet",
+  "ad": "Kaymakam (Kamu Yöneticisi)",
+  "kisa": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar."
+ }
+}

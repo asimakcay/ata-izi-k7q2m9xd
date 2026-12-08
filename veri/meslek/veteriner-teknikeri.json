@@ -1,0 +1,222 @@
+{
+ "id": "veteriner-teknikeri",
+ "ad": "Veteriner Sağlık Teknikeri",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "veteriner sagligi teknikeri",
+  "veteriner teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "doga-tarim-cevre",
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
+ "gunlukIsler": [
+  "Hayvan bakımı ve hijyen sağlar",
+  "Aşı ve numune alma işlemlerine yardım eder",
+  "Hayvan sahiplerini bilgilendirir"
+ ],
+ "calismaKosullari": [
+  "Hayvanlarla doğrudan temas vardır",
+  "Klinik ve saha çalışması bir aradadır"
+ ],
+ "rotaIdleri": [
+  "veteriner-teknikeri-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "doga-tarim-cevre",
+   "ad": "Doğa, Tarım ve Çevre"
+  },
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "hayvan-tarim",
+  "ad": "Hayvanlar ve tarım"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "veteriner-teknikeri-rota-1",
+   "meslekId": "veteriner-teknikeri",
+   "ad": "Lise → Ön lisans (Veterinerlik)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Hayvan Yetiştiriciliği ve Sağlığı alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Veterinerlik ya da Laboratuvar ve Veteriner Sağlık (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Hayvan sevgisi",
+  "Sabır",
+  "El becerisi",
+  "Dikkat",
+  "Ekip çalışması"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Veteriner Sağlık Teknikeri: Ne İş Yapar?",
+   "description": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
+   "og:title": "Veteriner Sağlık Teknikeri: Ne İş Yapar?",
+   "og:description": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Veteriner Sağlık Teknikeri nedir?",
+    "satirlar": [
+     "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
+     "Alan",
+     "Hayvanlar ve tarım",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Veterinerlik)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Hayvan bakımı ve hijyen sağlar",
+     "Aşı ve numune alma işlemlerine yardım eder",
+     "Hayvan sahiplerini bilgilendirir",
+     "Çalışma koşulları",
+     "Hayvanlarla doğrudan temas vardır",
+     "Klinik ve saha çalışması bir aradadır",
+     "Gereken beceriler",
+     "Hayvan sevgisi, Sabır, El becerisi, Dikkat, Ekip çalışması"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Veterinerlik)"
+    ]
+   },
+   {
+    "baslik": "Veteriner Sağlık Teknikeri hakkında sık sorulan sorular",
+    "satirlar": [
+     "Veteriner Sağlık Teknikeri ne iş yapar?",
+     "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur. Başlıca işleri: hayvan bakımı ve hijyen sağlar; aşı ve numune alma işlemlerine yardım eder; hayvan sahiplerini bilgilendirir.",
+     "Veteriner Sağlık Teknikeri nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Hayvan Yetiştiriciliği ve Sağlığı alanı) (4 yıl) → Veterinerlik ya da Laboratuvar ve Veteriner Sağlık (ön lisans) (2 yıl).",
+     "Veteriner Sağlık Teknikeri olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi.",
+     "Veteriner Sağlık Teknikeri için hangi beceriler gerekir?",
+     "Hayvan sevgisi, Sabır, El becerisi, Dikkat, Ekip çalışması."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Veteriner Sağlık Teknikeri ne iş yapar?",
+    "cevap": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur. Başlıca işleri: hayvan bakımı ve hijyen sağlar; aşı ve numune alma işlemlerine yardım eder; hayvan sahiplerini bilgilendirir."
+   },
+   {
+    "soru": "Veteriner Sağlık Teknikeri nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Hayvan Yetiştiriciliği ve Sağlığı alanı) (4 yıl) → Veterinerlik ya da Laboratuvar ve Veteriner Sağlık (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Veteriner Sağlık Teknikeri olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Veteriner Sağlık Teknikeri için hangi beceriler gerekir?",
+    "cevap": "Hayvan sevgisi, Sabır, El becerisi, Dikkat, Ekip çalışması."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Veteriner Sağlık Teknikeri",
+   "description": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
+   "responsibilities": "Hayvan bakımı ve hijyen sağlar; Aşı ve numune alma işlemlerine yardım eder; Hayvan sahiplerini bilgilendirir",
+   "skills": "Hayvan sevgisi, Sabır, El becerisi, Dikkat, Ekip çalışması"
+  },
+  "ilgili_meslekler": {
+   "Hayvanlar ve tarım alanındaki diğer meslekler": [
+    "hayvan-bakicisi",
+    "hayvan-egitmeni",
+    "ciftci",
+    "ziraat-muhendisi",
+    "bahcivan",
+    "arici"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "veteriner-hekim",
+    "hayvancilik-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Veteriner klinikleri",
+   "Çiftlikler",
+   "Hayvan barınakları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Hayvan bakımı ve hijyen sağlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Aşı ve numune alma işlemlerine yardım eder"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Hayvan sahiplerini bilgilendirir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Hayvanlar ve tarım",
+  "ad": "Veteriner Sağlık Teknikeri",
+  "kisa": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur."
+ }
+}

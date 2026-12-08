@@ -1,0 +1,215 @@
+{
+ "id": "arama-kurtarma-uzmani",
+ "ad": "Arama Kurtarma Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "arama kurtarmaci"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "hukuk-guvenlik-toplum"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
+ "gunlukIsler": [
+  "Arama ve kurtarma operasyonu yapar",
+  "İlk yardım uygular",
+  "Eğitim ve hazırlık çalışmaları yürütür"
+ ],
+ "calismaKosullari": [
+  "Afet anında zorlu ve tehlikeli koşullarda çalışılır"
+ ],
+ "rotaIdleri": [
+  "arama-kurtarma-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "hukuk-guvenlik-toplum",
+   "ad": "Hukuk, Güvenlik ve Toplum"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "guvenlik-kurtarma",
+  "ad": "Güvenlik ve kurtarma"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "arama-kurtarma-uzmani-rota-1",
+   "meslekId": "arama-kurtarma-uzmani",
+   "ad": "Lise → Ön lisans (Arama Kurtarma)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Güvenlik alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Arama Kurtarma (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [
+    "Ayrıca gerekebilir: AKUT / AFAD eğitimleri"
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Cesaret",
+  "Fiziksel dayanıklılık",
+  "Sakinlik",
+  "İlk yardım",
+  "Takım çalışması"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Arama Kurtarma Uzmanı: Ne İş Yapar?",
+   "description": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
+   "og:title": "Arama Kurtarma Uzmanı: Ne İş Yapar?",
+   "og:description": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Arama Kurtarma Uzmanı nedir?",
+    "satirlar": [
+     "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
+     "Alan",
+     "Güvenlik ve kurtarma",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Arama Kurtarma)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Arama ve kurtarma operasyonu yapar",
+     "İlk yardım uygular",
+     "Eğitim ve hazırlık çalışmaları yürütür",
+     "Çalışma koşulları",
+     "Afet anında zorlu ve tehlikeli koşullarda çalışılır",
+     "Gereken beceriler",
+     "Cesaret, Fiziksel dayanıklılık, Sakinlik, İlk yardım, Takım çalışması"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Arama Kurtarma)"
+    ]
+   },
+   {
+    "baslik": "Arama Kurtarma Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Arama Kurtarma Uzmanı ne iş yapar?",
+     "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır. Başlıca işleri: arama ve kurtarma operasyonu yapar; i̇lk yardım uygular; eğitim ve hazırlık çalışmaları yürütür.",
+     "Arama Kurtarma Uzmanı nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Güvenlik alanı) (4 yıl) → Arama Kurtarma (ön lisans) (2 yıl).",
+     "Arama Kurtarma Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Arama Kurtarma Uzmanı için hangi beceriler gerekir?",
+     "Cesaret, Fiziksel dayanıklılık, Sakinlik, İlk yardım, Takım çalışması."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Arama Kurtarma Uzmanı ne iş yapar?",
+    "cevap": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır. Başlıca işleri: arama ve kurtarma operasyonu yapar; i̇lk yardım uygular; eğitim ve hazırlık çalışmaları yürütür."
+   },
+   {
+    "soru": "Arama Kurtarma Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Güvenlik alanı) (4 yıl) → Arama Kurtarma (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Arama Kurtarma Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Arama Kurtarma Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Cesaret, Fiziksel dayanıklılık, Sakinlik, İlk yardım, Takım çalışması."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Arama Kurtarma Uzmanı",
+   "description": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
+   "responsibilities": "Arama ve kurtarma operasyonu yapar; İlk yardım uygular; Eğitim ve hazırlık çalışmaları yürütür",
+   "skills": "Cesaret, Fiziksel dayanıklılık, Sakinlik, İlk yardım, Takım çalışması"
+  },
+  "ilgili_meslekler": {
+   "Güvenlik ve kurtarma alanındaki diğer meslekler": [
+    "polis",
+    "asker",
+    "itfaiyeci",
+    "jandarma",
+    "sahil-guvenlik-gorevlisi",
+    "guvenlik-gorevlisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "arama-kurtarma-gorevlisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "AFAD",
+   "İtfaiye",
+   "Arama kurtarma dernekleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Arama ve kurtarma operasyonu yapar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "İlk yardım uygular"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Eğitim ve hazırlık çalışmaları yürütür"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Güvenlik ve kurtarma",
+  "ad": "Arama Kurtarma Uzmanı",
+  "kisa": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır."
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "id": "geri-donusum-uzmani",
+ "ad": "Atık Yönetimi ve Geri Dönüşüm Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "atik yonetimi uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "doga-tarim-cevre"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
+ "gunlukIsler": [
+  "Atık toplama ve ayırma sistemlerini planlar",
+  "Geri dönüşüm tesislerinin işleyişini denetler",
+  "İnsanlara sıfır atık eğitimi verir"
+ ],
+ "calismaKosullari": [
+  "Ofiste ve tesis sahasında çalışılır"
+ ],
+ "rotaIdleri": [
+  "geri-donusum-uzmani-rota-1",
+  "geri-donusum-uzmani-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "doga-tarim-cevre",
+   "ad": "Doğa, Tarım ve Çevre"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "bilim-doga",
+  "ad": "Bilim, doğa ve çevre"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "geri-donusum-uzmani-rota-1",
+   "meslekId": "geri-donusum-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Çevre Mühendisliği ya da Kimya Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Atık Yönetimi ve Geri Dönüşüm Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "geri-donusum-uzmani-rota-2",
+   "meslekId": "geri-donusum-uzmani",
+   "ad": "Lise → Ön lisans (Çevre Koruma ve Kontrol)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Çevre Koruma alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Çevre Koruma ve Kontrol (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Planlama",
+  "Dikkat",
+  "Doğaya duyarlılık",
+  "İletişim",
+  "Organizasyon"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Atık Yönetimi ve Geri Dönüşüm Uzmanı: Ne İş Yapar?",
+   "description": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
+   "og:title": "Atık Yönetimi ve Geri Dönüşüm Uzmanı: Ne İş Yapar?",
+   "og:description": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Atık Yönetimi ve Geri Dönüşüm Uzmanı nedir?",
+    "satirlar": [
+     "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
+     "Alan",
+     "Bilim, doğa ve çevre",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Atık toplama ve ayırma sistemlerini planlar",
+     "Geri dönüşüm tesislerinin işleyişini denetler",
+     "İnsanlara sıfır atık eğitimi verir",
+     "Çalışma koşulları",
+     "Ofiste ve tesis sahasında çalışılır",
+     "Gereken beceriler",
+     "Planlama, Dikkat, Doğaya duyarlılık, İletişim, Organizasyon"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Çevre Koruma ve Kontrol)"
+    ]
+   },
+   {
+    "baslik": "Atık Yönetimi ve Geri Dönüşüm Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Atık Yönetimi ve Geri Dönüşüm Uzmanı ne iş yapar?",
+     "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar. Başlıca işleri: atık toplama ve ayırma sistemlerini planlar; geri dönüşüm tesislerinin işleyişini denetler; i̇nsanlara sıfır atık eğitimi verir.",
+     "Atık Yönetimi ve Geri Dönüşüm Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Çevre Mühendisliği ya da Kimya Mühendisliği (lisans) (4 yıl).",
+     "Atık Yönetimi ve Geri Dönüşüm Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Atık Yönetimi ve Geri Dönüşüm Uzmanı için hangi beceriler gerekir?",
+     "Planlama, Dikkat, Doğaya duyarlılık, İletişim, Organizasyon."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Atık Yönetimi ve Geri Dönüşüm Uzmanı ne iş yapar?",
+    "cevap": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar. Başlıca işleri: atık toplama ve ayırma sistemlerini planlar; geri dönüşüm tesislerinin işleyişini denetler; i̇nsanlara sıfır atık eğitimi verir."
+   },
+   {
+    "soru": "Atık Yönetimi ve Geri Dönüşüm Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Çevre Mühendisliği ya da Kimya Mühendisliği (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Atık Yönetimi ve Geri Dönüşüm Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Atık Yönetimi ve Geri Dönüşüm Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Planlama, Dikkat, Doğaya duyarlılık, İletişim, Organizasyon."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Atık Yönetimi ve Geri Dönüşüm Uzmanı",
+   "description": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
+   "responsibilities": "Atık toplama ve ayırma sistemlerini planlar; Geri dönüşüm tesislerinin işleyişini denetler; İnsanlara sıfır atık eğitimi verir",
+   "skills": "Planlama, Dikkat, Doğaya duyarlılık, İletişim, Organizasyon"
+  },
+  "ilgili_meslekler": {
+   "Bilim, doğa ve çevre alanındaki diğer meslekler": [
+    "bilim-insani",
+    "biyolog",
+    "kimyager",
+    "fizikci",
+    "astronom",
+    "jeoloji-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "cevre-muhendisi",
+    "cevre-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Belediyeler",
+   "Geri dönüşüm tesisleri",
+   "Sanayi kuruluşları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Atık toplama ve ayırma sistemlerini planlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Geri dönüşüm tesislerinin işleyişini denetler"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "İnsanlara sıfır atık eğitimi verir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Bilim, doğa ve çevre",
+  "ad": "Atık Yönetimi ve Geri Dönüşüm Uzmanı",
+  "kisa": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar."
+ }
+}

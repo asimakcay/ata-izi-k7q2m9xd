@@ -1,0 +1,219 @@
+{
+ "id": "haber-spikeri",
+ "ad": "Haber Spikeri ve Sunucu",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "spiker",
+  "haber sunucusu"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "medya-dil-iletisim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
+ "gunlukIsler": [
+  "Haber metnini hazırlar ve okur",
+  "Canlı yayında programı yönetir",
+  "Konuklarla görüşme yapar"
+ ],
+ "calismaKosullari": [
+  "Canlı yayında hızlı ve doğru konuşmak gerekir",
+  "Vardiyalı ve hafta sonu çalışılabilir"
+ ],
+ "rotaIdleri": [
+  "haber-spikeri-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "medya-dil-iletisim",
+   "ad": "Medya, Dil ve İletişim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "medya-icerik",
+  "ad": "Medya, yazarlık ve içerik üretimi"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "haber-spikeri-rota-1",
+   "meslekId": "haber-spikeri",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İletişim ya da Radyo-Televizyon ya da Gazetecilik (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Haber Spikeri ve Sunucu olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Net konuşma",
+  "Sakinlik",
+  "İletişim",
+  "Hızlı düşünme",
+  "Sunum yapma"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Haber Spikeri ve Sunucu: Ne İş Yapar?",
+   "description": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
+   "og:title": "Haber Spikeri ve Sunucu: Ne İş Yapar?",
+   "og:description": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Haber Spikeri ve Sunucu nedir?",
+    "satirlar": [
+     "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
+     "Alan",
+     "Medya, yazarlık ve içerik üretimi",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Haber metnini hazırlar ve okur",
+     "Canlı yayında programı yönetir",
+     "Konuklarla görüşme yapar",
+     "Çalışma koşulları",
+     "Canlı yayında hızlı ve doğru konuşmak gerekir",
+     "Vardiyalı ve hafta sonu çalışılabilir",
+     "Gereken beceriler",
+     "Net konuşma, Sakinlik, İletişim, Hızlı düşünme, Sunum yapma"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Haber Spikeri ve Sunucu hakkında sık sorulan sorular",
+    "satirlar": [
+     "Haber Spikeri ve Sunucu ne iş yapar?",
+     "Televizyon ve radyoda haber, program ve etkinlikleri sunar. Başlıca işleri: haber metnini hazırlar ve okur; canlı yayında programı yönetir; konuklarla görüşme yapar.",
+     "Haber Spikeri ve Sunucu nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İletişim ya da Radyo-Televizyon ya da Gazetecilik (lisans) (4 yıl).",
+     "Haber Spikeri ve Sunucu olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Haber Spikeri ve Sunucu için hangi beceriler gerekir?",
+     "Net konuşma, Sakinlik, İletişim, Hızlı düşünme, Sunum yapma."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Haber Spikeri ve Sunucu ne iş yapar?",
+    "cevap": "Televizyon ve radyoda haber, program ve etkinlikleri sunar. Başlıca işleri: haber metnini hazırlar ve okur; canlı yayında programı yönetir; konuklarla görüşme yapar."
+   },
+   {
+    "soru": "Haber Spikeri ve Sunucu nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İletişim ya da Radyo-Televizyon ya da Gazetecilik (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Haber Spikeri ve Sunucu olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Haber Spikeri ve Sunucu için hangi beceriler gerekir?",
+    "cevap": "Net konuşma, Sakinlik, İletişim, Hızlı düşünme, Sunum yapma."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Haber Spikeri ve Sunucu",
+   "description": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
+   "responsibilities": "Haber metnini hazırlar ve okur; Canlı yayında programı yönetir; Konuklarla görüşme yapar",
+   "skills": "Net konuşma, Sakinlik, İletişim, Hızlı düşünme, Sunum yapma"
+  },
+  "ilgili_meslekler": {
+   "Medya, yazarlık ve içerik üretimi alanındaki diğer meslekler": [
+    "yazar",
+    "sair",
+    "gazeteci",
+    "kameraman",
+    "video-editoru",
+    "icerik-ureticisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "sunucu"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Televizyon ve radyo kanalları",
+   "Dijital yayın platformları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Haber metnini hazırlar ve okur"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Canlı yayında programı yönetir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Konuklarla görüşme yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Medya, yazarlık ve içerik üretimi",
+  "ad": "Haber Spikeri ve Sunucu",
+  "kisa": "Televizyon ve radyoda haber, program ve etkinlikleri sunar."
+ }
+}

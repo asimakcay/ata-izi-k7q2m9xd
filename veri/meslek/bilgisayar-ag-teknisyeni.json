@@ -1,0 +1,242 @@
+{
+ "id": "bilgisayar-ag-teknisyeni",
+ "ad": "Bilgisayar ve Ağ Teknisyeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "ag teknisyeni",
+  "bilgisayar teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
+ "gunlukIsler": [
+  "Bilgisayar ve ağ cihazlarını kurar",
+  "Arızaları bulur",
+  "Kablolama ve yazılım yüklemesi yapar"
+ ],
+ "calismaKosullari": [
+  "Kurulum için kurum ve evlere gidilir",
+  "Kablolama ve donanım işlerinde elle çalışılır"
+ ],
+ "rotaIdleri": [
+  "bilgisayar-ag-teknisyeni-rota-1",
+  "bilgisayar-ag-teknisyeni-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "soyut-cozumleme",
+  "ad": "Bilgisayar ve teknoloji"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "bilgisayar-ag-teknisyeni-rota-1",
+   "meslekId": "bilgisayar-ag-teknisyeni",
+   "ad": "Lise → Ön lisans (Bilgisayar Teknolojisi)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Bilgisayar Teknolojisi ya da Ağ ve Sistem (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "bilgisayar-ag-teknisyeni-rota-2",
+   "meslekId": "bilgisayar-ag-teknisyeni",
+   "ad": "MESEM (usta-çırak)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "mesleki-egitim-merkezi",
+     "programAdi": "Mesleki Eğitim Merkezi (MESEM)",
+     "sureYil": 4,
+     "girisKosulu": "Ortaokul mezuniyeti ve bir işletmeyle çıraklık sözleşmesi",
+     "kazanilanUnvanBelge": "Kalfalık ve ustalık belgesi (fark dersleriyle lise diploması da alınabilir)",
+     "liseTuruIdleri": [
+      "mesem"
+     ]
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "Haftanın büyük bölümü işletmede çalışarak ve ücret alarak meslek öğrenilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Teknik beceri",
+  "Problem çözme",
+  "Sabır",
+  "Dikkat",
+  "İletişim"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Bilgisayar ve Ağ Teknisyeni: Ne İş Yapar?",
+   "description": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
+   "og:title": "Bilgisayar ve Ağ Teknisyeni: Ne İş Yapar?",
+   "og:description": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilgisayar ve Ağ Teknisyeni nedir?",
+    "satirlar": [
+     "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
+     "Alan",
+     "Bilgisayar ve teknoloji",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Bilgisayar Teknolojisi)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Bilgisayar ve ağ cihazlarını kurar",
+     "Arızaları bulur",
+     "Kablolama ve yazılım yüklemesi yapar",
+     "Çalışma koşulları",
+     "Kurulum için kurum ve evlere gidilir",
+     "Kablolama ve donanım işlerinde elle çalışılır",
+     "Gereken beceriler",
+     "Teknik beceri, Problem çözme, Sabır, Dikkat, İletişim"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Bilgisayar Teknolojisi)",
+     "MESEM (usta-çırak)"
+    ]
+   },
+   {
+    "baslik": "Bilgisayar ve Ağ Teknisyeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Bilgisayar ve Ağ Teknisyeni ne iş yapar?",
+     "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir. Başlıca işleri: bilgisayar ve ağ cihazlarını kurar; arızaları bulur; kablolama ve yazılım yüklemesi yapar.",
+     "Bilgisayar ve Ağ Teknisyeni nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı) (4 yıl) → Bilgisayar Teknolojisi ya da Ağ ve Sistem (ön lisans) (2 yıl).",
+     "Bilgisayar ve Ağ Teknisyeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM).",
+     "Bilgisayar ve Ağ Teknisyeni için hangi beceriler gerekir?",
+     "Teknik beceri, Problem çözme, Sabır, Dikkat, İletişim."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Bilgisayar ve Ağ Teknisyeni ne iş yapar?",
+    "cevap": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir. Başlıca işleri: bilgisayar ve ağ cihazlarını kurar; arızaları bulur; kablolama ve yazılım yüklemesi yapar."
+   },
+   {
+    "soru": "Bilgisayar ve Ağ Teknisyeni nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri alanı) (4 yıl) → Bilgisayar Teknolojisi ya da Ağ ve Sistem (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "Bilgisayar ve Ağ Teknisyeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)."
+   },
+   {
+    "soru": "Bilgisayar ve Ağ Teknisyeni için hangi beceriler gerekir?",
+    "cevap": "Teknik beceri, Problem çözme, Sabır, Dikkat, İletişim."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Bilgisayar ve Ağ Teknisyeni",
+   "description": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
+   "responsibilities": "Bilgisayar ve ağ cihazlarını kurar; Arızaları bulur; Kablolama ve yazılım yüklemesi yapar",
+   "skills": "Teknik beceri, Problem çözme, Sabır, Dikkat, İletişim"
+  },
+  "ilgili_meslekler": {
+   "Bilgisayar ve teknoloji alanındaki diğer meslekler": [
+    "yazilim-gelistirici",
+    "bilgisayar-muhendisi",
+    "yapay-zeka-uzmani",
+    "siber-guvenlik-uzmani",
+    "robotik-muhendisi",
+    "veri-bilimci"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "ag-ve-sistem-teknikeri",
+    "bilgisayar-teknik-servis"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Bilgi işlem servisleri",
+   "İnternet servis sağlayıcıları",
+   "Teknik servis firmaları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Bilgisayar ve ağ cihazlarını kurar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Arızaları bulur"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kablolama ve yazılım yüklemesi yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Bilgisayar ve teknoloji",
+  "ad": "Bilgisayar ve Ağ Teknisyeni",
+  "kisa": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir."
+ }
+}

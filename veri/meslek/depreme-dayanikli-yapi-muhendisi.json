@@ -1,0 +1,227 @@
+{
+ "id": "depreme-dayanikli-yapi-muhendisi",
+ "ad": "Depreme Dayanıklı Yapı Mühendisi",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "deprem muhendisi"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "yapi-mekan",
+  "teknoloji-uretim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
+ "gunlukIsler": [
+  "Yapı ve zemin hesaplarını yapar",
+  "Güçlendirme projeleri hazırlar",
+  "Yeni deprem teknolojilerini uygular"
+ ],
+ "calismaKosullari": [
+  "Ofiste hesap ve çizim ile şantiye denetimi bir aradadır",
+  "Kararlar can güvenliğini doğrudan etkiler"
+ ],
+ "rotaIdleri": [
+  "depreme-dayanikli-yapi-muhendisi-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "yapi-mekan",
+   "ad": "Yapı ve Mekân"
+  },
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "tasarim-yapi",
+  "ad": "Mimarlık ve mekân tasarımı"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "depreme-dayanikli-yapi-muhendisi-rota-1",
+   "meslekId": "depreme-dayanikli-yapi-muhendisi",
+   "ad": "Lise → İnşaat Mühendisliği → Deprem Mühendisliği lisansüstü",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İnşaat Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    },
+    {
+     "sira": 3,
+     "seviye": "lisansustu",
+     "programAdi": "Deprem Mühendisliği lisansüstü",
+     "sureYil": null,
+     "girisKosulu": null,
+     "kazanilanUnvanBelge": null
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Depreme Dayanıklı Yapı Mühendisi mesleğine en doğrudan İnşaat Mühendisliği programından ulaşılır.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Matematik",
+  "Analiz",
+  "Problem çözme",
+  "Teknik çizim",
+  "Sorumluluk"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Depreme Dayanıklı Yapı Mühendisi: Ne İş Yapar?",
+   "description": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
+   "og:title": "Depreme Dayanıklı Yapı Mühendisi: Ne İş Yapar?",
+   "og:description": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Depreme Dayanıklı Yapı Mühendisi nedir?",
+    "satirlar": [
+     "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
+     "Alan",
+     "Mimarlık ve mekân tasarımı",
+     "Eğitim yolu",
+     "Lise → İnşaat Mühendisliği → Deprem Mühendisliği lisansüstü",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Yapı ve zemin hesaplarını yapar",
+     "Güçlendirme projeleri hazırlar",
+     "Yeni deprem teknolojilerini uygular",
+     "Çalışma koşulları",
+     "Ofiste hesap ve çizim ile şantiye denetimi bir aradadır",
+     "Kararlar can güvenliğini doğrudan etkiler",
+     "Gereken beceriler",
+     "Matematik, Analiz, Problem çözme, Teknik çizim, Sorumluluk"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → İnşaat Mühendisliği → Deprem Mühendisliği lisansüstü"
+    ]
+   },
+   {
+    "baslik": "Depreme Dayanıklı Yapı Mühendisi hakkında sık sorulan sorular",
+    "satirlar": [
+     "Depreme Dayanıklı Yapı Mühendisi ne iş yapar?",
+     "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar. Başlıca işleri: yapı ve zemin hesaplarını yapar; güçlendirme projeleri hazırlar; yeni deprem teknolojilerini uygular.",
+     "Depreme Dayanıklı Yapı Mühendisi nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → İnşaat Mühendisliği (lisans) (4 yıl) → Deprem Mühendisliği lisansüstü.",
+     "Depreme Dayanıklı Yapı Mühendisi olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
+     "Depreme Dayanıklı Yapı Mühendisi için hangi beceriler gerekir?",
+     "Matematik, Analiz, Problem çözme, Teknik çizim, Sorumluluk."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Depreme Dayanıklı Yapı Mühendisi ne iş yapar?",
+    "cevap": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar. Başlıca işleri: yapı ve zemin hesaplarını yapar; güçlendirme projeleri hazırlar; yeni deprem teknolojilerini uygular."
+   },
+   {
+    "soru": "Depreme Dayanıklı Yapı Mühendisi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → İnşaat Mühendisliği (lisans) (4 yıl) → Deprem Mühendisliği lisansüstü."
+   },
+   {
+    "soru": "Depreme Dayanıklı Yapı Mühendisi olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "Depreme Dayanıklı Yapı Mühendisi için hangi beceriler gerekir?",
+    "cevap": "Matematik, Analiz, Problem çözme, Teknik çizim, Sorumluluk."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Depreme Dayanıklı Yapı Mühendisi",
+   "description": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
+   "responsibilities": "Yapı ve zemin hesaplarını yapar; Güçlendirme projeleri hazırlar; Yeni deprem teknolojilerini uygular",
+   "skills": "Matematik, Analiz, Problem çözme, Teknik çizim, Sorumluluk"
+  },
+  "ilgili_meslekler": {
+   "Mimarlık ve mekân tasarımı alanındaki diğer meslekler": [
+    "mimar",
+    "ic-mimar",
+    "peyzaj-mimari",
+    "sehir-plancisi",
+    "harita-muhendisi",
+    "restorator"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "insaat-muhendisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Mühendislik büroları",
+   "Yapı denetim firmaları",
+   "Kamu kurumları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Yapı ve zemin hesaplarını yapar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Güçlendirme projeleri hazırlar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Yeni deprem teknolojilerini uygular"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Mimarlık ve mekân tasarımı",
+  "ad": "Depreme Dayanıklı Yapı Mühendisi",
+  "kisa": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar."
+ }
+}

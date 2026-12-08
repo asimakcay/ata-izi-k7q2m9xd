@@ -1,0 +1,252 @@
+{
+ "id": "gumruk-musaviri",
+ "ad": "Gümrük Müşaviri",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "gumrukcu"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "is-ticaret-girisimcilik",
+  "ulasim-havacilik-uzay"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
+ "gunlukIsler": [
+  "Gümrük belgelerini hazırlar",
+  "Vergi ve harçları hesaplar",
+  "Şirket ve gümrük arasında bağlantı kurar"
+ ],
+ "calismaKosullari": [
+  "Gümrük idarelerinde ve ofiste belgelerle çalışılır",
+  "Mevzuat sık değiştiği için güncel kalmak gerekir"
+ ],
+ "rotaIdleri": [
+  "gumruk-musaviri-rota-1",
+  "gumruk-musaviri-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "is-ticaret-girisimcilik",
+   "ad": "İş, Ticaret ve Girişimcilik"
+  },
+  {
+   "id": "ulasim-havacilik-uzay",
+   "ad": "Ulaşım, Havacılık ve Uzay"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ticaret-girisim",
+  "ad": "Ticaret, işletme ve girişimcilik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "gumruk-musaviri-rota-1",
+   "meslekId": "gumruk-musaviri",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Uluslararası Ticaret ya da Maliye (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (eşit ağırlık puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Gümrük Müşaviri olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "gumruk-musaviri-rota-2",
+   "meslekId": "gumruk-musaviri",
+   "ad": "Lise → Ön lisans (Gümrük İşletme)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Gümrük İşletme (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla)",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dikkat",
+  "Düzenli çalışma",
+  "Hukuk bilgisi",
+  "İletişim",
+  "Analiz"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Gümrük Müşaviri: Ne İş Yapar?",
+   "description": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
+   "og:title": "Gümrük Müşaviri: Ne İş Yapar?",
+   "og:description": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Gümrük Müşaviri nedir?",
+    "satirlar": [
+     "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
+     "Alan",
+     "Ticaret, işletme ve girişimcilik",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Gümrük belgelerini hazırlar",
+     "Vergi ve harçları hesaplar",
+     "Şirket ve gümrük arasında bağlantı kurar",
+     "Çalışma koşulları",
+     "Gümrük idarelerinde ve ofiste belgelerle çalışılır",
+     "Mevzuat sık değiştiği için güncel kalmak gerekir",
+     "Gereken beceriler",
+     "Dikkat, Düzenli çalışma, Hukuk bilgisi, İletişim, Analiz"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Gümrük İşletme)"
+    ]
+   },
+   {
+    "baslik": "Gümrük Müşaviri hakkında sık sorulan sorular",
+    "satirlar": [
+     "Gümrük Müşaviri ne iş yapar?",
+     "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür. Başlıca işleri: gümrük belgelerini hazırlar; vergi ve harçları hesaplar; şirket ve gümrük arasında bağlantı kurar.",
+     "Gümrük Müşaviri nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi (4 yıl) → Uluslararası Ticaret ya da Maliye (lisans) (4 yıl).",
+     "Gümrük Müşaviri olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi.",
+     "Gümrük Müşaviri için hangi beceriler gerekir?",
+     "Dikkat, Düzenli çalışma, Hukuk bilgisi, İletişim, Analiz."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Gümrük Müşaviri ne iş yapar?",
+    "cevap": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür. Başlıca işleri: gümrük belgelerini hazırlar; vergi ve harçları hesaplar; şirket ve gümrük arasında bağlantı kurar."
+   },
+   {
+    "soru": "Gümrük Müşaviri nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → Uluslararası Ticaret ya da Maliye (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Gümrük Müşaviri olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi."
+   },
+   {
+    "soru": "Gümrük Müşaviri için hangi beceriler gerekir?",
+    "cevap": "Dikkat, Düzenli çalışma, Hukuk bilgisi, İletişim, Analiz."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Gümrük Müşaviri",
+   "description": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
+   "responsibilities": "Gümrük belgelerini hazırlar; Vergi ve harçları hesaplar; Şirket ve gümrük arasında bağlantı kurar",
+   "skills": "Dikkat, Düzenli çalışma, Hukuk bilgisi, İletişim, Analiz"
+  },
+  "ilgili_meslekler": {
+   "Ticaret, işletme ve girişimcilik alanındaki diğer meslekler": [
+    "girisimci",
+    "esnaf",
+    "restoran-isletmecisi",
+    "kafe-isletmecisi",
+    "e-ticaret-isletmecisi",
+    "emlak-danismani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "dis-ticaret-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Gümrük müşavirliği firmaları",
+   "Lojistik ve dış ticaret şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Gümrük belgelerini hazırlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Vergi ve harçları hesaplar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Şirket ve gümrük arasında bağlantı kurar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Ticaret, işletme ve girişimcilik",
+  "ad": "Gümrük Müşaviri",
+  "kisa": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür."
+ }
+}

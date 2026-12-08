@@ -1,0 +1,218 @@
+{
+ "id": "kariyer-danismani",
+ "ad": "Kariyer Danışmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "kariyer kocu"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "egitim-destek"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
+ "gunlukIsler": [
+  "İlgi ve yetenek değerlendirmesi yapar",
+  "Meslek ve eğitim seçeneklerini tanıtır",
+  "Kariyer planı hazırlar"
+ ],
+ "calismaKosullari": [
+  "Birebir görüşmeler ve atölyeler yapılır"
+ ],
+ "rotaIdleri": [
+  "kariyer-danismani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "egitim-destek",
+   "ad": "Eğitim ve İnsanlara Destek"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "psikoloji-destek",
+  "ad": "Psikoloji ve insanlara destek"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "kariyer-danismani-rota-1",
+   "meslekId": "kariyer-danismani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "sosyal-bilimler-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Psikolojik Danışmanlık ya da Psikoloji ya da Eğitim Bilimleri (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Kariyer Danışmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dinleme",
+  "İletişim",
+  "Analiz",
+  "Empati",
+  "Planlama"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Kariyer Danışmanı: Ne İş Yapar?",
+   "description": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
+   "og:title": "Kariyer Danışmanı: Ne İş Yapar?",
+   "og:description": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Kariyer Danışmanı nedir?",
+    "satirlar": [
+     "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
+     "Alan",
+     "Psikoloji ve insanlara destek",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "İlgi ve yetenek değerlendirmesi yapar",
+     "Meslek ve eğitim seçeneklerini tanıtır",
+     "Kariyer planı hazırlar",
+     "Çalışma koşulları",
+     "Birebir görüşmeler ve atölyeler yapılır",
+     "Gereken beceriler",
+     "Dinleme, İletişim, Analiz, Empati, Planlama"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Kariyer Danışmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Kariyer Danışmanı ne iş yapar?",
+     "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder. Başlıca işleri: i̇lgi ve yetenek değerlendirmesi yapar; meslek ve eğitim seçeneklerini tanıtır; kariyer planı hazırlar.",
+     "Kariyer Danışmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Psikolojik Danışmanlık ya da Psikoloji ya da Eğitim Bilimleri (lisans) (4 yıl).",
+     "Kariyer Danışmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Kariyer Danışmanı için hangi beceriler gerekir?",
+     "Dinleme, İletişim, Analiz, Empati, Planlama."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Kariyer Danışmanı ne iş yapar?",
+    "cevap": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder. Başlıca işleri: i̇lgi ve yetenek değerlendirmesi yapar; meslek ve eğitim seçeneklerini tanıtır; kariyer planı hazırlar."
+   },
+   {
+    "soru": "Kariyer Danışmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Psikolojik Danışmanlık ya da Psikoloji ya da Eğitim Bilimleri (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Kariyer Danışmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Kariyer Danışmanı için hangi beceriler gerekir?",
+    "cevap": "Dinleme, İletişim, Analiz, Empati, Planlama."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Kariyer Danışmanı",
+   "description": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
+   "responsibilities": "İlgi ve yetenek değerlendirmesi yapar; Meslek ve eğitim seçeneklerini tanıtır; Kariyer planı hazırlar",
+   "skills": "Dinleme, İletişim, Analiz, Empati, Planlama"
+  },
+  "ilgili_meslekler": {
+   "Psikoloji ve insanlara destek alanındaki diğer meslekler": [
+    "psikolog",
+    "sosyal-hizmet-uzmani",
+    "gerontolog",
+    "cocuk-gelisimi-uzmani",
+    "cocuk-bakim-uzmani",
+    "golge-ogretici"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "rehber-ogretmen",
+    "insan-kaynaklari-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Üniversitelerin kariyer merkezleri",
+   "İnsan kaynakları şirketleri",
+   "Serbest çalışma"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "İlgi ve yetenek değerlendirmesi yapar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Meslek ve eğitim seçeneklerini tanıtır"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kariyer planı hazırlar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Psikoloji ve insanlara destek",
+  "ad": "Kariyer Danışmanı",
+  "kisa": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder."
+ }
+}

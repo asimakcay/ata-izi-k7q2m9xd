@@ -1,0 +1,222 @@
+{
+ "id": "koreograf",
+ "ad": "Koreograf",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "dans yonetmeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "tasarim-sanat",
+  "spor-hareket"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
+ "gunlukIsler": [
+  "Müziğe göre hareket planlar",
+  "Dansçılara çalışma yaptırır",
+  "Gösterinin sahne düzenini hazırlar"
+ ],
+ "calismaKosullari": [
+  "Prova salonlarında fiziksel olarak yoğun çalışılır",
+  "Gösteri öncesinde akşam ve hafta sonu provaları olağandır"
+ ],
+ "rotaIdleri": [
+  "koreograf-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  },
+  {
+   "id": "spor-hareket",
+   "ad": "Spor ve Hareket"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sahne-muzik",
+  "ad": "Sinema, sahne ve müzik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "koreograf-rota-1",
+   "meslekId": "koreograf",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Güzel Sanatlar Lisesi ya da Spor Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla; Spor liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "guzel-sanatlar-lisesi",
+      "spor-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Dans ya da Koreografi ya da Konservatuvar (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "Çoğu üniversitede özel yetenek sınavıyla (TYT barajıyla)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Koreograf olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "Liderlik",
+  "Ritim duygusu",
+  "İletişim",
+  "Planlama"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Koreograf: Ne İş Yapar?",
+   "description": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
+   "og:title": "Koreograf: Ne İş Yapar?",
+   "og:description": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Koreograf nedir?",
+    "satirlar": [
+     "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
+     "Alan",
+     "Sinema, sahne ve müzik",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Güzel Sanatlar Lisesi, Spor Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Müziğe göre hareket planlar",
+     "Dansçılara çalışma yaptırır",
+     "Gösterinin sahne düzenini hazırlar",
+     "Çalışma koşulları",
+     "Prova salonlarında fiziksel olarak yoğun çalışılır",
+     "Gösteri öncesinde akşam ve hafta sonu provaları olağandır",
+     "Gereken beceriler",
+     "Yaratıcılık, Liderlik, Ritim duygusu, İletişim, Planlama"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Koreograf hakkında sık sorulan sorular",
+    "satirlar": [
+     "Koreograf ne iş yapar?",
+     "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir. Başlıca işleri: müziğe göre hareket planlar; dansçılara çalışma yaptırır; gösterinin sahne düzenini hazırlar.",
+     "Koreograf nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Güzel Sanatlar Lisesi ya da Spor Lisesi (4 yıl) → Dans ya da Koreografi ya da Konservatuvar (lisans) (4 yıl).",
+     "Koreograf olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Güzel Sanatlar Lisesi, Spor Lisesi.",
+     "Koreograf için hangi beceriler gerekir?",
+     "Yaratıcılık, Liderlik, Ritim duygusu, İletişim, Planlama."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Koreograf ne iş yapar?",
+    "cevap": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir. Başlıca işleri: müziğe göre hareket planlar; dansçılara çalışma yaptırır; gösterinin sahne düzenini hazırlar."
+   },
+   {
+    "soru": "Koreograf nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Güzel Sanatlar Lisesi ya da Spor Lisesi (4 yıl) → Dans ya da Koreografi ya da Konservatuvar (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Koreograf olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Güzel Sanatlar Lisesi, Spor Lisesi."
+   },
+   {
+    "soru": "Koreograf için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, Liderlik, Ritim duygusu, İletişim, Planlama."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Koreograf",
+   "description": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
+   "responsibilities": "Müziğe göre hareket planlar; Dansçılara çalışma yaptırır; Gösterinin sahne düzenini hazırlar",
+   "skills": "Yaratıcılık, Liderlik, Ritim duygusu, İletişim, Planlama"
+  },
+  "ilgili_meslekler": {
+   "Sinema, sahne ve müzik alanındaki diğer meslekler": [
+    "oyuncu",
+    "yonetmen",
+    "senarist",
+    "seslendirme-sanatcisi",
+    "sarkici",
+    "muzisyen"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "dansci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Dans toplulukları",
+   "Tiyatrolar ve gösteri yapımları",
+   "Dans okulları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Müziğe göre hareket planlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Dansçılara çalışma yaptırır"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Gösterinin sahne düzenini hazırlar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Sinema, sahne ve müzik",
+  "ad": "Koreograf",
+  "kisa": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir."
+ }
+}

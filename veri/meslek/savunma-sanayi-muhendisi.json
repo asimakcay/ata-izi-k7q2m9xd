@@ -1,0 +1,217 @@
+{
+ "id": "savunma-sanayi-muhendisi",
+ "ad": "Savunma Sanayi Mühendisi",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "savunma muhendisi"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "teknoloji-uretim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
+ "gunlukIsler": [
+  "Araç ve sistem tasarımına katılır",
+  "Prototip testleri yürütür",
+  "Yerli ve milli teknolojileri geliştirir"
+ ],
+ "calismaKosullari": [
+  "Gizlilik kurallarına uyularak çalışılır",
+  "Proje ekipleriyle ofis, laboratuvar ve test alanlarında çalışılır"
+ ],
+ "rotaIdleri": [
+  "savunma-sanayi-muhendisi-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "muhendislik-makine",
+  "ad": "Mühendislik ve makineler"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "savunma-sanayi-muhendisi-rota-1",
+   "meslekId": "savunma-sanayi-muhendisi",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Makine ya da Elektrik-Elektronik ya da Bilgisayar ya da Havacılık Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Savunma Sanayi Mühendisi olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Problem çözme",
+  "Matematik",
+  "Ekip çalışması",
+  "Dikkat",
+  "Güvenlik bilinci"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Savunma Sanayi Mühendisi: Ne İş Yapar?",
+   "description": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
+   "og:title": "Savunma Sanayi Mühendisi: Ne İş Yapar?",
+   "og:description": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Savunma Sanayi Mühendisi nedir?",
+    "satirlar": [
+     "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
+     "Alan",
+     "Mühendislik ve makineler",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Araç ve sistem tasarımına katılır",
+     "Prototip testleri yürütür",
+     "Yerli ve milli teknolojileri geliştirir",
+     "Çalışma koşulları",
+     "Gizlilik kurallarına uyularak çalışılır",
+     "Proje ekipleriyle ofis, laboratuvar ve test alanlarında çalışılır",
+     "Gereken beceriler",
+     "Problem çözme, Matematik, Ekip çalışması, Dikkat, Güvenlik bilinci"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Savunma Sanayi Mühendisi hakkında sık sorulan sorular",
+    "satirlar": [
+     "Savunma Sanayi Mühendisi ne iş yapar?",
+     "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir. Başlıca işleri: araç ve sistem tasarımına katılır; prototip testleri yürütür; yerli ve milli teknolojileri geliştirir.",
+     "Savunma Sanayi Mühendisi nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Makine ya da Elektrik-Elektronik ya da Bilgisayar ya da Havacılık Mühendisliği (lisans) (4 yıl).",
+     "Savunma Sanayi Mühendisi olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi.",
+     "Savunma Sanayi Mühendisi için hangi beceriler gerekir?",
+     "Problem çözme, Matematik, Ekip çalışması, Dikkat, Güvenlik bilinci."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Savunma Sanayi Mühendisi ne iş yapar?",
+    "cevap": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir. Başlıca işleri: araç ve sistem tasarımına katılır; prototip testleri yürütür; yerli ve milli teknolojileri geliştirir."
+   },
+   {
+    "soru": "Savunma Sanayi Mühendisi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Makine ya da Elektrik-Elektronik ya da Bilgisayar ya da Havacılık Mühendisliği (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Savunma Sanayi Mühendisi olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi."
+   },
+   {
+    "soru": "Savunma Sanayi Mühendisi için hangi beceriler gerekir?",
+    "cevap": "Problem çözme, Matematik, Ekip çalışması, Dikkat, Güvenlik bilinci."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Savunma Sanayi Mühendisi",
+   "description": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
+   "responsibilities": "Araç ve sistem tasarımına katılır; Prototip testleri yürütür; Yerli ve milli teknolojileri geliştirir",
+   "skills": "Problem çözme, Matematik, Ekip çalışması, Dikkat, Güvenlik bilinci"
+  },
+  "ilgili_meslekler": {
+   "Mühendislik ve makineler alanındaki diğer meslekler": [
+    "muhendis",
+    "otomotiv-muhendisi",
+    "mekatronik-muhendisi",
+    "endustri-muhendisi",
+    "yenilenebilir-enerji-muhendisi",
+    "kimya-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "makine-muhendisi",
+    "elektrik-elektronik-muhendisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Savunma sanayii şirketleri",
+   "Ar-Ge merkezleri",
+   "Test alanları"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Araç ve sistem tasarımına katılır"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Prototip testleri yürütür"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Yerli ve milli teknolojileri geliştirir"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Mühendislik ve makineler",
+  "ad": "Savunma Sanayi Mühendisi",
+  "kisa": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir."
+ }
+}

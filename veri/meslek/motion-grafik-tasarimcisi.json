@@ -1,0 +1,254 @@
+{
+ "id": "motion-grafik-tasarimcisi",
+ "ad": "Hareketli Grafik (Motion) Tasarımcısı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "hareketli grafik tasarimcisi",
+  "motion designer"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "tasarim-sanat"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
+ "gunlukIsler": [
+  "Hareketli grafik fikirleri tasarlar",
+  "Programlarla animasyon yapar",
+  "Müşteriyle düzeltmeleri yapar"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında çalışılır",
+  "Teslim tarihlerine yetişmek için yoğun dönemler olabilir"
+ ],
+ "rotaIdleri": [
+  "motion-grafik-tasarimcisi-rota-1",
+  "motion-grafik-tasarimcisi-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "tasarim-gorsel",
+  "ad": "Tasarım ve görsel sanatlar"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "motion-grafik-tasarimcisi-rota-1",
+   "meslekId": "motion-grafik-tasarimcisi",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal",
+      "guzel-sanatlar-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Grafik Tasarım ya da Animasyon ya da Görsel İletişim (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Hareketli Grafik (Motion) Tasarımcısı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "motion-grafik-tasarimcisi-rota-2",
+   "meslekId": "motion-grafik-tasarimcisi",
+   "ad": "Lise → Ön lisans (Grafik Tasarım)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Grafik ve Fotoğraf alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Grafik Tasarım (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "Tasarım programları",
+  "Zamanlama duygusu",
+  "Dikkat",
+  "İletişim"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Hareketli Grafik (Motion) Tasarımcısı: Ne İş Yapar?",
+   "description": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
+   "og:title": "Hareketli Grafik (Motion) Tasarımcısı: Ne İş Yapar?",
+   "og:description": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Hareketli Grafik (Motion) Tasarımcısı nedir?",
+    "satirlar": [
+     "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
+     "Alan",
+     "Tasarım ve görsel sanatlar",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Hareketli grafik fikirleri tasarlar",
+     "Programlarla animasyon yapar",
+     "Müşteriyle düzeltmeleri yapar",
+     "Çalışma koşulları",
+     "Bilgisayar başında çalışılır",
+     "Teslim tarihlerine yetişmek için yoğun dönemler olabilir",
+     "Gereken beceriler",
+     "Yaratıcılık, Tasarım programları, Zamanlama duygusu, Dikkat, İletişim"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Grafik Tasarım)"
+    ]
+   },
+   {
+    "baslik": "Hareketli Grafik (Motion) Tasarımcısı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Hareketli Grafik (Motion) Tasarımcısı ne iş yapar?",
+     "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar. Başlıca işleri: hareketli grafik fikirleri tasarlar; programlarla animasyon yapar; müşteriyle düzeltmeleri yapar.",
+     "Hareketli Grafik (Motion) Tasarımcısı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Grafik Tasarım ya da Animasyon ya da Görsel İletişim (lisans) (4 yıl).",
+     "Hareketli Grafik (Motion) Tasarımcısı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi.",
+     "Hareketli Grafik (Motion) Tasarımcısı için hangi beceriler gerekir?",
+     "Yaratıcılık, Tasarım programları, Zamanlama duygusu, Dikkat, İletişim."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Hareketli Grafik (Motion) Tasarımcısı ne iş yapar?",
+    "cevap": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar. Başlıca işleri: hareketli grafik fikirleri tasarlar; programlarla animasyon yapar; müşteriyle düzeltmeleri yapar."
+   },
+   {
+    "soru": "Hareketli Grafik (Motion) Tasarımcısı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Grafik Tasarım ya da Animasyon ya da Görsel İletişim (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Hareketli Grafik (Motion) Tasarımcısı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi."
+   },
+   {
+    "soru": "Hareketli Grafik (Motion) Tasarımcısı için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, Tasarım programları, Zamanlama duygusu, Dikkat, İletişim."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Hareketli Grafik (Motion) Tasarımcısı",
+   "description": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
+   "responsibilities": "Hareketli grafik fikirleri tasarlar; Programlarla animasyon yapar; Müşteriyle düzeltmeleri yapar",
+   "skills": "Yaratıcılık, Tasarım programları, Zamanlama duygusu, Dikkat, İletişim"
+  },
+  "ilgili_meslekler": {
+   "Tasarım ve görsel sanatlar alanındaki diğer meslekler": [
+    "moda-tasarimcisi",
+    "oyun-tasarimcisi",
+    "animasyon-sanatcisi",
+    "ressam",
+    "heykeltiras",
+    "fotografci"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "grafik-tasarimci",
+    "video-editoru"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Reklam ajansları",
+   "Televizyon kanalları",
+   "Serbest çalışma"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Hareketli grafik fikirleri tasarlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Programlarla animasyon yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Müşteriyle düzeltmeleri yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tasarım ve görsel sanatlar",
+  "ad": "Hareketli Grafik (Motion) Tasarımcısı",
+  "kisa": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar."
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "id": "yazici-3d-teknisyeni",
+ "ad": "3D Yazıcı ve Hızlı Üretim Teknisyeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "3d yazici teknisyeni",
+  "eklemeli imalat teknisyeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "teknoloji-uretim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
+ "gunlukIsler": [
+  "3D modelleri yazıcıya hazırlar",
+  "Baskı yapar ve bitirme işlemlerini uygular",
+  "Yazıcıların bakımını yapar"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında tasarım ile makine başında üretim bir aradadır"
+ ],
+ "rotaIdleri": [
+  "yazici-3d-teknisyeni-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sistem-kurma",
+  "ad": "Tamir, teknik işler ve üretim"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "yazici-3d-teknisyeni-rota-1",
+   "meslekId": "yazici-3d-teknisyeni",
+   "ad": "Lise → Ön lisans (Eklemeli İmalat)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Makine Teknolojisi, Bilişim Teknolojileri alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Eklemeli İmalat ya da Makine ya da CAD-CAM (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Teknik beceri",
+  "3D tasarım",
+  "Dikkat",
+  "Yaratıcılık",
+  "Problem çözme"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "3D Yazıcı ve Hızlı Üretim Teknisyeni: Ne İş Yapar?",
+   "description": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
+   "og:title": "3D Yazıcı ve Hızlı Üretim Teknisyeni: Ne İş Yapar?",
+   "og:description": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "3D Yazıcı ve Hızlı Üretim Teknisyeni nedir?",
+    "satirlar": [
+     "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
+     "Alan",
+     "Tamir, teknik işler ve üretim",
+     "Eğitim yolu",
+     "Lise → Ön lisans (Eklemeli İmalat)",
+     "Toplam",
+     "6",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Mesleki ve Teknik Anadolu Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "3D modelleri yazıcıya hazırlar",
+     "Baskı yapar ve bitirme işlemlerini uygular",
+     "Yazıcıların bakımını yapar",
+     "Çalışma koşulları",
+     "Bilgisayar başında tasarım ile makine başında üretim bir aradadır",
+     "Gereken beceriler",
+     "Teknik beceri, 3D tasarım, Dikkat, Yaratıcılık, Problem çözme"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Ön lisans (Eklemeli İmalat)"
+    ]
+   },
+   {
+    "baslik": "3D Yazıcı ve Hızlı Üretim Teknisyeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "3D Yazıcı ve Hızlı Üretim Teknisyeni ne iş yapar?",
+     "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar. Başlıca işleri: 3D modelleri yazıcıya hazırlar; baskı yapar ve bitirme işlemlerini uygular; yazıcıların bakımını yapar.",
+     "3D Yazıcı ve Hızlı Üretim Teknisyeni nasıl olunur?",
+     "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Makine Teknolojisi, Bilişim Teknolojileri alanı) (4 yıl) → Eklemeli İmalat ya da Makine ya da CAD-CAM (ön lisans) (2 yıl).",
+     "3D Yazıcı ve Hızlı Üretim Teknisyeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi.",
+     "3D Yazıcı ve Hızlı Üretim Teknisyeni için hangi beceriler gerekir?",
+     "Teknik beceri, 3D tasarım, Dikkat, Yaratıcılık, Problem çözme."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "3D Yazıcı ve Hızlı Üretim Teknisyeni ne iş yapar?",
+    "cevap": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar. Başlıca işleri: 3D modelleri yazıcıya hazırlar; baskı yapar ve bitirme işlemlerini uygular; yazıcıların bakımını yapar."
+   },
+   {
+    "soru": "3D Yazıcı ve Hızlı Üretim Teknisyeni nasıl olunur?",
+    "cevap": "Önerilen yol: Mesleki ve Teknik Anadolu Lisesi (Makine Teknolojisi, Bilişim Teknolojileri alanı) (4 yıl) → Eklemeli İmalat ya da Makine ya da CAD-CAM (ön lisans) (2 yıl)."
+   },
+   {
+    "soru": "3D Yazıcı ve Hızlı Üretim Teknisyeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Mesleki ve Teknik Anadolu Lisesi."
+   },
+   {
+    "soru": "3D Yazıcı ve Hızlı Üretim Teknisyeni için hangi beceriler gerekir?",
+    "cevap": "Teknik beceri, 3D tasarım, Dikkat, Yaratıcılık, Problem çözme."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "3D Yazıcı ve Hızlı Üretim Teknisyeni",
+   "description": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
+   "responsibilities": "3D modelleri yazıcıya hazırlar; Baskı yapar ve bitirme işlemlerini uygular; Yazıcıların bakımını yapar",
+   "skills": "Teknik beceri, 3D tasarım, Dikkat, Yaratıcılık, Problem çözme"
+  },
+  "ilgili_meslekler": {
+   "Tamir, teknik işler ve üretim alanındaki diğer meslekler": [
+    "elektrik-teknisyeni",
+    "tesisatci",
+    "araba-tamircisi",
+    "motosiklet-tamircisi",
+    "telefon-tamircisi",
+    "klima-tamircisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "makine-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Üretim ve prototip atölyeleri",
+   "Fabrikalar",
+   "Ar-Ge merkezleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "3D modelleri yazıcıya hazırlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Baskı yapar ve bitirme işlemlerini uygular"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Yazıcıların bakımını yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tamir, teknik işler ve üretim",
+  "ad": "3D Yazıcı ve Hızlı Üretim Teknisyeni",
+  "kisa": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar."
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "id": "film-yonetmeni",
+ "ad": "Film ve Dizi Yönetmeni",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "dizi yonetmeni",
+  "sinema yonetmeni"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "tasarim-sanat",
+  "medya-dil-iletisim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
+ "gunlukIsler": [
+  "Senaryoyu sahnelere böler",
+  "Oyuncu ve çekim ekibini yönlendirir",
+  "Kurgu ve son halini denetler"
+ ],
+ "calismaKosullari": [
+  "Çekim dönemlerinde uzun ve düzensiz saatler çalışılır",
+  "Gece ve dış mekân çekimleri olabilir"
+ ],
+ "rotaIdleri": [
+  "film-yonetmeni-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  },
+  {
+   "id": "medya-dil-iletisim",
+   "ad": "Medya, Dil ve İletişim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sahne-muzik",
+  "ad": "Sinema, sahne ve müzik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "film-yonetmeni-rota-1",
+   "meslekId": "film-yonetmeni",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi ya da Güzel Sanatlar Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "imam-hatip-lisesi",
+      "guzel-sanatlar-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Sinema ve Televizyon ya da Radyo-Televizyon-Sinema (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Film ve Dizi Yönetmeni olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "Liderlik",
+  "Hikâye anlatma",
+  "İletişim",
+  "Organizasyon"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Film ve Dizi Yönetmeni: Ne İş Yapar?",
+   "description": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
+   "og:title": "Film ve Dizi Yönetmeni: Ne İş Yapar?",
+   "og:description": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Film ve Dizi Yönetmeni nedir?",
+    "satirlar": [
+     "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
+     "Alan",
+     "Sinema, sahne ve müzik",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Anadolu İmam Hatip Lisesi, Güzel Sanatlar Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Senaryoyu sahnelere böler",
+     "Oyuncu ve çekim ekibini yönlendirir",
+     "Kurgu ve son halini denetler",
+     "Çalışma koşulları",
+     "Çekim dönemlerinde uzun ve düzensiz saatler çalışılır",
+     "Gece ve dış mekân çekimleri olabilir",
+     "Gereken beceriler",
+     "Yaratıcılık, Liderlik, Hikâye anlatma, İletişim, Organizasyon"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Film ve Dizi Yönetmeni hakkında sık sorulan sorular",
+    "satirlar": [
+     "Film ve Dizi Yönetmeni ne iş yapar?",
+     "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır. Başlıca işleri: senaryoyu sahnelere böler; oyuncu ve çekim ekibini yönlendirir; kurgu ve son halini denetler.",
+     "Film ve Dizi Yönetmeni nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Sinema ve Televizyon ya da Radyo-Televizyon-Sinema (lisans) (4 yıl).",
+     "Film ve Dizi Yönetmeni olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Anadolu İmam Hatip Lisesi, Güzel Sanatlar Lisesi.",
+     "Film ve Dizi Yönetmeni için hangi beceriler gerekir?",
+     "Yaratıcılık, Liderlik, Hikâye anlatma, İletişim, Organizasyon."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Film ve Dizi Yönetmeni ne iş yapar?",
+    "cevap": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır. Başlıca işleri: senaryoyu sahnelere böler; oyuncu ve çekim ekibini yönlendirir; kurgu ve son halini denetler."
+   },
+   {
+    "soru": "Film ve Dizi Yönetmeni nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Sinema ve Televizyon ya da Radyo-Televizyon-Sinema (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Film ve Dizi Yönetmeni olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Anadolu İmam Hatip Lisesi, Güzel Sanatlar Lisesi."
+   },
+   {
+    "soru": "Film ve Dizi Yönetmeni için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, Liderlik, Hikâye anlatma, İletişim, Organizasyon."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Film ve Dizi Yönetmeni",
+   "description": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
+   "responsibilities": "Senaryoyu sahnelere böler; Oyuncu ve çekim ekibini yönlendirir; Kurgu ve son halini denetler",
+   "skills": "Yaratıcılık, Liderlik, Hikâye anlatma, İletişim, Organizasyon"
+  },
+  "ilgili_meslekler": {
+   "Sinema, sahne ve müzik alanındaki diğer meslekler": [
+    "oyuncu",
+    "senarist",
+    "seslendirme-sanatcisi",
+    "sarkici",
+    "muzisyen",
+    "dj"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "yonetmen"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Yapım şirketleri",
+   "Televizyon kanalları",
+   "Bağımsız yapımlar"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Senaryoyu sahnelere böler"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Oyuncu ve çekim ekibini yönlendirir"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kurgu ve son halini denetler"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Sinema, sahne ve müzik",
+  "ad": "Film ve Dizi Yönetmeni",
+  "kisa": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır."
+ }
+}

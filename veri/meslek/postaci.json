@@ -1,0 +1,234 @@
+{
+ "id": "postaci",
+ "ad": "Postacı ve Kargo Teslimat Görevlisi",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "postaci",
+  "kargo kuryesi",
+  "kargocu"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "ulasim-havacilik-uzay"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
+ "gunlukIsler": [
+  "Gönderileri ayırır ve kaydeder",
+  "Adreslere teslimat yapar",
+  "Teslim belgelerini düzenler"
+ ],
+ "calismaKosullari": [
+  "Açık havada, her mevsim dağıtım yapılır",
+  "Fiziksel olarak yorucudur"
+ ],
+ "rotaIdleri": [
+  "postaci-rota-1",
+  "postaci-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "ulasim-havacilik-uzay",
+   "ad": "Ulaşım, Havacılık ve Uzay"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "ulasim-denizcilik",
+  "ad": "Ulaşım ve denizcilik"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "postaci-rota-1",
+   "meslekId": "postaci",
+   "ad": "Lise (Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı))",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal"
+     ]
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Bu meslek lise düzeyinde mesleki eğitimle öğrenilebilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "postaci-rota-2",
+   "meslekId": "postaci",
+   "ad": "MESEM (usta-çırak)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "mesleki-egitim-merkezi",
+     "programAdi": "Mesleki Eğitim Merkezi (MESEM)",
+     "sureYil": 4,
+     "girisKosulu": "Ortaokul mezuniyeti ve bir işletmeyle çıraklık sözleşmesi",
+     "kazanilanUnvanBelge": "Kalfalık ve ustalık belgesi (fark dersleriyle lise diploması da alınabilir)",
+     "liseTuruIdleri": [
+      "mesem"
+     ]
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "Haftanın büyük bölümü işletmede çalışarak ve ücret alarak meslek öğrenilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Dikkat",
+  "Zaman yönetimi",
+  "İletişim",
+  "Fiziksel dayanıklılık",
+  "Düzenli çalışma"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Postacı ve Kargo Teslimat Görevlisi: Ne İş Yapar?",
+   "description": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
+   "og:title": "Postacı ve Kargo Teslimat Görevlisi: Ne İş Yapar?",
+   "og:description": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Postacı ve Kargo Teslimat Görevlisi nedir?",
+    "satirlar": [
+     "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
+     "Alan",
+     "Ulaşım ve denizcilik",
+     "Eğitim yolu",
+     "Lise (Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı))",
+     "Toplam",
+     "4",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Gönderileri ayırır ve kaydeder",
+     "Adreslere teslimat yapar",
+     "Teslim belgelerini düzenler",
+     "Çalışma koşulları",
+     "Açık havada, her mevsim dağıtım yapılır",
+     "Fiziksel olarak yorucudur",
+     "Gereken beceriler",
+     "Dikkat, Zaman yönetimi, İletişim, Fiziksel dayanıklılık, Düzenli çalışma"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise (Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı))",
+     "MESEM (usta-çırak)"
+    ]
+   },
+   {
+    "baslik": "Postacı ve Kargo Teslimat Görevlisi hakkında sık sorulan sorular",
+    "satirlar": [
+     "Postacı ve Kargo Teslimat Görevlisi ne iş yapar?",
+     "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır. Başlıca işleri: gönderileri ayırır ve kaydeder; adreslere teslimat yapar; teslim belgelerini düzenler.",
+     "Postacı ve Kargo Teslimat Görevlisi nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı) (4 yıl).",
+     "Postacı ve Kargo Teslimat Görevlisi olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM).",
+     "Postacı ve Kargo Teslimat Görevlisi için hangi beceriler gerekir?",
+     "Dikkat, Zaman yönetimi, İletişim, Fiziksel dayanıklılık, Düzenli çalışma."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Postacı ve Kargo Teslimat Görevlisi ne iş yapar?",
+    "cevap": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır. Başlıca işleri: gönderileri ayırır ve kaydeder; adreslere teslimat yapar; teslim belgelerini düzenler."
+   },
+   {
+    "soru": "Postacı ve Kargo Teslimat Görevlisi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (MTAL'de Lojistik alanı) (4 yıl)."
+   },
+   {
+    "soru": "Postacı ve Kargo Teslimat Görevlisi olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Mesleki Eğitim Merkezi (MESEM)."
+   },
+   {
+    "soru": "Postacı ve Kargo Teslimat Görevlisi için hangi beceriler gerekir?",
+    "cevap": "Dikkat, Zaman yönetimi, İletişim, Fiziksel dayanıklılık, Düzenli çalışma."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Postacı ve Kargo Teslimat Görevlisi",
+   "description": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
+   "responsibilities": "Gönderileri ayırır ve kaydeder; Adreslere teslimat yapar; Teslim belgelerini düzenler",
+   "skills": "Dikkat, Zaman yönetimi, İletişim, Fiziksel dayanıklılık, Düzenli çalışma"
+  },
+  "ilgili_meslekler": {
+   "Ulaşım ve denizcilik alanındaki diğer meslekler": [
+    "gemi-kaptani",
+    "denizci",
+    "makinist",
+    "otobus-soforu",
+    "taksi-soforu",
+    "tir-soforu"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "kurye"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "PTT",
+   "Kargo şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Gönderileri ayırır ve kaydeder"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Adreslere teslimat yapar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Teslim belgelerini düzenler"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Ulaşım ve denizcilik",
+  "ad": "Postacı ve Kargo Teslimat Görevlisi",
+  "kisa": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır."
+ }
+}

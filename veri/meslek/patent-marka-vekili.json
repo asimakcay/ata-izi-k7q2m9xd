@@ -1,0 +1,223 @@
+{
+ "id": "patent-marka-vekili",
+ "ad": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı)",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "patent vekili",
+  "marka vekili",
+  "fikri mulkiyet uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "hukuk-guvenlik-toplum"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
+ "gunlukIsler": [
+  "Buluşun yenilik taşıyıp taşımadığını araştırır",
+  "Patent başvurusu hazırlar",
+  "Marka ve tasarım tescilini yürütür"
+ ],
+ "calismaKosullari": [
+  "Teknik ve hukuki belgelerle masa başında çalışılır"
+ ],
+ "rotaIdleri": [
+  "patent-marka-vekili-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "hukuk-guvenlik-toplum",
+   "ad": "Hukuk, Güvenlik ve Toplum"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "hukuk-adalet",
+  "ad": "Hukuk ve adalet"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "patent-marka-vekili-rota-1",
+   "meslekId": "patent-marka-vekili",
+   "ad": "Lise → Lisans → Patent vekilliği sınavı",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Mühendislik ya da Fen ya da Hukuk (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    },
+    {
+     "sira": 3,
+     "seviye": "sertifika",
+     "programAdi": "Patent vekilliği sınavı",
+     "sureYil": null,
+     "girisKosulu": null,
+     "kazanilanUnvanBelge": null
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Araştırma",
+  "Analiz",
+  "Yazma",
+  "Dikkat",
+  "Teknik bilgi"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı): Ne İş Yapar?",
+   "description": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
+   "og:title": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı): Ne İş Yapar?",
+   "og:description": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) nedir?",
+    "satirlar": [
+     "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
+     "Alan",
+     "Hukuk ve adalet",
+     "Eğitim yolu",
+     "Lise → Lisans → Patent vekilliği sınavı",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Buluşun yenilik taşıyıp taşımadığını araştırır",
+     "Patent başvurusu hazırlar",
+     "Marka ve tasarım tescilini yürütür",
+     "Çalışma koşulları",
+     "Teknik ve hukuki belgelerle masa başında çalışılır",
+     "Gereken beceriler",
+     "Araştırma, Analiz, Yazma, Dikkat, Teknik bilgi"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans → Patent vekilliği sınavı"
+    ]
+   },
+   {
+    "baslik": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) hakkında sık sorulan sorular",
+    "satirlar": [
+     "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) ne iş yapar?",
+     "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur. Başlıca işleri: buluşun yenilik taşıyıp taşımadığını araştırır; patent başvurusu hazırlar; marka ve tasarım tescilini yürütür.",
+     "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Mühendislik ya da Fen ya da Hukuk (lisans) (4 yıl) → Patent vekilliği sınavı.",
+     "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) için hangi beceriler gerekir?",
+     "Araştırma, Analiz, Yazma, Dikkat, Teknik bilgi."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) ne iş yapar?",
+    "cevap": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur. Başlıca işleri: buluşun yenilik taşıyıp taşımadığını araştırır; patent başvurusu hazırlar; marka ve tasarım tescilini yürütür."
+   },
+   {
+    "soru": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Mühendislik ya da Fen ya da Hukuk (lisans) (4 yıl) → Patent vekilliği sınavı."
+   },
+   {
+    "soru": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı) için hangi beceriler gerekir?",
+    "cevap": "Araştırma, Analiz, Yazma, Dikkat, Teknik bilgi."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı)",
+   "description": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
+   "responsibilities": "Buluşun yenilik taşıyıp taşımadığını araştırır; Patent başvurusu hazırlar; Marka ve tasarım tescilini yürütür",
+   "skills": "Araştırma, Analiz, Yazma, Dikkat, Teknik bilgi"
+  },
+  "ilgili_meslekler": {
+   "Hukuk ve adalet alanındaki diğer meslekler": [
+    "hakim",
+    "savci",
+    "uluslararasi-iliskiler-uzmani",
+    "siyaset-bilimci",
+    "kamu-yoneticisi",
+    "adliye-kalem-gorevlisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "avukat"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Patent ve marka vekillik büroları",
+   "Şirketlerin Ar-Ge ve hukuk birimleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Buluşun yenilik taşıyıp taşımadığını araştırır"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Patent başvurusu hazırlar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Marka ve tasarım tescilini yürütür"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Hukuk ve adalet",
+  "ad": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı)",
+  "kisa": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur."
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "id": "dijital-devlet-uzmani",
+ "ad": "Dijital Devlet (E-Devlet) Uzmanı",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "e devlet uzmani"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "hukuk-guvenlik-toplum",
+  "dijital-dunya"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
+ "gunlukIsler": [
+  "E-devlet hizmetlerini tasarlar",
+  "Yazılımcı ve kamu görevlileriyle çalışır",
+  "Kullanıcı deneyimini ve güvenliği izler"
+ ],
+ "calismaKosullari": [
+  "Ofiste yazılım ve yönetim ekipleriyle birlikte çalışılır"
+ ],
+ "rotaIdleri": [
+  "dijital-devlet-uzmani-rota-1"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "hukuk-guvenlik-toplum",
+   "ad": "Hukuk, Güvenlik ve Toplum"
+  },
+  {
+   "id": "dijital-dunya",
+   "ad": "Dijital Dünya"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "hukuk-adalet",
+  "ad": "Hukuk ve adalet"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "dijital-devlet-uzmani-rota-1",
+   "meslekId": "dijital-devlet-uzmani",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "fen-lisesi",
+      "mtal",
+      "imam-hatip-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Bilgisayar Mühendisliği ya da Yönetim Bilişim Sistemleri ya da Kamu Yönetimi (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Dijital Devlet (E-Devlet) Uzmanı olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Planlama",
+  "İletişim",
+  "Teknoloji bilgisi",
+  "Analiz",
+  "Problem çözme"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Dijital Devlet (E-Devlet) Uzmanı: Ne İş Yapar?",
+   "description": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
+   "og:title": "Dijital Devlet (E-Devlet) Uzmanı: Ne İş Yapar?",
+   "og:description": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Dijital Devlet (E-Devlet) Uzmanı nedir?",
+    "satirlar": [
+     "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
+     "Alan",
+     "Hukuk ve adalet",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "E-devlet hizmetlerini tasarlar",
+     "Yazılımcı ve kamu görevlileriyle çalışır",
+     "Kullanıcı deneyimini ve güvenliği izler",
+     "Çalışma koşulları",
+     "Ofiste yazılım ve yönetim ekipleriyle birlikte çalışılır",
+     "Gereken beceriler",
+     "Planlama, İletişim, Teknoloji bilgisi, Analiz, Problem çözme"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans"
+    ]
+   },
+   {
+    "baslik": "Dijital Devlet (E-Devlet) Uzmanı hakkında sık sorulan sorular",
+    "satirlar": [
+     "Dijital Devlet (E-Devlet) Uzmanı ne iş yapar?",
+     "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir. Başlıca işleri: e-devlet hizmetlerini tasarlar; yazılımcı ve kamu görevlileriyle çalışır; kullanıcı deneyimini ve güvenliği izler.",
+     "Dijital Devlet (E-Devlet) Uzmanı nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Bilgisayar Mühendisliği ya da Yönetim Bilişim Sistemleri ya da Kamu Yönetimi (lisans) (4 yıl).",
+     "Dijital Devlet (E-Devlet) Uzmanı olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi.",
+     "Dijital Devlet (E-Devlet) Uzmanı için hangi beceriler gerekir?",
+     "Planlama, İletişim, Teknoloji bilgisi, Analiz, Problem çözme."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Dijital Devlet (E-Devlet) Uzmanı ne iş yapar?",
+    "cevap": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir. Başlıca işleri: e-devlet hizmetlerini tasarlar; yazılımcı ve kamu görevlileriyle çalışır; kullanıcı deneyimini ve güvenliği izler."
+   },
+   {
+    "soru": "Dijital Devlet (E-Devlet) Uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Bilgisayar Mühendisliği ya da Yönetim Bilişim Sistemleri ya da Kamu Yönetimi (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Dijital Devlet (E-Devlet) Uzmanı olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi, Anadolu İmam Hatip Lisesi."
+   },
+   {
+    "soru": "Dijital Devlet (E-Devlet) Uzmanı için hangi beceriler gerekir?",
+    "cevap": "Planlama, İletişim, Teknoloji bilgisi, Analiz, Problem çözme."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Dijital Devlet (E-Devlet) Uzmanı",
+   "description": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
+   "responsibilities": "E-devlet hizmetlerini tasarlar; Yazılımcı ve kamu görevlileriyle çalışır; Kullanıcı deneyimini ve güvenliği izler",
+   "skills": "Planlama, İletişim, Teknoloji bilgisi, Analiz, Problem çözme"
+  },
+  "ilgili_meslekler": {
+   "Hukuk ve adalet alanındaki diğer meslekler": [
+    "avukat",
+    "hakim",
+    "savci",
+    "uluslararasi-iliskiler-uzmani",
+    "siyaset-bilimci",
+    "adliye-kalem-gorevlisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "kamu-yoneticisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Kamu kurumlarının bilgi işlem birimleri",
+   "Belediyeler",
+   "Yazılım şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "E-devlet hizmetlerini tasarlar"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Yazılımcı ve kamu görevlileriyle çalışır"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kullanıcı deneyimini ve güvenliği izler"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Hukuk ve adalet",
+  "ad": "Dijital Devlet (E-Devlet) Uzmanı",
+  "kisa": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir."
+ }
+}

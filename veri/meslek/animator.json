@@ -1,0 +1,252 @@
+{
+ "id": "animator",
+ "ad": "Animatör (2D-3D Animasyon Sanatçısı)",
+ "katalogDurumu": "okul-eki",
+ "esAnlamlilar": [
+  "animasyon sanatcisi",
+  "2d animator",
+  "3d animator"
+ ],
+ "soruKategoriId": null,
+ "ilgiKategoriIds": [
+  "tasarim-sanat"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": null,
+ "kisaTanim": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
+ "gunlukIsler": [
+  "Karakter ve ortamları çizer ya da modeller",
+  "Hareketleri kare kare hazırlar",
+  "Işık ve renk düzenlemesi yapar"
+ ],
+ "calismaKosullari": [
+  "Bilgisayar başında uzun süre ayrıntılı çalışılır"
+ ],
+ "rotaIdleri": [
+  "animator-rota-1",
+  "animator-rota-2"
+ ],
+ "kaynakIds": [],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "tasarim-gorsel",
+  "ad": "Tasarım ve görsel sanatlar"
+ },
+ "piyasa_gercegi": null,
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "animator-rota-1",
+   "meslekId": "animator",
+   "ad": "Lise → Lisans",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal",
+      "guzel-sanatlar-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Animasyon ya da Grafik Tasarım (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (puan türü programa göre değişir)",
+     "kazanilanUnvanBelge": "Lisans diploması"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Animatör (2D-3D Animasyon Sanatçısı) olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "uyarilar": [
+    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
+   ],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "animator-rota-2",
+   "meslekId": "animator",
+   "ad": "Lise → Ön lisans (Animasyon)",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Mesleki ve Teknik Anadolu Lisesi (Grafik ve Fotoğraf alanı)",
+     "sureYil": 4,
+     "girisKosulu": "Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "onlisans",
+     "programAdi": "Animasyon ya da Bilgisayar Oyunları ve Animasyon (ön lisans)",
+     "sureYil": 2,
+     "girisKosulu": "YKS (TYT puanıyla); MTAL mezunları alanlarına uygun programlara kontenjan dâhilinde sınavsız geçişle de yerleşebilir",
+     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
+    }
+   ],
+   "oneriDurumu": "alternatif",
+   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "uyarilar": [],
+   "kaynakIds": [],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": null,
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": [
+  "Yaratıcılık",
+  "Çizim",
+  "Sabır",
+  "Ekip çalışması",
+  "Bilgisayar programları"
+ ],
+ "okulEki": true,
+ "sayfa": {
+  "url": null,
+  "seo": {
+   "title": "Animatör (2D-3D Animasyon Sanatçısı): Ne İş Yapar?",
+   "description": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
+   "og:title": "Animatör (2D-3D Animasyon Sanatçısı): Ne İş Yapar?",
+   "og:description": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
+   "og:image": null,
+   "canonical": null
+  },
+  "bolumler": [
+   {
+    "baslik": "Animatör (2D-3D Animasyon Sanatçısı) nedir?",
+    "satirlar": [
+     "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
+     "Alan",
+     "Tasarım ve görsel sanatlar",
+     "Eğitim yolu",
+     "Lise → Lisans",
+     "Toplam",
+     "8",
+     "yıllık eğitim",
+     "Mesleğe giden lise türleri",
+     "Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi"
+    ]
+   },
+   {
+    "baslik": "Mesleği tanı",
+    "satirlar": [
+     "Neler yapar?",
+     "Karakter ve ortamları çizer ya da modeller",
+     "Hareketleri kare kare hazırlar",
+     "Işık ve renk düzenlemesi yapar",
+     "Çalışma koşulları",
+     "Bilgisayar başında uzun süre ayrıntılı çalışılır",
+     "Gereken beceriler",
+     "Yaratıcılık, Çizim, Sabır, Ekip çalışması, Bilgisayar programları"
+    ]
+   },
+   {
+    "baslik": "Eğitim yolları",
+    "satirlar": [
+     "Lise → Lisans",
+     "Lise → Ön lisans (Animasyon)"
+    ]
+   },
+   {
+    "baslik": "Animatör (2D-3D Animasyon Sanatçısı) hakkında sık sorulan sorular",
+    "satirlar": [
+     "Animatör (2D-3D Animasyon Sanatçısı) ne iş yapar?",
+     "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir. Başlıca işleri: karakter ve ortamları çizer ya da modeller; hareketleri kare kare hazırlar; işık ve renk düzenlemesi yapar.",
+     "Animatör (2D-3D Animasyon Sanatçısı) nasıl olunur?",
+     "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Animasyon ya da Grafik Tasarım (lisans) (4 yıl).",
+     "Animatör (2D-3D Animasyon Sanatçısı) olmak için hangi liseye gitmeliyim?",
+     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi.",
+     "Animatör (2D-3D Animasyon Sanatçısı) için hangi beceriler gerekir?",
+     "Yaratıcılık, Çizim, Sabır, Ekip çalışması, Bilgisayar programları."
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "soru": "Animatör (2D-3D Animasyon Sanatçısı) ne iş yapar?",
+    "cevap": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir. Başlıca işleri: karakter ve ortamları çizer ya da modeller; hareketleri kare kare hazırlar; işık ve renk düzenlemesi yapar."
+   },
+   {
+    "soru": "Animatör (2D-3D Animasyon Sanatçısı) nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi ya da Mesleki ve Teknik Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Animasyon ya da Grafik Tasarım (lisans) (4 yıl)."
+   },
+   {
+    "soru": "Animatör (2D-3D Animasyon Sanatçısı) olmak için hangi liseye gitmeliyim?",
+    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Mesleki ve Teknik Anadolu Lisesi, Güzel Sanatlar Lisesi."
+   },
+   {
+    "soru": "Animatör (2D-3D Animasyon Sanatçısı) için hangi beceriler gerekir?",
+    "cevap": "Yaratıcılık, Çizim, Sabır, Ekip çalışması, Bilgisayar programları."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "name": "Animatör (2D-3D Animasyon Sanatçısı)",
+   "description": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
+   "responsibilities": "Karakter ve ortamları çizer ya da modeller; Hareketleri kare kare hazırlar; Işık ve renk düzenlemesi yapar",
+   "skills": "Yaratıcılık, Çizim, Sabır, Ekip çalışması, Bilgisayar programları"
+  },
+  "ilgili_meslekler": {
+   "Tasarım ve görsel sanatlar alanındaki diğer meslekler": [
+    "grafik-tasarimci",
+    "moda-tasarimcisi",
+    "oyun-tasarimcisi",
+    "ressam",
+    "heykeltiras",
+    "fotografci"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "animasyon-sanatcisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Animasyon stüdyoları",
+   "Reklam ajansları",
+   "Oyun şirketleri"
+  ],
+  "gozlem_aciklamasi": null,
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Karakter ve ortamları çizer ya da modeller"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Hareketleri kare kare hazırlar"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Işık ve renk düzenlemesi yapar"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [
+   "Okul eki"
+  ],
+  "kategori": "Tasarım ve görsel sanatlar",
+  "ad": "Animatör (2D-3D Animasyon Sanatçısı)",
+  "kisa": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir."
+ }
+}
