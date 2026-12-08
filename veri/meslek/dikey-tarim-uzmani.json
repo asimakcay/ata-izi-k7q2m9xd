@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "kapali ortam tarimi uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hayvan-tarim",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 70,
+  "analiz-sayisal": 70,
+  "detay-hassasiyet": 70,
+  "duzen-belirsizlik": 50,
+  "el-becerisi": 50,
+  "fiziksel-kosullar": 60,
+  "insanla-temas": 40,
+  "risk-sorumluluk": 40
+ },
  "kisaTanim": "Katlı raflarda, topraksız ve kontrollü ortamda az suyla sebze ve meyve yetiştirir.",
  "gunlukIsler": [
   "Işık, sıcaklık ve nem sistemlerini yönetir",
@@ -193,7 +202,7 @@
    "Tarım teknolojisi şirketleri",
    "Ar-Ge merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir çiftlikte, serada ya da klinikte, günlük bakım ve üretim işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

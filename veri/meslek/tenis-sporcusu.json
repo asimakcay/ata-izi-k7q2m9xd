@@ -5,12 +5,20 @@
  "esAnlamlilar": [
   "tenisci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 90,
+  "duzen-belirsizlik": 80,
+  "insanla-temas": 40,
+  "risk-sorumluluk": 65,
+  "akademik-yuk": 25,
+  "detay-hassasiyet": 85,
+  "iletisim-ikna": 30
+ },
  "kisaTanim": "Tenis kortunda tek ya da çift olarak yarışır; vuruş teknikleri ve strateji üzerinde çalışır.",
  "gunlukIsler": [
   "Düzenli antrenman yapar",
@@ -74,7 +82,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/tenisci.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -190,7 +198,7 @@
    "Tenis kulüpleri",
    "Ulusal ve uluslararası turnuvalar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -213,5 +221,6 @@
   "kategori": "Spor",
   "ad": "Tenis Sporcusu",
   "kisa": "Tenis kortunda tek ya da çift olarak yarışır; vuruş teknikleri ve strateji üzerinde çalışır."
- }
+ },
+ "fotografBenzer": "Tenisçi"
 }

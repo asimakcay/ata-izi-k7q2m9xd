@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "dans yonetmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sahne-muzik",
  "ilgiKategoriIds": [
   "tasarim-sanat",
   "spor-hareket"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 70,
+  "insanla-temas": 60,
+  "iletisim-ikna": 50,
+  "duzen-belirsizlik": 25,
+  "fiziksel-kosullar": 55,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
  "gunlukIsler": [
   "Müziğe göre hareket planlar",
@@ -195,7 +202,7 @@
    "Tiyatrolar ve gösteri yapımları",
    "Dans okulları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir prova ya da prodüksiyon sırasında, bir işin sahneye nasıl hazırlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

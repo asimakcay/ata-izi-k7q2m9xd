@@ -7,12 +7,20 @@
   "spor egitmeni",
   "personal trainer"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 80,
+  "duzen-belirsizlik": 70,
+  "insanla-temas": 90,
+  "risk-sorumluluk": 40,
+  "akademik-yuk": 55,
+  "detay-hassasiyet": 60,
+  "iletisim-ikna": 85
+ },
  "kisaTanim": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
  "gunlukIsler": [
   "Kişiye uygun egzersiz planı yapar",
@@ -194,7 +202,7 @@
    "Spor merkezleri ve oteller",
    "Online eğitim"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

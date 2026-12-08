@@ -3,13 +3,22 @@
  "ad": "Robotik Cerrahi Teknisyeni",
  "katalogDurumu": "okul-eki",
  "esAnlamlilar": null,
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 95,
+  "risk-sorumluluk": 70,
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 95,
+  "fiziksel-kosullar": 90,
+  "duzen-belirsizlik": 60,
+  "el-becerisi": 85,
+  "analiz-sayisal": 40
+ },
  "kisaTanim": "Ameliyatlarda kullanılan robotik sistemleri hazırlar ve cerrah ekibine teknik destek sağlar.",
  "gunlukIsler": [
   "Robotik cerrahi cihazlarını kurar ve test eder",
@@ -191,7 +200,7 @@
    "Robotik cerrahi sistemi bulunan hastanelerin ameliyathaneleri",
    "Tıbbi cihaz firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

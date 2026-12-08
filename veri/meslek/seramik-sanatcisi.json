@@ -7,12 +7,19 @@
   "cini sanatcisi",
   "cinici"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 80,
+  "detay-hassasiyet": 80,
+  "el-becerisi": 90,
+  "insanla-temas": 20,
+  "iletisim-ikna": 20,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Kil ve çamurla vazo, tabak, çini ve heykel gibi ürünleri şekillendirip fırında pişirir.",
  "gunlukIsler": [
   "Kili şekillendirir",
@@ -224,7 +231,7 @@
    "Fabrikaların tasarım birimleri",
    "Kendi atölyesi"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

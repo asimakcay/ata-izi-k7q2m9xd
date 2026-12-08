@@ -6,12 +6,21 @@
   "psikiyatri doktoru",
   "ruh sagligi uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 90,
+  "risk-sorumluluk": 80,
+  "akademik-yuk": 85,
+  "detay-hassasiyet": 75,
+  "fiziksel-kosullar": 80,
+  "duzen-belirsizlik": 50,
+  "el-becerisi": 45,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
  "gunlukIsler": [
   "Kişiyle konuşarak sorunu anlamaya çalışır",
@@ -199,7 +208,7 @@
    "Toplum ruh sağlığı merkezleri",
    "Muayenehaneler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

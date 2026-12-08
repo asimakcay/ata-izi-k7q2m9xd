@@ -6,12 +6,19 @@
   "cizer",
   "illustrasyon sanatcisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 85,
+  "detay-hassasiyet": 55,
+  "el-becerisi": 50,
+  "insanla-temas": 30,
+  "iletisim-ikna": 30,
+  "akademik-yuk": 25
+ },
  "kisaTanim": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
  "gunlukIsler": [
   "Metne ve fikre uygun çizim yapar",
@@ -227,7 +234,7 @@
    "Reklam ajansları",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

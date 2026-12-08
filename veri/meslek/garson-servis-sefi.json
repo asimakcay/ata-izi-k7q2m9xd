@@ -6,13 +6,19 @@
   "garson",
   "servis elemani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "turizm-organizasyon",
  "ilgiKategoriIds": [
   "turizm-misafir-hizmetleri",
   "gida-mutfak"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 70,
+  "iletisim-ikna": 55,
+  "duzen-belirsizlik": 65,
+  "fiziksel-kosullar": 35,
+  "detay-hassasiyet": 50
+ },
  "kisaTanim": "Restoran ve kafelerde misafirlerin siparişini alır ve servis yapar.",
  "gunlukIsler": [
   "Masayı hazırlar ve karşılar",
@@ -219,7 +225,7 @@
    "Oteller",
    "Davet ve organizasyon şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir otelde ya da etkinlik alanında, misafir karşılama ve organizasyon işlerini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

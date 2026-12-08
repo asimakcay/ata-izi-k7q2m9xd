@@ -7,12 +7,17 @@
   "ag yoneticisi",
   "network uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 70,
+  "akademik-yuk": 55,
+  "detay-hassasiyet": 90,
+  "insanla-temas": 50
+ },
  "kisaTanim": "Bir kurumdaki bilgisayarların, sunucuların ve internet ağının sorunsuz çalışmasını sağlar.",
  "gunlukIsler": [
   "Ağ ve sunucu sistemlerini kurar",
@@ -224,7 +229,7 @@
    "Kamu kurumları",
    "Veri merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

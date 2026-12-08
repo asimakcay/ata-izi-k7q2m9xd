@@ -6,12 +6,19 @@
   "taki tasarimcisi",
   "mucevher tasarimcisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 75,
+  "detay-hassasiyet": 70,
+  "el-becerisi": 60,
+  "insanla-temas": 35,
+  "iletisim-ikna": 30,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Yüzük, kolye ve küpe gibi takıları çizer, tasarlar ve üretimini yönetir.",
  "gunlukIsler": [
   "Takı çizimleri yapar",
@@ -106,7 +113,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/taki-tasarimcisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -224,7 +231,7 @@
    "Takı markaları",
    "Kendi atölyesi"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -247,5 +254,6 @@
   "kategori": "Tasarım ve görsel sanatlar",
   "ad": "Takı ve Mücevher Tasarımcısı",
   "kisa": "Yüzük, kolye ve küpe gibi takıları çizer, tasarlar ve üretimini yönetir."
- }
+ },
+ "fotografBenzer": "Takı tasarımcısı"
 }

@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "eticaret uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 60,
+  "insanla-temas": 40,
+  "risk-sorumluluk": 50,
+  "duzen-belirsizlik": 35,
+  "yaraticilik": 55,
+  "detay-hassasiyet": 50
+ },
  "kisaTanim": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
  "gunlukIsler": [
   "Ürün ve fiyatları yönetir",
@@ -230,7 +237,7 @@
    "Markaların dijital satış birimleri",
    "Kendi işini kurma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

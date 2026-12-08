@@ -6,13 +6,20 @@
   "kameraman",
   "goruntu yonetmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim",
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 55,
+  "iletisim-ikna": 25,
+  "detay-hassasiyet": 70,
+  "insanla-temas": 25,
+  "duzen-belirsizlik": 40,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Film, dizi ve haberlerde kamerayı kullanarak görüntüyü ve ışığı tasarlar.",
  "gunlukIsler": [
   "Çekim planını hazırlar",
@@ -230,7 +237,7 @@
    "Televizyon kanalları",
    "Reklam yapım şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

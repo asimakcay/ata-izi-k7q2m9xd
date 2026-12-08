@@ -6,12 +6,19 @@
   "makine ogrenmesi muhendisi",
   "ml muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 90,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 75,
+  "yaraticilik": 65,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
  "gunlukIsler": [
   "Eğitim verisi hazırlar",
@@ -189,7 +196,7 @@
    "Bankalar ve büyük şirketlerin veri ekipleri",
    "Üniversiteler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

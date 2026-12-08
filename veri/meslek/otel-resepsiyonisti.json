@@ -6,12 +6,18 @@
   "resepsiyonist",
   "on buro gorevlisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "turizm-organizasyon",
  "ilgiKategoriIds": [
   "turizm-misafir-hizmetleri"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 70,
+  "iletisim-ikna": 55,
+  "duzen-belirsizlik": 65,
+  "fiziksel-kosullar": 35,
+  "detay-hassasiyet": 50
+ },
  "kisaTanim": "Otel misafirlerini karşılar, giriş-çıkış ve rezervasyon işlemlerini yönetir.",
  "gunlukIsler": [
   "Misafirleri karşılar",
@@ -72,7 +78,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/resepsiyon-gorevlisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -188,7 +194,7 @@
    "Oteller",
    "Tatil köyleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir otelde ya da etkinlik alanında, misafir karşılama ve organizasyon işlerini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -211,5 +217,6 @@
   "kategori": "Turizm ve organizasyon",
   "ad": "Otel Resepsiyonisti",
   "kisa": "Otel misafirlerini karşılar, giriş-çıkış ve rezervasyon işlemlerini yönetir."
- }
+ },
+ "fotografBenzer": "Resepsiyon görevlisi"
 }

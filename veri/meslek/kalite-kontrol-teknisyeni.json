@@ -5,12 +5,20 @@
  "esAnlamlilar": [
   "kalite kontrol elemani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 80,
+  "fiziksel-kosullar": 70,
+  "detay-hassasiyet": 80,
+  "insanla-temas": 35,
+  "risk-sorumluluk": 75,
+  "akademik-yuk": 40,
+  "analiz-sayisal": 60
+ },
  "kisaTanim": "Üretilen ürünlerin ölçü, görünüm ve standartlara uygunluğunu kontrol eder.",
  "gunlukIsler": [
   "Ürünleri ölçer ve test eder",
@@ -213,7 +221,7 @@
    "Fabrikalar",
    "Laboratuvarlar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

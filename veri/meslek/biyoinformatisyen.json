@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "biyoinformatik uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "bilim-arastirma",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 90,
+  "detay-hassasiyet": 85,
+  "fiziksel-kosullar": 30,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 40
+ },
  "kisaTanim": "Biyoloji ve bilgisayar bilgisini birleştirerek DNA ve protein verilerini analiz eder.",
  "gunlukIsler": [
   "Gen ve protein verilerini bilgisayarla işler",
@@ -74,8 +81,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -85,7 +92,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/biyoinformatik-uzmani.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -198,7 +205,7 @@
    "Hastaneler",
    "Biyoteknoloji şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -221,5 +228,6 @@
   "kategori": "Bilim, doğa ve çevre",
   "ad": "Biyoinformatisyen",
   "kisa": "Biyoloji ve bilgisayar bilgisini birleştirerek DNA ve protein verilerini analiz eder."
- }
+ },
+ "fotografBenzer": "Biyoinformatik uzmanı"
 }

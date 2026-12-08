@@ -7,12 +7,19 @@
   "2d animator",
   "3d animator"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 80,
+  "detay-hassasiyet": 65,
+  "el-becerisi": 35,
+  "insanla-temas": 40,
+  "iletisim-ikna": 35,
+  "akademik-yuk": 35
+ },
  "kisaTanim": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
  "gunlukIsler": [
   "Karakter ve ortamları çizer ya da modeller",
@@ -108,7 +115,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/animasyon-sanatcisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -225,7 +232,7 @@
    "Reklam ajansları",
    "Oyun şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -248,5 +255,6 @@
   "kategori": "Tasarım ve görsel sanatlar",
   "ad": "Animatör (2D-3D Animasyon Sanatçısı)",
   "kisa": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir."
- }
+ },
+ "fotografBenzer": "Animasyon sanatçısı"
 }

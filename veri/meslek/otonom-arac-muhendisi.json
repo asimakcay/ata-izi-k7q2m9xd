@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "surucusuz arac muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "muhendislik-makine",
  "ilgiKategoriIds": [
   "teknoloji-uretim",
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 70,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 60,
+  "yaraticilik": 55,
+  "el-becerisi": 55,
+  "fiziksel-kosullar": 40
+ },
  "kisaTanim": "Kendi kendine giden araçların sensör, yazılım ve yapay zeka sistemlerini geliştirir.",
  "gunlukIsler": [
   "Sensör ve kamera verilerini işleyen sistemler kurar",
@@ -195,7 +202,7 @@
    "Ar-Ge merkezleri",
    "Teknoloji şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fabrikada ya da tasarım ofisinde, bir ürünün çizimden üretime nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

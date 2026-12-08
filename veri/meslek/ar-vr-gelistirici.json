@@ -7,12 +7,19 @@
   "sanal gerceklik gelistirici",
   "vr gelistirici"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 70,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Gözlük ve telefon aracılığıyla gerçek dünyaya dijital nesneler ekleyen ya da tamamen sanal dünyalar yaratan uygulamalar yazar.",
  "gunlukIsler": [
   "3D sanal ortamlar kodlar",
@@ -192,7 +199,7 @@
    "Oyun ve yazılım şirketleri",
    "Eğitim ve simülasyon şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

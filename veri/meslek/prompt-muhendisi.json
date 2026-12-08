@@ -6,12 +6,18 @@
   "prompt yazari",
   "yapay zeka iletisim uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 85,
+  "yaraticilik": 70,
+  "insanla-temas": 50,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Yapay zeka araçlarından en doğru ve yararlı sonuçları alacak şekilde komutlar ve iş akışları tasarlar.",
  "gunlukIsler": [
   "Yapay zekaya verilecek yönergeleri tasarlar",
@@ -193,7 +199,7 @@
    "Yapay zekâ kullanan kurumlar",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

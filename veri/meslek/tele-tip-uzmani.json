@@ -7,13 +7,22 @@
   "tele saglik",
   "uzaktan saglik koordinatoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 95,
+  "risk-sorumluluk": 80,
+  "akademik-yuk": 60,
+  "detay-hassasiyet": 80,
+  "fiziksel-kosullar": 90,
+  "duzen-belirsizlik": 65,
+  "el-becerisi": 80,
+  "analiz-sayisal": 40
+ },
  "kisaTanim": "Uzaktaki hastaların doktorla internet üzerinden görüşmesini ve takibini organize eder.",
  "gunlukIsler": [
   "Online muayene randevularını düzenler",
@@ -197,7 +206,7 @@
    "Hastanelerin uzaktan sağlık birimleri",
    "Sağlık teknolojisi şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

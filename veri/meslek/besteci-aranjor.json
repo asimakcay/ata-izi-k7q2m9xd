@@ -7,12 +7,19 @@
   "aranjor",
   "bestekar"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sahne-muzik",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 75,
+  "insanla-temas": 65,
+  "iletisim-ikna": 45,
+  "duzen-belirsizlik": 20,
+  "fiziksel-kosullar": 45,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Yeni müzik eserleri yazar, şarkılara düzenleme yaparak farklı seslerle zenginleştirir.",
  "gunlukIsler": [
   "Melodi ve armoni yazar",
@@ -193,7 +200,7 @@
    "Film, dizi, reklam ve oyun yapımları",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir prova ya da prodüksiyon sırasında, bir işin sahneye nasıl hazırlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

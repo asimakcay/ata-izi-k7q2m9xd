@@ -6,12 +6,19 @@
   "blockchain gelistirici",
   "blokzincir yazilimci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Bilgilerin değiştirilemez ve güvenilir şekilde saklandığı dağıtık sistemleri ve dijital sözleşmeleri kodlar.",
  "gunlukIsler": [
   "Blokzincir tabanlı uygulamalar yazar",
@@ -192,7 +199,7 @@
    "Bankalar",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

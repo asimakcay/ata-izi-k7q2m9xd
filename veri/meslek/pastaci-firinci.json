@@ -6,12 +6,19 @@
   "pastaci",
   "firinci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "yemek-pastacilik",
  "ilgiKategoriIds": [
   "gida-mutfak"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 70,
+  "yaraticilik": 45,
+  "fiziksel-kosullar": 60,
+  "detay-hassasiyet": 65,
+  "duzen-belirsizlik": 60,
+  "insanla-temas": 20
+ },
  "kisaTanim": "Ekmek, pasta, tatlı ve unlu mamuller hazırlayıp pişirir.",
  "gunlukIsler": [
   "Hamur ve krema hazırlar",
@@ -95,7 +102,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/firinci.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -211,7 +218,7 @@
    "Oteller",
    "Kendi işletmesi"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir mutfakta ya da fırında, bir ürünün hazırlanıp servise çıkışını güvenli mesafeden izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -234,5 +241,6 @@
   "kategori": "Yemek ve pastacılık",
   "ad": "Pastacı ve Fırıncı",
   "kisa": "Ekmek, pasta, tatlı ve unlu mamuller hazırlayıp pişirir."
- }
+ },
+ "fotografBenzer": "Fırıncı"
 }

@@ -6,13 +6,21 @@
   "edebiyat ogretmeni",
   "turk dili ve edebiyati ogretmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ogretmenlik",
  "ilgiKategoriIds": [
   "egitim-destek",
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 60,
+  "duzen-belirsizlik": 60,
+  "fiziksel-kosullar": 35,
+  "iletisim-ikna": 75,
+  "insanla-temas": 70,
+  "risk-sorumluluk": 35
+ },
  "kisaTanim": "Okuma, yazma, dil bilgisi ve edebiyat becerilerini kazandırır.",
  "gunlukIsler": [
   "Metin ve edebiyat dersleri işler",
@@ -79,7 +87,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/turkce-ogretmeni.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -195,7 +203,7 @@
    "Ortaokullar ve liseler",
    "Kurs merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir okulda ya da eğitim kurumunda, bir dersin hazırlığını ve işlenişini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -218,5 +226,6 @@
   "kategori": "Öğretmenlik ve eğitim",
   "ad": "Türkçe ve Edebiyat Öğretmeni",
   "kisa": "Okuma, yazma, dil bilgisi ve edebiyat becerilerini kazandırır."
- }
+ },
+ "fotografBenzer": "Türkçe öğretmeni"
 }

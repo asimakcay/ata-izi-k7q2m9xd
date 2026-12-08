@@ -7,12 +7,19 @@
   "kargo kuryesi",
   "kargocu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ulasim-denizcilik",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "risk-sorumluluk": 40,
+  "duzen-belirsizlik": 25,
+  "fiziksel-kosullar": 55,
+  "insanla-temas": 40,
+  "detay-hassasiyet": 30,
+  "akademik-yuk": 10
+ },
  "kisaTanim": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
  "gunlukIsler": [
   "Gönderileri ayırır ve kaydeder",
@@ -207,7 +214,7 @@
    "PTT",
    "Kargo şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir depoda, limanda ya da araç filosunda, taşıma ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

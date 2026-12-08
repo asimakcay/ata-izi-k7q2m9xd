@@ -5,12 +5,18 @@
  "esAnlamlilar": [
   "yatirim uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 70,
+  "detay-hassasiyet": 55,
+  "duzen-belirsizlik": 65,
+  "iletisim-ikna": 65,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Bireylerin ve şirketlerin parasını borsa, altın, tahvil gibi araçlarla doğru değerlendirmesi için tavsiye verir.",
  "gunlukIsler": [
   "Piyasaları ve şirketleri inceler",
@@ -69,8 +75,8 @@
      "seviye": "lisansustu",
      "programAdi": "SPK lisansları",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -194,7 +200,7 @@
    "Bankalar",
    "Portföy yönetim şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

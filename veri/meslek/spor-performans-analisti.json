@@ -6,13 +6,22 @@
   "mac analisti",
   "performans analisti"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 75,
+  "duzen-belirsizlik": 70,
+  "insanla-temas": 90,
+  "risk-sorumluluk": 45,
+  "akademik-yuk": 60,
+  "detay-hassasiyet": 60,
+  "iletisim-ikna": 85,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Sporcuların ve takımların verilerini inceleyerek antrenman ve maç stratejilerine yardımcı olur.",
  "gunlukIsler": [
   "Maç ve antrenman verilerini toplar",
@@ -199,7 +208,7 @@
    "Federasyonlar",
    "Spor teknolojisi şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

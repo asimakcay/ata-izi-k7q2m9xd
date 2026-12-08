@@ -5,13 +5,21 @@
  "esAnlamlilar": [
   "yapay zeka uyum uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya",
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 75,
+  "iletisim-ikna": 70,
+  "insanla-temas": 60,
+  "yaraticilik": 60,
+  "risk-sorumluluk": 70,
+  "duzen-belirsizlik": 55
+ },
  "kisaTanim": "Yapay zekâ sistemlerinin adil, güvenli ve insan haklarına uygun çalışmasını izler.",
  "gunlukIsler": [
   "Yapay zeka kararlarının önyargılı olup olmadığını inceler",
@@ -73,8 +81,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -200,7 +208,7 @@
    "Kamu ve düzenleyici kurumlar",
    "Üniversiteler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

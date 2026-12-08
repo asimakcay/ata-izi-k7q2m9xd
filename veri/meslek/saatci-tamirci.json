@@ -6,12 +6,20 @@
   "saatci",
   "saat tamircisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 85,
+  "fiziksel-kosullar": 45,
+  "detay-hassasiyet": 85,
+  "insanla-temas": 70,
+  "risk-sorumluluk": 40,
+  "akademik-yuk": 30,
+  "analiz-sayisal": 50
+ },
  "kisaTanim": "Saat, telefon ve küçük elektronik cihazların arızasını bulur ve onarır.",
  "gunlukIsler": [
   "Arızayı tespit eder",
@@ -211,7 +219,7 @@
    "Saat ve küçük cihaz tamirhaneleri",
    "Kendi dükkânı"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -7,12 +7,19 @@
   "depo gorevlisi",
   "forklift operatoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ulasim-denizcilik",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "risk-sorumluluk": 45,
+  "duzen-belirsizlik": 35,
+  "fiziksel-kosullar": 65,
+  "insanla-temas": 25,
+  "detay-hassasiyet": 40,
+  "akademik-yuk": 15
+ },
  "kisaTanim": "Depolarda malları kabul eder, düzenler, istifler ve sevk eder.",
  "gunlukIsler": [
   "Malları sayar ve raflara yerleştirir",
@@ -215,7 +222,7 @@
    "E-ticaret dağıtım merkezleri",
    "Fabrikalar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir depoda, limanda ya da araç filosunda, taşıma ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

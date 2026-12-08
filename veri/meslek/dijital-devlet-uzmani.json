@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "e devlet uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 70,
+  "analiz-sayisal": 70,
+  "detay-hassasiyet": 75,
+  "insanla-temas": 55,
+  "iletisim-ikna": 65,
+  "risk-sorumluluk": 80
+ },
  "kisaTanim": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
  "gunlukIsler": [
   "E-devlet hizmetlerini tasarlar",
@@ -196,7 +203,7 @@
    "Belediyeler",
    "Yazılım şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

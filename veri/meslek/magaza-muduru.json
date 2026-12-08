@@ -6,12 +6,19 @@
   "magaza yoneticisi",
   "perakende yoneticisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 70,
+  "insanla-temas": 75,
+  "risk-sorumluluk": 40,
+  "duzen-belirsizlik": 45,
+  "yaraticilik": 30,
+  "detay-hassasiyet": 30
+ },
  "kisaTanim": "Bir mağazanın satışını, personelini ve müşteri memnuniyetini yönetir.",
  "gunlukIsler": [
   "Satış hedeflerini takip eder",
@@ -225,7 +232,7 @@
    "Perakende zincirleri",
    "Alışveriş merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

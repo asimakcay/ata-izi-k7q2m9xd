@@ -6,12 +6,19 @@
   "spiker",
   "haber sunucusu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 45,
+  "iletisim-ikna": 75,
+  "detay-hassasiyet": 45,
+  "insanla-temas": 70,
+  "duzen-belirsizlik": 35,
+  "akademik-yuk": 35
+ },
  "kisaTanim": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
  "gunlukIsler": [
   "Haber metnini hazırlar ve okur",
@@ -76,7 +83,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/sunucu.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -192,7 +199,7 @@
    "Televizyon ve radyo kanalları",
    "Dijital yayın platformları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -215,5 +222,6 @@
   "kategori": "Medya, yazarlık ve içerik üretimi",
   "ad": "Haber Spikeri ve Sunucu",
   "kisa": "Televizyon ve radyoda haber, program ve etkinlikleri sunar."
- }
+ },
+ "fotografBenzer": "Sunucu"
 }

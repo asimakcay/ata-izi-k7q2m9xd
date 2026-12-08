@@ -7,12 +7,19 @@
   "marka vekili",
   "fikri mulkiyet uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 75,
+  "analiz-sayisal": 60,
+  "detay-hassasiyet": 70,
+  "insanla-temas": 65,
+  "iletisim-ikna": 80,
+  "risk-sorumluluk": 65
+ },
  "kisaTanim": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
  "gunlukIsler": [
   "Buluşun yenilik taşıyıp taşımadığını araştırır",
@@ -196,7 +203,7 @@
    "Patent ve marka vekillik büroları",
    "Şirketlerin Ar-Ge ve hukuk birimleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

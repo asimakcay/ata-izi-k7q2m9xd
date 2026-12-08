@@ -6,12 +6,19 @@
   "radyo yapimcisi",
   "podcast"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 55,
+  "iletisim-ikna": 75,
+  "detay-hassasiyet": 40,
+  "insanla-temas": 70,
+  "duzen-belirsizlik": 30,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Sesli yayınlar hazırlar; konuk bulur, bölüm planlar, kayıt ve düzenleme yapar.",
  "gunlukIsler": [
   "Konu ve konukları belirler",
@@ -226,7 +233,7 @@
    "Dijital yayın platformları",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,12 +6,19 @@
   "gardiyan",
   "infaz koruma"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guvenlik-kurtarma",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 65,
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 75,
+  "insanla-temas": 45,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Cezaevlerinde güvenliği ve düzeni sağlar, hükümlülerin hak ve eğitimlerini destekler.",
  "gunlukIsler": [
   "Güvenlik ve düzeni sağlar",
@@ -223,7 +230,7 @@
   "nerede": [
    "Ceza infaz kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir kurumun tanıtım ya da açık gün etkinliğinde, görevlilerin çalışma düzenini ve ekipmanlarını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

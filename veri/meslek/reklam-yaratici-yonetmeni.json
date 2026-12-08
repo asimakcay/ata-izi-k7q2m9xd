@@ -6,12 +6,19 @@
   "yaratici yonetmen",
   "kreatif direktor"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 80,
+  "iletisim-ikna": 40,
+  "detay-hassasiyet": 50,
+  "insanla-temas": 30,
+  "duzen-belirsizlik": 25,
+  "akademik-yuk": 25
+ },
  "kisaTanim": "Reklam kampanyalarının fikrini, sloganını ve görsel yönünü belirler.",
  "gunlukIsler": [
   "Kampanya fikri geliştirir",
@@ -192,7 +199,7 @@
    "Reklam ajansları",
    "Markaların pazarlama birimleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

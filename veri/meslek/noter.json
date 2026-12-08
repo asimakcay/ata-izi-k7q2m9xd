@@ -3,12 +3,19 @@
  "ad": "Noter",
  "katalogDurumu": "okul-eki",
  "esAnlamlilar": null,
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 60,
+  "analiz-sayisal": 55,
+  "detay-hassasiyet": 70,
+  "insanla-temas": 75,
+  "iletisim-ikna": 85,
+  "risk-sorumluluk": 55
+ },
  "kisaTanim": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
  "gunlukIsler": [
   "Belgeleri kontrol eder",
@@ -191,7 +198,7 @@
   "nerede": [
    "Noterlikler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

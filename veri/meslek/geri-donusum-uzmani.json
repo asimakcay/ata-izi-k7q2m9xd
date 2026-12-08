@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "atik yonetimi uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "doga-tarim-cevre"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 60,
+  "fiziksel-kosullar": 55,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 55
+ },
  "kisaTanim": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
  "gunlukIsler": [
   "Atık toplama ve ayırma sistemlerini planlar",
@@ -222,7 +229,7 @@
    "Geri dönüşüm tesisleri",
    "Sanayi kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

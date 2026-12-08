@@ -8,12 +8,19 @@
   "kamyon soforu",
   "taksici"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ulasim-denizcilik",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 50,
+  "fiziksel-kosullar": 60,
+  "insanla-temas": 40,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
  "gunlukIsler": [
   "Aracı güvenle kullanır",
@@ -94,7 +101,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/otobus-soforu.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -214,7 +221,7 @@
    "Belediyeler",
    "Taksi işletmeleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir depoda, limanda ya da araç filosunda, taşıma ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -237,5 +244,6 @@
   "kategori": "Ulaşım ve denizcilik",
   "ad": "Profesyonel Şoför (Otobüs, Kamyon, Taksi)",
   "kisa": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır."
- }
+ },
+ "fotografBenzer": "Otobüs şoförü"
 }

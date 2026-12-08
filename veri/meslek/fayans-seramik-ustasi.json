@@ -6,12 +6,18 @@
   "fayansci",
   "seramikci usta"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "insaat-yapi-isleri",
  "ilgiKategoriIds": [
   "yapi-mekan"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 75,
+  "fiziksel-kosullar": 65,
+  "detay-hassasiyet": 65,
+  "risk-sorumluluk": 35,
+  "duzen-belirsizlik": 40
+ },
  "kisaTanim": "Zemin ve duvarlara fayans, seramik ve karo döşer.",
  "gunlukIsler": [
   "Ölçü alır ve yüzeyi hazırlar",
@@ -87,7 +93,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/fayans-ustasi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -202,7 +208,7 @@
    "Şantiyeler",
    "Ev ve iş yeri tadilatları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir şantiyede ya da atölyede, bir işin adım adım nasıl yapıldığını güvenli mesafeden izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -225,5 +231,6 @@
   "kategori": "İnşaat ve yapı işleri",
   "ad": "Fayans ve Seramik Ustası",
   "kisa": "Zemin ve duvarlara fayans, seramik ve karo döşer."
- }
+ },
+ "fotografBenzer": "Fayans ustası"
 }

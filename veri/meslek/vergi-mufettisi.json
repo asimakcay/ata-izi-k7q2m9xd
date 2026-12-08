@@ -5,13 +5,19 @@
  "esAnlamlilar": [
   "vergi denetmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum",
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "detay-hassasiyet": 75,
+  "duzen-belirsizlik": 75,
+  "iletisim-ikna": 45,
+  "akademik-yuk": 55
+ },
  "kisaTanim": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
  "gunlukIsler": [
   "Hesap ve belgeleri inceler",
@@ -198,7 +204,7 @@
   "nerede": [
    "Hazine ve Maliye Bakanlığına bağlı Vergi Denetim Kurulu"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

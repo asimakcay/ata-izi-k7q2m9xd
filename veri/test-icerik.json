@@ -6044,6 +6044,254 @@
         "D": 3
        }
       }
+     },
+     {
+      "meslekId": "pratisyen-hekim",
+      "ad": "Pratisyen Hekim (Aile Hekimi)",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "cerrah",
+      "ad": "Cerrah",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "cocuk-doktoru",
+      "ad": "Çocuk Doktoru",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 3
+       },
+       "saglik-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "psikiyatrist",
+      "ad": "Psikiyatrist",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 3
+       },
+       "saglik-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "genetik-danismani",
+      "ad": "Genetik Danışmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 3
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "tele-tip-uzmani",
+      "ad": "Tele-Tıp (Uzaktan Sağlık) Koordinatörü",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "robotik-cerrahi-teknisyeni",
+      "ad": "Robotik Cerrahi Teknisyeni",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 3
+       },
+       "saglik-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "protez-ortez-teknisyeni",
+      "ad": "Protez ve Ortez Teknisyeni",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "saglik-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 3
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 4
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -6382,6 +6630,223 @@
         "D": 3
        }
       }
+     },
+     {
+      "meslekId": "aile-danismani",
+      "ad": "Aile Danışmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "psikoloji-destek-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "engelli-yasam-destek-uzmani",
+      "ad": "Engelli Yaşam Destek Uzmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "psikoloji-destek-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "psikoloji-destek-q4": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "stk-proje-uzmani",
+      "ad": "STK Proje Uzmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       },
+       "psikoloji-destek-q3": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "psikoloji-destek-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yasam-kocu",
+      "ad": "Yaşam Koçu (Mentör)",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "psikoloji-destek-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bagimlilik-danismani",
+      "ad": "Bağımlılık Danışmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "psikoloji-destek-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "gonullu-koordinatoru",
+      "ad": "Gönüllü Koordinatörü",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "psikoloji-destek-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "psikoloji-destek-q4": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "kariyer-danismani",
+      "ad": "Kariyer Danışmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "psikoloji-destek-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -7185,6 +7650,99 @@
         "D": 5
        }
       }
+     },
+     {
+      "meslekId": "turkce-edebiyat-ogretmeni",
+      "ad": "Türkçe ve Edebiyat Öğretmeni",
+      "puanlar": {
+       "ogretmenlik-egitim-q1": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       },
+       "ogretmenlik-egitim-q2": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 2
+       },
+       "ogretmenlik-egitim-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "ogretmenlik-egitim-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "akademisyen",
+      "ad": "Akademisyen (Öğretim Üyesi)",
+      "puanlar": {
+       "ogretmenlik-egitim-q1": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 4
+       },
+       "ogretmenlik-egitim-q2": {
+        "A": 4,
+        "B": 4,
+        "C": 5,
+        "D": 2
+       },
+       "ogretmenlik-egitim-q3": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 4
+       },
+       "ogretmenlik-egitim-q4": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "egitim-teknolojileri-uzmani",
+      "ad": "Eğitim Teknolojileri Uzmanı",
+      "puanlar": {
+       "ogretmenlik-egitim-q1": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 3
+       },
+       "ogretmenlik-egitim-q2": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ogretmenlik-egitim-q3": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "ogretmenlik-egitim-q4": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -7554,6 +8112,254 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "noter",
+      "ad": "Noter",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "adliye-zabit-katibi",
+      "ad": "Adliye Zabıt Katibi (Yazı İşleri Görevlisi)",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "kaymakam",
+      "ad": "Kaymakam (Kamu Yöneticisi)",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "hukuk-adalet-q2": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       },
+       "hukuk-adalet-q3": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "arabulucu",
+      "ad": "Arabulucu",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "hukuk-adalet-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "patent-marka-vekili",
+      "ad": "Patent ve Marka Vekili (Fikri Mülkiyet Uzmanı)",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "kamu-politikasi-analisti",
+      "ad": "Kamu Politikası Analisti",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "hukuk-adalet-q2": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 1
+       },
+       "hukuk-adalet-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bilisim-hukuku-uzmani",
+      "ad": "Bilişim Hukuku Uzmanı",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "dijital-devlet-uzmani",
+      "ad": "Dijital Devlet (E-Devlet) Uzmanı",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "hukuk-adalet-q2": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "hukuk-adalet-q3": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -7985,6 +8791,192 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "afet-yonetimi-uzmani",
+      "ad": "Acil Durum ve Afet Yönetimi Uzmanı",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 1
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "askeri-subay",
+      "ad": "Subay (Askerî Personel)",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 4
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "gumruk-muhafaza-memuru",
+      "ad": "Gümrük Muhafaza Memuru",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "infaz-koruma-memuru",
+      "ad": "İnfaz ve Koruma Memuru",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "sahil-guvenlik-personeli",
+      "ad": "Sahil Güvenlik Personeli",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "arama-kurtarma-uzmani",
+      "ad": "Arama Kurtarma Uzmanı",
+      "puanlar": {
+       "guvenlik-kurtarma-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       },
+       "guvenlik-kurtarma-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "guvenlik-kurtarma-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -8602,6 +9594,750 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "dijital-saglik-uzmani",
+      "ad": "Dijital Sağlık Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "mobil-uygulama-gelistirici",
+      "ad": "Mobil Uygulama Geliştirici",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "web-gelistirici",
+      "ad": "Web Geliştirici",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "makine-ogrenmesi-uzmani",
+      "ad": "Makine Öğrenmesi Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "prompt-muhendisi",
+      "ad": "Prompt Mühendisi (Yapay Zekâ İletişim Uzmanı)",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "sizma-testi-uzmani",
+      "ad": "Sızma Testi Uzmanı (Etik Hacker)",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bulut-bilisim-uzmani",
+      "ad": "Bulut Bilişim Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "devops-muhendisi",
+      "ad": "DevOps Mühendisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 3,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "veritabani-yoneticisi",
+      "ad": "Veritabanı Yöneticisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "sistem-ag-yoneticisi",
+      "ad": "Sistem ve Ağ Yöneticisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "blokzincir-gelistirici",
+      "ad": "Blokzincir (Blockchain) Geliştirici",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "kuantum-yazilimcisi",
+      "ad": "Kuantum Yazılımcısı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "oyun-gelistirici",
+      "ad": "Oyun Geliştirici (Oyun Programcısı)",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "ar-vr-gelistirici",
+      "ad": "AR/VR (Artırılmış ve Sanal Gerçeklik) Geliştirici",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "gomulu-sistem-gelistirici",
+      "ad": "Gömülü Sistem Geliştirici",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yazilim-test-uzmani",
+      "ad": "Yazılım Test Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "dijital-urun-yoneticisi",
+      "ad": "Dijital Ürün Yöneticisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yapay-zeka-etigi-uzmani",
+      "ad": "Yapay Zekâ Etiği ve Uyum Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "dijital-ikiz-uzmani",
+      "ad": "Dijital İkiz ve Simülasyon Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "teknik-destek-uzmani",
+      "ad": "Teknik Destek Uzmanı (Bilgi İşlem Destek)",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "rpa-otomasyon-uzmani",
+      "ad": "Süreç Otomasyonu (RPA) Uzmanı",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 3,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bilgisayar-ag-teknisyeni",
+      "ad": "Bilgisayar ve Ağ Teknisyeni",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "hesaplamali-dilbilimci",
+      "ad": "Hesaplamalı Dilbilimci (Doğal Dil İşleme Uzmanı)",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "istatistik-veri-kayit-gorevlisi",
+      "ad": "İstatistik ve Veri Kayıt Görevlisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 1
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -9250,6 +10986,99 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "otonom-arac-muhendisi",
+      "ad": "Otonom (Sürücüsüz) Araç Mühendisi",
+      "puanlar": {
+       "muhendislik-makineler-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "muhendislik-makineler-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 5
+       },
+       "muhendislik-makineler-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 5
+       },
+       "muhendislik-makineler-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "batarya-teknolojileri-muhendisi",
+      "ad": "Batarya ve Enerji Depolama Mühendisi",
+      "puanlar": {
+       "muhendislik-makineler-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "muhendislik-makineler-q2": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "muhendislik-makineler-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       },
+       "muhendislik-makineler-q4": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "savunma-sanayi-muhendisi",
+      "ad": "Savunma Sanayi Mühendisi",
+      "puanlar": {
+       "muhendislik-makineler-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "muhendislik-makineler-q2": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "muhendislik-makineler-q3": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "muhendislik-makineler-q4": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -9619,6 +11448,37 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "depreme-dayanikli-yapi-muhendisi",
+      "ad": "Depreme Dayanıklı Yapı Mühendisi",
+      "puanlar": {
+       "mimarlik-mekan-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "mimarlik-mekan-q2": {
+        "A": 2,
+        "B": 2,
+        "C": 4,
+        "D": 4
+       },
+       "mimarlik-mekan-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2
+       },
+       "mimarlik-mekan-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -10391,6 +12251,254 @@
         "D": 5
        }
       }
+     },
+     {
+      "meslekId": "petrol-dogalgaz-muhendisi",
+      "ad": "Petrol ve Doğal Gaz Mühendisi",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "geri-donusum-uzmani",
+      "ad": "Atık Yönetimi ve Geri Dönüşüm Uzmanı",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "karbon-ayak-izi-uzmani",
+      "ad": "Karbon Ayak İzi ve Enerji Verimliliği Uzmanı",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "ekolog",
+      "ad": "Ekolog (Ekosistem Uzmanı)",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "su-kaynaklari-uzmani",
+      "ad": "Su Kaynakları Yönetimi Uzmanı",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "biyoinformatisyen",
+      "ad": "Biyoinformatisyen",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 2
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "molekuler-biyolog",
+      "ad": "Moleküler Biyolog ve Genetikçi",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "oseanograf",
+      "ad": "Deniz Bilimci (Oşinograf)",
+      "puanlar": {
+       "bilim-doga-cevre-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 3
+       },
+       "bilim-doga-cevre-q2": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       },
+       "bilim-doga-cevre-q3": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "bilim-doga-cevre-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -11163,6 +13271,130 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "veteriner-teknikeri",
+      "ad": "Veteriner Sağlık Teknikeri",
+      "puanlar": {
+       "hayvanlar-tarim-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "hayvanlar-tarim-q2": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "hayvanlar-tarim-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 4
+       },
+       "hayvanlar-tarim-q4": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "tarim-drone-operatoru",
+      "ad": "Tarım Drone Operatörü",
+      "puanlar": {
+       "hayvanlar-tarim-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "hayvanlar-tarim-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       },
+       "hayvanlar-tarim-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "hayvanlar-tarim-q4": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "dikey-tarim-uzmani",
+      "ad": "Dikey Tarım (Kapalı Ortam Tarımı) Uzmanı",
+      "puanlar": {
+       "hayvanlar-tarim-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "hayvanlar-tarim-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 1
+       },
+       "hayvanlar-tarim-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "hayvanlar-tarim-q4": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "alternatif-protein-uzmani",
+      "ad": "Alternatif Gıda ve Protein Geliştirme Uzmanı",
+      "puanlar": {
+       "hayvanlar-tarim-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "hayvanlar-tarim-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       },
+       "hayvanlar-tarim-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "hayvanlar-tarim-q4": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -11594,6 +13826,99 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "uzay-uydu-muhendisi",
+      "ad": "Uzay ve Uydu Mühendisi",
+      "puanlar": {
+       "havacilik-uzay-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "havacilik-uzay-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "havacilik-uzay-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       },
+       "havacilik-uzay-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "drone-pilotu",
+      "ad": "Drone (İHA) Pilotu ve Operatörü",
+      "puanlar": {
+       "havacilik-uzay-q1": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "havacilik-uzay-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "havacilik-uzay-q3": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2
+       },
+       "havacilik-uzay-q4": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "havaalani-operasyon-uzmani",
+      "ad": "Havalimanı Operasyon Uzmanı",
+      "puanlar": {
+       "havacilik-uzay-q1": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "havacilik-uzay-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "havacilik-uzay-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3
+       },
+       "havacilik-uzay-q4": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -12118,6 +14443,223 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "profesyonel-sofor",
+      "ad": "Profesyonel Şoför (Otobüs, Kamyon, Taksi)",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "depo-operatoru",
+      "ad": "Depo ve Lojistik Operatörü",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "liman-vinc-operatoru",
+      "ad": "Liman ve Vinç Operatörü",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 5
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "otonom-depo-robot-operatoru",
+      "ad": "Depo Robotu ve Otomasyon Operatörü",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 1,
+        "D": 5
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "ulasim-planlama-uzmani",
+      "ad": "Akıllı Ulaşım Planlama Uzmanı",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 1,
+        "D": 5
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "stok-ve-envanter-sorumlusu",
+      "ad": "Stok ve Envanter Sorumlusu",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "postaci",
+      "ad": "Postacı ve Kargo Teslimat Görevlisi",
+      "puanlar": {
+       "ulasim-denizcilik-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "ulasim-denizcilik-q2": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3
+       },
+       "ulasim-denizcilik-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       },
+       "ulasim-denizcilik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -12983,6 +15525,378 @@
         "D": 5
        }
       }
+     },
+     {
+      "meslekId": "elektrikci",
+      "ad": "Elektrik Tesisatçısı (Elektrik Ustası)",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "oto-teknisyeni",
+      "ad": "Otomobil Tamircisi (Otomotiv Teknisyeni)",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "elektrikli-arac-teknisyeni",
+      "ad": "Elektrikli Araç Bakım Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "deri-ayakkabi-ustasi",
+      "ad": "Deri ve Ayakkabı Ustası",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "saatci-tamirci",
+      "ad": "Saat ve Küçük Cihaz Tamircisi",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "klima-teknisyeni",
+      "ad": "Klima ve Soğutma Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "asansor-teknisyeni",
+      "ad": "Asansör Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yazici-3d-teknisyeni",
+      "ad": "3D Yazıcı ve Hızlı Üretim Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 1,
+        "C": 4,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 1,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bilgisayar-donanim-teknisyeni",
+      "ad": "Bilgisayar ve Telefon Tamircisi",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "fiber-telekom-teknisyeni",
+      "ad": "Fiber İnternet ve Telekom Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "akilli-ev-sistemleri-uzmani",
+      "ad": "Akıllı Ev ve Bina Otomasyon Uzmanı",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "kalite-kontrol-teknisyeni",
+      "ad": "Kalite Kontrol Teknisyeni",
+      "puanlar": {
+       "tamir-teknik-uretim-q1": {
+        "A": 1,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "tamir-teknik-uretim-q2": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "tamir-teknik-uretim-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 1
+       },
+       "tamir-teknik-uretim-q4": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -13290,6 +16204,68 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "fayans-seramik-ustasi",
+      "ad": "Fayans ve Seramik Ustası",
+      "puanlar": {
+       "insaat-yapi-q1": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4
+       },
+       "insaat-yapi-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "insaat-yapi-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1
+       },
+       "insaat-yapi-q4": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "camci",
+      "ad": "Camcı (Cam ve Doğrama Ustası)",
+      "puanlar": {
+       "insaat-yapi-q1": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5
+       },
+       "insaat-yapi-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4
+       },
+       "insaat-yapi-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1
+       },
+       "insaat-yapi-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -13752,6 +16728,254 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "illustrator",
+      "ad": "İllüstratör (Çizer)",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 4
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 3
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "animator",
+      "ad": "Animatör (2D-3D Animasyon Sanatçısı)",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 3
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "ar-vr-deneyim-tasarimcisi",
+      "ad": "AR/VR Deneyim Tasarımcısı",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "seramik-sanatcisi",
+      "ad": "Seramik ve Çini Sanatçısı",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "mucevher-tasarimcisi",
+      "ad": "Takı ve Mücevher Tasarımcısı",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 2,
+        "B": 4,
+        "C": 2,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "3d-modelleme-sanatcisi",
+      "ad": "3D Modelleme Sanatçısı",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 3
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "motion-grafik-tasarimcisi",
+      "ad": "Hareketli Grafik (Motion) Tasarımcısı",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "el-sanatlari-ustasi",
+      "ad": "Geleneksel Sanatlar Ustası (Ebru, Hat, Tezhip, Halı)",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -14183,6 +17407,161 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "besteci-aranjor",
+      "ad": "Besteci ve Aranjör",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 5
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "koreograf",
+      "ad": "Koreograf",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "ses-tasarimcisi",
+      "ad": "Ses Tasarımcısı (Ses Mühendisi)",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "sahne-dekor-tasarimcisi",
+      "ad": "Sahne ve Dekor Tasarımcısı",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 4
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 3
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "film-yonetmeni",
+      "ad": "Film ve Dizi Yönetmeni",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -14521,6 +17900,254 @@
         "D": 5
        }
       }
+     },
+     {
+      "meslekId": "veri-gazetecisi",
+      "ad": "Veri Gazetecisi",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "dogrulama-gazetecisi",
+      "ad": "Doğrulama (Teyit) Gazetecisi",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "haber-spikeri",
+      "ad": "Haber Spikeri ve Sunucu",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "goruntu-yonetmeni",
+      "ad": "Görüntü Yönetmeni ve Kameraman",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 2
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "sosyal-medya-uzmani",
+      "ad": "Sosyal Medya Uzmanı",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 4,
+        "B": 5,
+        "C": 4,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "reklam-yaratici-yonetmeni",
+      "ad": "Reklam Yaratıcı Yönetmeni",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "podcast-yapimcisi",
+      "ad": "Podcast ve Radyo Yapımcısı",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yayin-editoru",
+      "ad": "Yayın Editörü",
+      "puanlar": {
+       "medya-yazarlik-icerik-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "medya-yazarlik-icerik-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "medya-yazarlik-icerik-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 1
+       },
+       "medya-yazarlik-icerik-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -15262,6 +18889,192 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "spor-performans-analisti",
+      "ad": "Spor Performans Analisti",
+      "puanlar": {
+       "spor-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       },
+       "spor-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "spor-q4": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "fitness-egitmeni",
+      "ad": "Fitness ve Spor Eğitmeni",
+      "puanlar": {
+       "spor-q1": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       },
+       "spor-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5
+       },
+       "spor-q4": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "cankurtaran-yuzme-egitmeni",
+      "ad": "Cankurtaran ve Yüzme Eğitmeni",
+      "puanlar": {
+       "spor-q1": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 3
+       },
+       "spor-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 3
+       },
+       "spor-q4": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "spor-psikologu",
+      "ad": "Spor Psikoloğu",
+      "puanlar": {
+       "spor-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       },
+       "spor-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "spor-q4": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "macera-sporlari-rehberi",
+      "ad": "Macera ve Outdoor Sporları Rehberi",
+      "puanlar": {
+       "spor-q1": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "spor-q2": {
+        "A": 4,
+        "B": 5,
+        "C": 4,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 4
+       },
+       "spor-q4": {
+        "A": 4,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "tenis-sporcusu",
+      "ad": "Tenis Sporcusu",
+      "puanlar": {
+       "spor-q1": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       },
+       "spor-q2": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       },
+       "spor-q3": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       },
+       "spor-q4": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -15783,6 +19596,68 @@
         "D": 5
        }
       }
+     },
+     {
+      "meslekId": "asci-sef",
+      "ad": "Aşçı ve Şef",
+      "puanlar": {
+       "yemek-pastacilik-q1": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3
+       },
+       "yemek-pastacilik-q2": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4
+       },
+       "yemek-pastacilik-q3": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "yemek-pastacilik-q4": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "pastaci-firinci",
+      "ad": "Pastacı ve Fırıncı",
+      "puanlar": {
+       "yemek-pastacilik-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 4
+       },
+       "yemek-pastacilik-q2": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "yemek-pastacilik-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "yemek-pastacilik-q4": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -16121,6 +19996,99 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "doga-rehberi",
+      "ad": "Doğa ve Yaban Hayatı Rehberi",
+      "puanlar": {
+       "turizm-organizasyon-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "turizm-organizasyon-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "turizm-organizasyon-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "turizm-organizasyon-q4": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "garson-servis-sefi",
+      "ad": "Garson ve Servis Şefi",
+      "puanlar": {
+       "turizm-organizasyon-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "turizm-organizasyon-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 5
+       },
+       "turizm-organizasyon-q3": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "turizm-organizasyon-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "otel-resepsiyonisti",
+      "ad": "Otel Resepsiyonisti",
+      "puanlar": {
+       "turizm-organizasyon-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "turizm-organizasyon-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 3,
+        "D": 5
+       },
+       "turizm-organizasyon-q3": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "turizm-organizasyon-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -16862,6 +20830,254 @@
         "D": 1
        }
       }
+     },
+     {
+      "meslekId": "proje-yoneticisi",
+      "ad": "Proje Yöneticisi",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 4,
+        "B": 1,
+        "C": 4,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 4,
+        "B": 1,
+        "C": 4,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yonetim-danismani",
+      "ad": "Yönetim Danışmanı",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 3
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 3
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "e-ticaret-uzmani",
+      "ad": "E-Ticaret Uzmanı",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "magaza-muduru",
+      "ad": "Mağaza Müdürü (Perakende Yöneticisi)",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "musteri-deneyimi-uzmani",
+      "ad": "Müşteri Deneyimi Uzmanı",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "gumruk-musaviri",
+      "ad": "Gümrük Müşaviri",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 1
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "restoran-kafe-isletmecisi",
+      "ad": "Restoran ve Kafe İşletmecisi",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 5,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "insan-kaynaklari-bordro-uzmani",
+      "ad": "Bordro ve Personel Kayıt Uzmanı",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -17231,6 +21447,192 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "vergi-mufettisi",
+      "ad": "Vergi Müfettişi",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "finans-muhasebe-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "yatirim-danismani",
+      "ad": "Yatırım Danışmanı",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "finans-muhasebe-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "finansal-analist",
+      "ad": "Finansal Analist",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 3
+       },
+       "finans-muhasebe-q2": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 3
+       },
+       "finans-muhasebe-q4": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "bagimsiz-denetci",
+      "ad": "Bağımsız Denetçi",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "finans-muhasebe-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "banka-sube-operatoru",
+      "ad": "Banka Gişe ve Operasyon Görevlisi",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       },
+       "finans-muhasebe-q2": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "muhasebe-elemani",
+      "ad": "Ön Muhasebe ve Muhasebe Elemanı",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2
+       },
+       "finans-muhasebe-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -17445,6 +21847,68 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "estetisyen",
+      "ad": "Cilt Bakım ve Güzellik Uzmanı",
+      "puanlar": {
+       "guzellik-bakim-q1": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 4
+       },
+       "guzellik-bakim-q2": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 4
+       },
+       "guzellik-bakim-q3": {
+        "A": 4,
+        "B": 4,
+        "C": 1,
+        "D": 2
+       },
+       "guzellik-bakim-q4": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "berber",
+      "ad": "Berber",
+      "puanlar": {
+       "guzellik-bakim-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 3
+       },
+       "guzellik-bakim-q2": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 3
+       },
+       "guzellik-bakim-q3": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "D": 4
+       },
+       "guzellik-bakim-q4": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 2
+       }
+      },
+      "okulEki": true
      }
     ]
    },
@@ -17907,6 +22371,68 @@
         "D": 2
        }
       }
+     },
+     {
+      "meslekId": "isaret-dili-cevirmeni",
+      "ad": "İşaret Dili Çevirmeni",
+      "puanlar": {
+       "dil-tarih-kultur-q1": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 1
+       },
+       "dil-tarih-kultur-q2": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 4
+       },
+       "dil-tarih-kultur-q3": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 4
+       },
+       "dil-tarih-kultur-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 4,
+        "D": 2
+       }
+      },
+      "okulEki": true
+     },
+     {
+      "meslekId": "arsiv-uzmani",
+      "ad": "Arşiv Uzmanı",
+      "puanlar": {
+       "dil-tarih-kultur-q1": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1
+       },
+       "dil-tarih-kultur-q2": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2
+       },
+       "dil-tarih-kultur-q3": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 4
+       },
+       "dil-tarih-kultur-q4": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3
+       }
+      },
+      "okulEki": true
      }
     ]
    }

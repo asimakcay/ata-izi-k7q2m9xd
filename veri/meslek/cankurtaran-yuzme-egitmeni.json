@@ -7,12 +7,20 @@
   "yuzme hocasi",
   "yuzme antrenoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 85,
+  "duzen-belirsizlik": 80,
+  "insanla-temas": 55,
+  "risk-sorumluluk": 55,
+  "akademik-yuk": 35,
+  "detay-hassasiyet": 75,
+  "iletisim-ikna": 50
+ },
  "kisaTanim": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
  "gunlukIsler": [
   "Su güvenliğini izler",
@@ -194,7 +202,7 @@
    "Plajlar ve oteller",
    "Yüzme okulları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,19 @@
   "dograma ustasi",
   "pencere ustasi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "insaat-yapi-isleri",
  "ilgiKategoriIds": [
   "yapi-mekan",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 75,
+  "fiziksel-kosullar": 75,
+  "detay-hassasiyet": 50,
+  "risk-sorumluluk": 55,
+  "duzen-belirsizlik": 35
+ },
  "kisaTanim": "Cam ve pencere sistemlerini keser, monte eder ve onarır.",
  "gunlukIsler": [
   "Ölçü alır ve cam keser",
@@ -208,7 +214,7 @@
    "Cam ve doğrama atölyeleri",
    "Şantiyeler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir şantiyede ya da atölyede, bir işin adım adım nasıl yapıldığını güvenli mesafeden izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

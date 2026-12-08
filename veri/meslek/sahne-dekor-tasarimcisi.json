@@ -7,12 +7,19 @@
   "sahne tasarimcisi",
   "sanat yonetmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sahne-muzik",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 75,
+  "insanla-temas": 55,
+  "iletisim-ikna": 60,
+  "duzen-belirsizlik": 25,
+  "fiziksel-kosullar": 40,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Tiyatro, dizi, konser ve etkinliklerin dekorlarını ve sahne görünümünü tasarlar.",
  "gunlukIsler": [
   "Senaryoya uygun mekân çizer",
@@ -194,7 +201,7 @@
    "Film ve dizi yapımları",
    "Etkinlik ve fuar şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir prova ya da prodüksiyon sırasında, bir işin sahneye nasıl hazırlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

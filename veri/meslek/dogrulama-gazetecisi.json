@@ -6,12 +6,19 @@
   "teyit gazetecisi",
   "dogrulama editoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 65,
+  "iletisim-ikna": 50,
+  "detay-hassasiyet": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 30,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Sosyal medyada ve haberlerde dolaşan bilgilerin doğru olup olmadığını araştırır ve kanıtlarla açıklar.",
  "gunlukIsler": [
   "Şüpheli bilgiyi araştırır",
@@ -193,7 +200,7 @@
    "Teyit platformları",
    "Haber kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

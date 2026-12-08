@@ -6,12 +6,19 @@
   "mentor",
   "koc"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 65,
+  "akademik-yuk": 65,
+  "duzen-belirsizlik": 60,
+  "risk-sorumluluk": 45,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "İnsanların hedeflerini belirlemelerine, motivasyonlarını artırmalarına ve kendi çözümlerini bulmalarına destek olur.",
  "gunlukIsler": [
   "Kişiyle hedef belirleme çalışması yapar",
@@ -191,7 +198,7 @@
    "Serbest çalışma",
    "Koçluk ve eğitim şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

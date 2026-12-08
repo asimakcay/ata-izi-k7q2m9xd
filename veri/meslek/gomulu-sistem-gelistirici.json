@@ -6,13 +6,20 @@
   "gomulu yazilim muhendisi",
   "embedded yazilimci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 90,
+  "akademik-yuk": 90,
+  "detay-hassasiyet": 75,
+  "yaraticilik": 70,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Çamaşır makinesi, araba ve saat gibi cihazların içindeki küçük bilgisayarlar için yazılım hazırlar.",
  "gunlukIsler": [
   "Mikrodenetleyici programlar",
@@ -195,7 +202,7 @@
    "Savunma sanayii",
    "Ar-Ge merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

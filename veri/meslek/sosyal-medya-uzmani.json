@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "sosyal medya yoneticisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 75,
+  "iletisim-ikna": 45,
+  "detay-hassasiyet": 50,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 25,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Markaların ve kurumların sosyal medya hesaplarını yönetir ve içerik stratejisi geliştirir.",
  "gunlukIsler": [
   "İçerik takvimi hazırlar",
@@ -226,7 +233,7 @@
    "Markaların pazarlama birimleri",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

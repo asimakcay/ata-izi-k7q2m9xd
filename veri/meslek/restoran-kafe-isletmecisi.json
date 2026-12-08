@@ -6,14 +6,21 @@
   "restoran sahibi",
   "kafe sahibi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "turizm-misafir-hizmetleri",
   "is-ticaret-girisimcilik",
   "gida-mutfak"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 50,
+  "insanla-temas": 65,
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 40,
+  "yaraticilik": 45,
+  "detay-hassasiyet": 45
+ },
  "kisaTanim": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
  "gunlukIsler": [
   "Menü ve fiyatları belirler",
@@ -117,7 +124,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/restoran-isletmecisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -234,7 +241,7 @@
   "nerede": [
    "Restoranlar ve kafeler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -257,5 +264,6 @@
   "kategori": "Ticaret, işletme ve girişimcilik",
   "ad": "Restoran ve Kafe İşletmecisi",
   "kisa": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir."
- }
+ },
+ "fotografBenzer": "Restoran işletmecisi"
 }

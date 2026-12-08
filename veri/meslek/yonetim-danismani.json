@@ -6,12 +6,19 @@
   "strateji danismani",
   "is danismani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 75,
+  "insanla-temas": 55,
+  "risk-sorumluluk": 65,
+  "duzen-belirsizlik": 20,
+  "yaraticilik": 70,
+  "detay-hassasiyet": 40
+ },
  "kisaTanim": "Şirketlerin sorunlarını inceleyerek daha iyi çalışmaları için çözümler önerir.",
  "gunlukIsler": [
   "Şirketi ve verileri inceler",
@@ -190,7 +197,7 @@
    "Danışmanlık şirketleri",
    "Büyük şirketlerin strateji birimleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

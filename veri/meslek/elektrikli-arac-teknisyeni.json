@@ -5,13 +5,21 @@
  "esAnlamlilar": [
   "elektrikli arac teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim",
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 85,
+  "fiziksel-kosullar": 75,
+  "detay-hassasiyet": 80,
+  "insanla-temas": 50,
+  "risk-sorumluluk": 85,
+  "akademik-yuk": 40,
+  "analiz-sayisal": 60
+ },
  "kisaTanim": "Elektrikli arabaların batarya, motor ve şarj sistemlerinin bakımını ve onarımını yapar.",
  "gunlukIsler": [
   "Batarya ve elektrik sistemini test eder",
@@ -99,7 +107,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/elektrikli-arac-bakim-uzmani.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -215,7 +223,7 @@
    "Yetkili servisler",
    "Şarj ağı şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -238,5 +246,6 @@
   "kategori": "Tamir, teknik işler ve üretim",
   "ad": "Elektrikli Araç Bakım Teknisyeni",
   "kisa": "Elektrikli arabaların batarya, motor ve şarj sistemlerinin bakımını ve onarımını yapar."
- }
+ },
+ "fotografBenzer": "Elektrikli araç bakım uzmanı"
 }

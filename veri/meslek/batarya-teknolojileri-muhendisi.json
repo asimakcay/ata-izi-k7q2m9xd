@@ -7,12 +7,19 @@
   "enerji depolama muhendisi",
   "pil muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "muhendislik-makine",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 65,
+  "fiziksel-kosullar": 35,
+  "yaraticilik": 50,
+  "el-becerisi": 40
+ },
  "kisaTanim": "Elektrikli araçlar ve yenilenebilir enerji için daha verimli piller ve enerji depolama sistemleri geliştirir.",
  "gunlukIsler": [
   "Batarya hücreleri tasarlar",
@@ -192,7 +199,7 @@
    "Enerji şirketleri",
    "Ar-Ge laboratuvarları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fabrikada ya da tasarım ofisinde, bir ürünün çizimden üretime nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

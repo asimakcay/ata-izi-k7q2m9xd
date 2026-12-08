@@ -6,13 +6,21 @@
   "simulasyon uzmani",
   "dijital ikiz muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 75,
+  "akademik-yuk": 75,
+  "el-becerisi": 60,
+  "detay-hassasiyet": 75,
+  "yaraticilik": 70,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Fabrika, şehir ya da makinelerin bilgisayardaki birebir sanal kopyasını kurup denemeler yapar.",
  "gunlukIsler": [
   "Gerçek verilerle sanal model oluşturur",
@@ -196,7 +204,7 @@
    "Enerji şirketleri",
    "Yazılım şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

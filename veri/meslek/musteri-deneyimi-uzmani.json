@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "musteri deneyimi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 75,
+  "insanla-temas": 75,
+  "risk-sorumluluk": 30,
+  "duzen-belirsizlik": 45,
+  "yaraticilik": 30,
+  "detay-hassasiyet": 30
+ },
  "kisaTanim": "Müşterilerin bir şirketle yaşadığı her adımı daha kolay ve keyifli hale getirir.",
  "gunlukIsler": [
   "Müşteri yorumlarını inceler",
@@ -190,7 +197,7 @@
    "Telekom ve e-ticaret şirketleri",
    "Hizmet şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

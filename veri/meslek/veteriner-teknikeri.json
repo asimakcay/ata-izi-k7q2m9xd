@@ -6,13 +6,22 @@
   "veteriner sagligi teknikeri",
   "veteriner teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hayvan-tarim",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 35,
+  "risk-sorumluluk": 65,
+  "akademik-yuk": 60,
+  "detay-hassasiyet": 60,
+  "fiziksel-kosullar": 80,
+  "duzen-belirsizlik": 35,
+  "el-becerisi": 70,
+  "analiz-sayisal": 55
+ },
  "kisaTanim": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
  "gunlukIsler": [
   "Hayvan bakımı ve hijyen sağlar",
@@ -195,7 +204,7 @@
    "Çiftlikler",
    "Hayvan barınakları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir çiftlikte, serada ya da klinikte, günlük bakım ve üretim işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

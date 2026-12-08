@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "veri haberciligi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 65,
+  "iletisim-ikna": 50,
+  "detay-hassasiyet": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 30,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Sayılar ve veri setleriyle haberler hazırlar; karmaşık bilgileri grafiklerle anlaşılır hale getirir.",
  "gunlukIsler": [
   "Veri setlerini inceler",
@@ -196,7 +203,7 @@
    "Dijital medya",
    "Araştırma kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

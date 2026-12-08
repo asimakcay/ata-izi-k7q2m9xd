@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "genetik danisman"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 55,
+  "risk-sorumluluk": 80,
+  "akademik-yuk": 90,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 50,
+  "duzen-belirsizlik": 70,
+  "el-becerisi": 40,
+  "analiz-sayisal": 70
+ },
  "kisaTanim": "Kalıtsal hastalık riski taşıyan ailelere genetik sonuçları anlaşılır şekilde anlatır ve yol gösterir.",
  "gunlukIsler": [
   "Aile öyküsünü inceler",
@@ -74,8 +83,8 @@
      "seviye": "lisansustu",
      "programAdi": "Genetik Danışmanlığı yüksek lisansı",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -199,7 +208,7 @@
    "Genetik tanı merkezleri",
    "Üniversiteler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

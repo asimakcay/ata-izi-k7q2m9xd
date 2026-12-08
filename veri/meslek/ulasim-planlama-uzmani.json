@@ -6,13 +6,20 @@
   "trafik planlama uzmani",
   "ulastirma planlamacisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ulasim-denizcilik",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay",
   "yapi-mekan"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "risk-sorumluluk": 70,
+  "duzen-belirsizlik": 60,
+  "fiziksel-kosullar": 60,
+  "insanla-temas": 30,
+  "detay-hassasiyet": 65,
+  "akademik-yuk": 50
+ },
  "kisaTanim": "Şehirlerde trafik, toplu taşıma ve yol sistemlerini veri ve teknolojiyle daha verimli hale getirir.",
  "gunlukIsler": [
   "Trafik verilerini analiz eder",
@@ -197,7 +204,7 @@
    "Ulaştırma alanındaki kamu kurumları",
    "Mühendislik ve danışmanlık firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir depoda, limanda ya da araç filosunda, taşıma ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

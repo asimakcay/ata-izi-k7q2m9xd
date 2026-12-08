@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "savunma muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "muhendislik-makine",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 75,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 65,
+  "yaraticilik": 50,
+  "el-becerisi": 50,
+  "fiziksel-kosullar": 40
+ },
  "kisaTanim": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
  "gunlukIsler": [
   "Araç ve sistem tasarımına katılır",
@@ -190,7 +197,7 @@
    "Ar-Ge merkezleri",
    "Test alanları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fabrikada ya da tasarım ofisinde, bir ürünün çizimden üretime nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

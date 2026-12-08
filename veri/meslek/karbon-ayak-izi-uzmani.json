@@ -6,12 +6,19 @@
   "enerji verimliligi uzmani",
   "karbon uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "doga-tarim-cevre"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 70,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 75,
+  "fiziksel-kosullar": 35,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 55
+ },
  "kisaTanim": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
  "gunlukIsler": [
   "Enerji ve karbon ölçümleri yapar",
@@ -189,7 +196,7 @@
    "Sanayi kuruluşları",
    "Enerji şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

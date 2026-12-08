@@ -7,12 +7,19 @@
   "3d modelci",
   "3d tasarimci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 80,
+  "detay-hassasiyet": 60,
+  "el-becerisi": 35,
+  "insanla-temas": 40,
+  "iletisim-ikna": 30,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
  "gunlukIsler": [
   "Bilgisayarda 3D model oluşturur",
@@ -226,7 +233,7 @@
    "Reklam ajansları",
    "Mimari görselleştirme firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

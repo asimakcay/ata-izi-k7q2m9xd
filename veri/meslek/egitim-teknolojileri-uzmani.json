@@ -5,13 +5,21 @@
  "esAnlamlilar": [
   "ogretim teknolojileri uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ogretmenlik",
  "ilgiKategoriIds": [
   "egitim-destek",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 65,
+  "duzen-belirsizlik": 70,
+  "fiziksel-kosullar": 40,
+  "iletisim-ikna": 65,
+  "insanla-temas": 70,
+  "risk-sorumluluk": 40
+ },
  "kisaTanim": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
  "gunlukIsler": [
   "Dijital ders içerikleri tasarlar",
@@ -198,7 +206,7 @@
    "Eğitim teknolojisi şirketleri",
    "Üniversiteler ve kamu kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir okulda ya da eğitim kurumunda, bir dersin hazırlığını ve işlenişini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

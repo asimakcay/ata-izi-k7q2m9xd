@@ -7,12 +7,19 @@
   "yazilim test muhendisi",
   "qa uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 85,
+  "yaraticilik": 65,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Yazılımların hatasız çalıştığından emin olmak için uygulamaları denemek ve kusur aramak onun işidir.",
  "gunlukIsler": [
   "Test senaryoları hazırlar",
@@ -222,7 +229,7 @@
    "Bankalar",
    "Oyun şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

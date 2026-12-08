@@ -6,13 +6,21 @@
   "petrol muhendisi",
   "dogalgaz muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "teknoloji-uretim",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 70,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 55,
+  "fiziksel-kosullar": 75,
+  "yaraticilik": 40,
+  "duzen-belirsizlik": 35,
+  "risk-sorumluluk": 80
+ },
  "kisaTanim": "Yer altındaki petrol ve doğal gaz kaynaklarının çıkarılmasını planlar ve yönetir.",
  "gunlukIsler": [
   "Sondaj ve üretim sistemlerini planlar",
@@ -195,7 +203,7 @@
    "Enerji şirketleri",
    "Rafineriler ve ofisler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

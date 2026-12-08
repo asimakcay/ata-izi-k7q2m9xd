@@ -5,13 +5,18 @@
  "esAnlamlilar": [
   "arsivci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "dil-tarih-kultur",
  "ilgiKategoriIds": [
   "medya-dil-iletisim",
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 50,
+  "detay-hassasiyet": 60,
+  "duzen-belirsizlik": 50,
+  "insanla-temas": 60
+ },
  "kisaTanim": "Kurumların ve devletin önemli belgelerini düzenli, güvenli ve erişilebilir şekilde saklar.",
  "gunlukIsler": [
   "Belgeleri tasnif eder ve kataloglar",
@@ -228,7 +233,7 @@
    "Kamu kurumları ve devlet arşivleri",
    "Üniversite ve şirket arşivleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir müzede, arşivde ya da kütüphanede, kaynakların nasıl korunup kullanıldığını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

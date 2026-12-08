@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "havalimani operasyon uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "havacilik-uzay",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "akademik-yuk": 60,
+  "risk-sorumluluk": 90,
+  "duzen-belirsizlik": 35,
+  "detay-hassasiyet": 80,
+  "insanla-temas": 35
+ },
  "kisaTanim": "Havalimanında uçuş, yer hizmetleri ve yolcu akışının sorunsuz yürütülmesini koordine eder.",
  "gunlukIsler": [
   "Uçuş ve yer hizmetlerini koordine eder",
@@ -221,7 +228,7 @@
    "Havayolu şirketleri",
    "Yer hizmetleri şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir havalimanında ya da tanıtım gününde, uçuş ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

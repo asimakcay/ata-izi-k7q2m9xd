@@ -6,13 +6,20 @@
   "veri giris elemani",
   "anketor"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "bilim-arastirma",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 90,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 50,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 55
+ },
  "kisaTanim": "Anket, form ve kayıtlarla toplanan verileri düzenli şekilde kaydeder, kontrol eder ve tablolara dönüştürür.",
  "gunlukIsler": [
   "Veri toplama formlarını düzenler",
@@ -228,7 +235,7 @@
    "Araştırma şirketleri",
    "Hastaneler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

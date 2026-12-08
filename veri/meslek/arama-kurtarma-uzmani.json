@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "arama kurtarmaci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guvenlik-kurtarma",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 90,
+  "risk-sorumluluk": 80,
+  "duzen-belirsizlik": 45,
+  "insanla-temas": 50,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 30
+ },
  "kisaTanim": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
  "gunlukIsler": [
   "Arama ve kurtarma operasyonu yapar",
@@ -72,7 +79,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/arama-kurtarma-gorevlisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -188,7 +195,7 @@
    "İtfaiye",
    "Arama kurtarma dernekleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir kurumun tanıtım ya da açık gün etkinliğinde, görevlilerin çalışma düzenini ve ekipmanlarını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -211,5 +218,6 @@
   "kategori": "Güvenlik ve kurtarma",
   "ad": "Arama Kurtarma Uzmanı",
   "kisa": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır."
- }
+ },
+ "fotografBenzer": "Arama kurtarma görevlisi"
 }

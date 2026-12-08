@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "politika analisti"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 70,
+  "analiz-sayisal": 70,
+  "detay-hassasiyet": 65,
+  "insanla-temas": 50,
+  "iletisim-ikna": 70,
+  "risk-sorumluluk": 85
+ },
  "kisaTanim": "Eğitim, sağlık, çevre gibi konularda hükümetlerin ve belediyelerin daha iyi kararlar alması için veri ve araştırmalarla öneri geliştirir.",
  "gunlukIsler": [
   "Verileri toplayıp inceler",
@@ -191,7 +198,7 @@
    "Düşünce kuruluşları",
    "Uluslararası kuruluşlar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

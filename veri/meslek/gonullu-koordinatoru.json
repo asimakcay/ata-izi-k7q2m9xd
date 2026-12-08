@@ -3,12 +3,19 @@
  "ad": "Gönüllü Koordinatörü",
  "katalogDurumu": "okul-eki",
  "esAnlamlilar": null,
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 50,
+  "akademik-yuk": 55,
+  "duzen-belirsizlik": 25,
+  "risk-sorumluluk": 70,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "Gönüllülerin bulunması, eğitilmesi ve doğru görevlerde çalışması için organizasyonu yürütür.",
  "gunlukIsler": [
   "Gönüllü başvurularını değerlendirir",
@@ -190,7 +197,7 @@
    "Belediyeler",
    "Etkinlik kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

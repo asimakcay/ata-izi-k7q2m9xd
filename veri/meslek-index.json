@@ -10714,7 +10714,7 @@
   "resmiAd": null,
   "kisa": "İnsanların hastalıklarını tanır, tedavi eder ve sağlıklı yaşamları için öneriler verir. Çoğu zaman ilk başvurulan doktor odur.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim"
   ],
@@ -10725,7 +10725,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 90,
+   "risk-sorumluluk": 90,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 80,
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 55,
+   "el-becerisi": 70,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10738,7 +10747,7 @@
   "resmiAd": null,
   "kisa": "Ameliyat yaparak hastalıkları ve yaralanmaları tedavi eder. Elleri çok dikkatli çalışır, soğukkanlı karar verir.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim"
   ],
@@ -10749,7 +10758,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 90,
+   "risk-sorumluluk": 90,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 55,
+   "el-becerisi": 70,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10762,23 +10780,33 @@
   "resmiAd": null,
   "kisa": "Bebeklerin, çocukların ve gençlerin sağlığını izler, hastalandıklarında tedavi eder.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/doktor.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 90,
+   "risk-sorumluluk": 85,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 70,
+   "duzen-belirsizlik": 55,
+   "el-becerisi": 75,
+   "analiz-sayisal": 70
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "saglik-bakim"
-  ]
+  ],
+  "fotografBenzer": "Doktor"
  },
  {
   "id": "psikiyatrist",
@@ -10786,7 +10814,7 @@
   "resmiAd": null,
   "kisa": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim"
   ],
@@ -10797,7 +10825,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 90,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 85,
+   "detay-hassasiyet": 75,
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 50,
+   "el-becerisi": 45,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10810,7 +10847,7 @@
   "resmiAd": null,
   "kisa": "Kalıtsal hastalık riski taşıyan ailelere genetik sonuçları anlaşılır şekilde anlatır ve yol gösterir.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim",
    "bilim-arastirma"
@@ -10822,7 +10859,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 55,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 90,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 50,
+   "duzen-belirsizlik": 70,
+   "el-becerisi": 40,
+   "analiz-sayisal": 70
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10836,7 +10882,7 @@
   "resmiAd": null,
   "kisa": "Sağlık hizmetlerini mobil uygulamalar, giyilebilir cihazlar ve yazılımlarla daha kolay hale getirir.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "saglik-bakim",
    "dijital-dunya"
@@ -10848,7 +10894,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 50,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10862,7 +10915,7 @@
   "resmiAd": null,
   "kisa": "Uzaktaki hastaların doktorla internet üzerinden görüşmesini ve takibini organize eder.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim",
    "dijital-dunya"
@@ -10874,7 +10927,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 95,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 60,
+   "detay-hassasiyet": 80,
+   "fiziksel-kosullar": 90,
+   "duzen-belirsizlik": 65,
+   "el-becerisi": 80,
+   "analiz-sayisal": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10888,7 +10950,7 @@
   "resmiAd": null,
   "kisa": "Ameliyatlarda kullanılan robotik sistemleri hazırlar ve cerrah ekibine teknik destek sağlar.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim",
    "teknoloji-uretim"
@@ -10900,7 +10962,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 95,
+   "risk-sorumluluk": 70,
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 95,
+   "fiziksel-kosullar": 90,
+   "duzen-belirsizlik": 60,
+   "el-becerisi": 85,
+   "analiz-sayisal": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10914,7 +10985,7 @@
   "resmiAd": null,
   "kisa": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
   "kategori": "Sağlık",
-  "soruKategoriId": null,
+  "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim",
    "teknoloji-uretim"
@@ -10926,7 +10997,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 65,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 75,
+   "duzen-belirsizlik": 60,
+   "el-becerisi": 90,
+   "analiz-sayisal": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10940,7 +11020,7 @@
   "resmiAd": null,
   "kisa": "Uydu, roket ve uzay araçlarını tasarlar; uzaydan gelen verilerin kullanılmasını sağlar.",
   "kategori": "Havacılık ve uzay",
-  "soruKategoriId": null,
+  "soruKategoriId": "havacilik-uzay",
   "alanlar": [
    "ulasim-havacilik-uzay",
    "teknoloji-uretim"
@@ -10948,17 +11028,25 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/uzay-muhendisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 90,
+   "risk-sorumluluk": 65,
+   "duzen-belirsizlik": 55,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 25
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "ulasim-havacilik-uzay",
    "teknoloji-uretim"
-  ]
+  ],
+  "fotografBenzer": "Uzay mühendisi"
  },
  {
   "id": "otonom-arac-muhendisi",
@@ -10966,7 +11054,7 @@
   "resmiAd": null,
   "kisa": "Kendi kendine giden araçların sensör, yazılım ve yapay zeka sistemlerini geliştirir.",
   "kategori": "Mühendislik ve makineler",
-  "soruKategoriId": null,
+  "soruKategoriId": "muhendislik-makine",
   "alanlar": [
    "teknoloji-uretim",
    "ulasim-havacilik-uzay"
@@ -10978,7 +11066,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 70,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 60,
+   "yaraticilik": 55,
+   "el-becerisi": 55,
+   "fiziksel-kosullar": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -10992,7 +11087,7 @@
   "resmiAd": null,
   "kisa": "Yer altındaki petrol ve doğal gaz kaynaklarının çıkarılmasını planlar ve yönetir.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "teknoloji-uretim",
    "bilim-arastirma"
@@ -11004,7 +11099,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 70,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 55,
+   "fiziksel-kosullar": 75,
+   "yaraticilik": 40,
+   "duzen-belirsizlik": 35,
+   "risk-sorumluluk": 80
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11018,7 +11121,7 @@
   "resmiAd": null,
   "kisa": "Elektrikli araçlar ve yenilenebilir enerji için daha verimli piller ve enerji depolama sistemleri geliştirir.",
   "kategori": "Mühendislik ve makineler",
-  "soruKategoriId": null,
+  "soruKategoriId": "muhendislik-makine",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -11029,7 +11132,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 65,
+   "fiziksel-kosullar": 35,
+   "yaraticilik": 50,
+   "el-becerisi": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11042,7 +11152,7 @@
   "resmiAd": null,
   "kisa": "Ülkenin ihtiyaç duyduğu insansız araçlar, sensörler ve haberleşme sistemleri gibi yerli teknolojileri geliştirir.",
   "kategori": "Mühendislik ve makineler",
-  "soruKategoriId": null,
+  "soruKategoriId": "muhendislik-makine",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -11053,7 +11163,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 75,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 65,
+   "yaraticilik": 50,
+   "el-becerisi": 50,
+   "fiziksel-kosullar": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11066,7 +11183,7 @@
   "resmiAd": null,
   "kisa": "Telefon ve tablet uygulamaları yapar; oyunlardan alışveriş uygulamalarına kadar birçok şeyi kodlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11077,7 +11194,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 70,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11090,7 +11214,7 @@
   "resmiAd": null,
   "kisa": "İnternet sitelerinin hem görünen yüzünü hem de arkada çalışan sistemlerini yapar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11101,7 +11225,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 70,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11114,7 +11245,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11125,7 +11256,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 75,
+   "yaraticilik": 65,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11138,7 +11276,7 @@
   "resmiAd": null,
   "kisa": "Yapay zeka araçlarından en doğru ve yararlı sonuçları alacak şekilde komutlar ve iş akışları tasarlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11149,7 +11287,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 85,
+   "yaraticilik": 70,
+   "insanla-temas": 50,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11162,7 +11306,7 @@
   "resmiAd": null,
   "kisa": "İzin alarak şirketlerin sistemlerine saldırı denemesi yapar ve güvenlik açıklarını saldırganlardan önce bulur.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11173,7 +11317,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 95,
+   "yaraticilik": 55,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11186,7 +11337,7 @@
   "resmiAd": null,
   "kisa": "Şirketlerin verilerini ve programlarını internet üzerindeki güçlü sunucularda güvenle çalıştırır.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11197,7 +11348,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 85,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 55,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11210,7 +11368,7 @@
   "resmiAd": null,
   "kisa": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11221,7 +11379,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11234,7 +11399,7 @@
   "resmiAd": null,
   "kisa": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11245,7 +11410,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 50,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11258,7 +11430,7 @@
   "resmiAd": null,
   "kisa": "Bir kurumdaki bilgisayarların, sunucuların ve internet ağının sorunsuz çalışmasını sağlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11269,7 +11441,12 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 70,
+   "akademik-yuk": 55,
+   "detay-hassasiyet": 90,
+   "insanla-temas": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11282,7 +11459,7 @@
   "resmiAd": null,
   "kisa": "Bilgilerin değiştirilemez ve güvenilir şekilde saklandığı dağıtık sistemleri ve dijital sözleşmeleri kodlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11293,7 +11470,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11306,7 +11490,7 @@
   "resmiAd": null,
   "kisa": "Kuantum bilgisayarlar için yeni tür programlar yazar; bugünün bilgisayarlarının çözemediği problemlerin peşine düşer.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya",
    "bilim-arastirma"
@@ -11318,7 +11502,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 60,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11332,7 +11523,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayar, telefon ve konsol oyunlarının kodunu yazarak oyunun çalışmasını sağlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11343,7 +11534,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 70,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11356,7 +11554,7 @@
   "resmiAd": null,
   "kisa": "Gözlük ve telefon aracılığıyla gerçek dünyaya dijital nesneler ekleyen ya da tamamen sanal dünyalar yaratan uygulamalar yazar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11367,7 +11565,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 70,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11380,7 +11585,7 @@
   "resmiAd": null,
   "kisa": "Çamaşır makinesi, araba ve saat gibi cihazların içindeki küçük bilgisayarlar için yazılım hazırlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya",
    "teknoloji-uretim"
@@ -11392,7 +11597,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 90,
+   "detay-hassasiyet": 75,
+   "yaraticilik": 70,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11406,7 +11618,7 @@
   "resmiAd": null,
   "kisa": "Yazılımların hatasız çalıştığından emin olmak için uygulamaları denemek ve kusur aramak onun işidir.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11417,7 +11629,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 85,
+   "yaraticilik": 65,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11430,7 +11649,7 @@
   "resmiAd": null,
   "kisa": "Bir uygulamanın ya da dijital ürünün ne olacağına, nasıl gelişeceğine karar veren ekibin lideridir.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya",
    "is-ticaret-girisimcilik"
@@ -11442,7 +11661,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 75,
+   "iletisim-ikna": 75,
+   "insanla-temas": 60,
+   "yaraticilik": 60,
+   "risk-sorumluluk": 65,
+   "duzen-belirsizlik": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11456,7 +11683,7 @@
   "resmiAd": null,
   "kisa": "Yapay zekâ sistemlerinin adil, güvenli ve insan haklarına uygun çalışmasını izler.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya",
    "hukuk-guvenlik-toplum"
@@ -11468,7 +11695,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 75,
+   "iletisim-ikna": 70,
+   "insanla-temas": 60,
+   "yaraticilik": 60,
+   "risk-sorumluluk": 70,
+   "duzen-belirsizlik": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11482,7 +11717,7 @@
   "resmiAd": null,
   "kisa": "Fabrika, şehir ya da makinelerin bilgisayardaki birebir sanal kopyasını kurup denemeler yapar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya",
    "teknoloji-uretim"
@@ -11494,7 +11729,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 75,
+   "akademik-yuk": 75,
+   "el-becerisi": 60,
+   "detay-hassasiyet": 75,
+   "yaraticilik": 70,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11508,7 +11751,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayar ve yazılım sorunu yaşayan insanlara yardım ederek sorunu çözer.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11519,7 +11762,12 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "detay-hassasiyet": 80,
+   "insanla-temas": 55,
+   "akademik-yuk": 50,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11532,7 +11780,7 @@
   "resmiAd": null,
   "kisa": "Tekrarlanan bilgisayar işlerini yazılım robotlarına yaptırarak şirketlerin zaman kazanmasını sağlar.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11543,7 +11791,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11556,7 +11811,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "dijital-dunya"
   ],
@@ -11567,7 +11822,12 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "detay-hassasiyet": 80,
+   "insanla-temas": 55,
+   "akademik-yuk": 50,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11580,7 +11840,7 @@
   "resmiAd": null,
   "kisa": "Yeni müzik eserleri yazar, şarkılara düzenleme yaparak farklı seslerle zenginleştirir.",
   "kategori": "Sinema, sahne ve müzik",
-  "soruKategoriId": null,
+  "soruKategoriId": "sahne-muzik",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11591,7 +11851,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 75,
+   "insanla-temas": 65,
+   "iletisim-ikna": 45,
+   "duzen-belirsizlik": 20,
+   "fiziksel-kosullar": 45,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11604,7 +11871,7 @@
   "resmiAd": null,
   "kisa": "Dans ve sahne gösterileri için hareketleri tasarlar ve dansçılara öğretir.",
   "kategori": "Sinema, sahne ve müzik",
-  "soruKategoriId": null,
+  "soruKategoriId": "sahne-muzik",
   "alanlar": [
    "tasarim-sanat",
    "spor-hareket"
@@ -11616,7 +11883,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 70,
+   "insanla-temas": 60,
+   "iletisim-ikna": 50,
+   "duzen-belirsizlik": 25,
+   "fiziksel-kosullar": 55,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11630,7 +11904,7 @@
   "resmiAd": null,
   "kisa": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11641,7 +11915,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 85,
+   "detay-hassasiyet": 55,
+   "el-becerisi": 50,
+   "insanla-temas": 30,
+   "iletisim-ikna": 30,
+   "akademik-yuk": 25
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11654,23 +11935,31 @@
   "resmiAd": null,
   "kisa": "Çizimleri ve 3D modelleri hareketlendirerek çizgi film, oyun ve reklamlarda hayat verir.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/animasyon-sanatcisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 80,
+   "detay-hassasiyet": 65,
+   "el-becerisi": 35,
+   "insanla-temas": 40,
+   "iletisim-ikna": 35,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "tasarim-sanat"
-  ]
+  ],
+  "fotografBenzer": "Animasyon sanatçısı"
  },
  {
   "id": "ar-vr-deneyim-tasarimcisi",
@@ -11678,7 +11967,7 @@
   "resmiAd": null,
   "kisa": "Sanal ve artırılmış gerçeklikte insanların gezip etkileşim kurduğu dünyaların nasıl görüneceğini tasarlar.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat",
    "dijital-dunya"
@@ -11686,17 +11975,25 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/ux-ui-tasarimcisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 85,
+   "detay-hassasiyet": 70,
+   "el-becerisi": 30,
+   "insanla-temas": 60,
+   "iletisim-ikna": 60,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "tasarim-sanat",
    "dijital-dunya"
-  ]
+  ],
+  "fotografBenzer": "Kullanıcı deneyimi (UX/UI) tasarımcısı"
  },
  {
   "id": "seramik-sanatcisi",
@@ -11704,7 +12001,7 @@
   "resmiAd": null,
   "kisa": "Kil ve çamurla vazo, tabak, çini ve heykel gibi ürünleri şekillendirip fırında pişirir.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11715,7 +12012,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 80,
+   "detay-hassasiyet": 80,
+   "el-becerisi": 90,
+   "insanla-temas": 20,
+   "iletisim-ikna": 20,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11728,23 +12032,31 @@
   "resmiAd": null,
   "kisa": "Yüzük, kolye ve küpe gibi takıları çizer, tasarlar ve üretimini yönetir.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/taki-tasarimcisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 75,
+   "detay-hassasiyet": 70,
+   "el-becerisi": 60,
+   "insanla-temas": 35,
+   "iletisim-ikna": 30,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "tasarim-sanat"
-  ]
+  ],
+  "fotografBenzer": "Takı tasarımcısı"
  },
  {
   "id": "3d-modelleme-sanatcisi",
@@ -11752,7 +12064,7 @@
   "resmiAd": null,
   "kisa": "Oyun, film ve reklamlar için üç boyutlu karakter, eşya ve mekânlar modeller.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11763,7 +12075,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 80,
+   "detay-hassasiyet": 60,
+   "el-becerisi": 35,
+   "insanla-temas": 40,
+   "iletisim-ikna": 30,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11776,23 +12095,31 @@
   "resmiAd": null,
   "kisa": "Reklam, film jenerikleri ve sosyal medya için hareketli yazılar, logolar ve görseller hazırlar.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/grafik-tasarimci.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 75,
+   "detay-hassasiyet": 60,
+   "el-becerisi": 35,
+   "insanla-temas": 40,
+   "iletisim-ikna": 35,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "tasarim-sanat"
-  ]
+  ],
+  "fotografBenzer": "Grafik tasarımcı"
  },
  {
   "id": "ses-tasarimcisi",
@@ -11800,7 +12127,7 @@
   "resmiAd": null,
   "kisa": "Film, oyun ve müzik için ses kayıtları alır, düzenler ve karıştırır; özel sesler oluşturur.",
   "kategori": "Sinema, sahne ve müzik",
-  "soruKategoriId": null,
+  "soruKategoriId": "sahne-muzik",
   "alanlar": [
    "tasarim-sanat",
    "teknoloji-uretim"
@@ -11812,7 +12139,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 70,
+   "insanla-temas": 60,
+   "iletisim-ikna": 35,
+   "duzen-belirsizlik": 20,
+   "fiziksel-kosullar": 45,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11826,7 +12160,7 @@
   "resmiAd": null,
   "kisa": "Tiyatro, dizi, konser ve etkinliklerin dekorlarını ve sahne görünümünü tasarlar.",
   "kategori": "Sinema, sahne ve müzik",
-  "soruKategoriId": null,
+  "soruKategoriId": "sahne-muzik",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11837,7 +12171,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 75,
+   "insanla-temas": 55,
+   "iletisim-ikna": 60,
+   "duzen-belirsizlik": 25,
+   "fiziksel-kosullar": 40,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11850,7 +12191,7 @@
   "resmiAd": null,
   "kisa": "Ebru, hat, tezhip, halı dokuma gibi yüzyıllardır süren sanatları yaşatır ve yeni nesillere öğretir.",
   "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-gorsel",
   "alanlar": [
    "tasarim-sanat"
   ],
@@ -11861,7 +12202,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 85,
+   "detay-hassasiyet": 75,
+   "el-becerisi": 85,
+   "insanla-temas": 20,
+   "iletisim-ikna": 20,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11874,7 +12222,7 @@
   "resmiAd": null,
   "kisa": "Okuma, yazma, dil bilgisi ve edebiyat becerilerini kazandırır.",
   "kategori": "Öğretmenlik ve eğitim",
-  "soruKategoriId": null,
+  "soruKategoriId": "ogretmenlik",
   "alanlar": [
    "egitim-destek",
    "medya-dil-iletisim"
@@ -11882,17 +12230,26 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/turkce-ogretmeni.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 60,
+   "duzen-belirsizlik": 60,
+   "fiziksel-kosullar": 35,
+   "iletisim-ikna": 75,
+   "insanla-temas": 70,
+   "risk-sorumluluk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "egitim-destek",
    "medya-dil-iletisim"
-  ]
+  ],
+  "fotografBenzer": "Türkçe öğretmeni"
  },
  {
   "id": "akademisyen",
@@ -11900,7 +12257,7 @@
   "resmiAd": null,
   "kisa": "Üniversitede ders verir ve bilimsel araştırma yapar.",
   "kategori": "Öğretmenlik ve eğitim",
-  "soruKategoriId": null,
+  "soruKategoriId": "ogretmenlik",
   "alanlar": [
    "egitim-destek",
    "bilim-arastirma"
@@ -11912,7 +12269,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 65,
+   "detay-hassasiyet": 60,
+   "duzen-belirsizlik": 65,
+   "fiziksel-kosullar": 45,
+   "iletisim-ikna": 65,
+   "insanla-temas": 75,
+   "risk-sorumluluk": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11926,7 +12291,7 @@
   "resmiAd": null,
   "kisa": "Dijital ders materyalleri, eğitim uygulamaları ve oyunlaştırılmış öğrenme ortamları geliştirir.",
   "kategori": "Öğretmenlik ve eğitim",
-  "soruKategoriId": null,
+  "soruKategoriId": "ogretmenlik",
   "alanlar": [
    "egitim-destek",
    "dijital-dunya"
@@ -11938,7 +12303,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 65,
+   "duzen-belirsizlik": 70,
+   "fiziksel-kosullar": 40,
+   "iletisim-ikna": 65,
+   "insanla-temas": 70,
+   "risk-sorumluluk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11952,7 +12325,7 @@
   "resmiAd": null,
   "kisa": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -11963,7 +12336,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 60,
+   "analiz-sayisal": 55,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 75,
+   "iletisim-ikna": 85,
+   "risk-sorumluluk": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -11976,7 +12356,7 @@
   "resmiAd": null,
   "kisa": "Mahkeme duruşmalarını kayda alır, dava dosyalarını düzenler ve işlemleri takip eder.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -11987,7 +12367,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 55,
+   "analiz-sayisal": 55,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 75,
+   "iletisim-ikna": 85,
+   "risk-sorumluluk": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12000,7 +12387,7 @@
   "resmiAd": null,
   "kisa": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -12011,7 +12398,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 75,
+   "analiz-sayisal": 75,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 45,
+   "iletisim-ikna": 55,
+   "risk-sorumluluk": 85
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12024,7 +12418,7 @@
   "resmiAd": null,
   "kisa": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "hukuk-guvenlik-toplum",
    "is-ticaret-girisimcilik"
@@ -12036,7 +12430,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "detay-hassasiyet": 75,
+   "duzen-belirsizlik": 75,
+   "iletisim-ikna": 45,
+   "akademik-yuk": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12050,7 +12450,7 @@
   "resmiAd": null,
   "kisa": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -12061,7 +12461,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 80,
+   "analiz-sayisal": 65,
+   "detay-hassasiyet": 65,
+   "insanla-temas": 60,
+   "iletisim-ikna": 65,
+   "risk-sorumluluk": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12074,7 +12481,7 @@
   "resmiAd": null,
   "kisa": "Mucitlerin ve şirketlerin buluşlarını, markalarını ve eserlerini yasal olarak korur.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -12085,7 +12492,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 75,
+   "analiz-sayisal": 60,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 65,
+   "iletisim-ikna": 80,
+   "risk-sorumluluk": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12098,7 +12512,7 @@
   "resmiAd": null,
   "kisa": "Eğitim, sağlık, çevre gibi konularda hükümetlerin ve belediyelerin daha iyi kararlar alması için veri ve araştırmalarla öneri geliştirir.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -12109,7 +12523,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "analiz-sayisal": 70,
+   "detay-hassasiyet": 65,
+   "insanla-temas": 50,
+   "iletisim-ikna": 70,
+   "risk-sorumluluk": 85
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12122,7 +12543,7 @@
   "resmiAd": null,
   "kisa": "İnternet, yapay zekâ, veri ve sanal paralar gibi dijital konulardaki yasal sorunlara çözüm bulur.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum",
    "dijital-dunya"
@@ -12134,7 +12555,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 75,
+   "analiz-sayisal": 60,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 65,
+   "iletisim-ikna": 80,
+   "risk-sorumluluk": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12148,7 +12576,7 @@
   "resmiAd": null,
   "kisa": "Vatandaşların devlet işlerini internetten kolayca yapmasını sağlayan sistemleri planlar ve geliştirir.",
   "kategori": "Hukuk ve adalet",
-  "soruKategoriId": null,
+  "soruKategoriId": "hukuk-adalet",
   "alanlar": [
    "hukuk-guvenlik-toplum",
    "dijital-dunya"
@@ -12160,7 +12588,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "analiz-sayisal": 70,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 55,
+   "iletisim-ikna": 65,
+   "risk-sorumluluk": 80
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12174,7 +12609,7 @@
   "resmiAd": null,
   "kisa": "Bireylerin ve şirketlerin parasını borsa, altın, tahvil gibi araçlarla doğru değerlendirmesi için tavsiye verir.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12185,7 +12620,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 70,
+   "detay-hassasiyet": 55,
+   "duzen-belirsizlik": 65,
+   "iletisim-ikna": 65,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12198,7 +12639,7 @@
   "resmiAd": null,
   "kisa": "Şirketlerin finansal durumunu inceleyerek yatırım ve bütçe kararlarına yön verir.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12209,7 +12650,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "detay-hassasiyet": 55,
+   "duzen-belirsizlik": 55,
+   "iletisim-ikna": 55,
+   "akademik-yuk": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12222,7 +12669,7 @@
   "resmiAd": null,
   "kisa": "Bir işin planlanması, ekibinin yönlendirilmesi ve zamanında bitirilmesi için sorumluluk alır.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12233,7 +12680,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 60,
+   "insanla-temas": 60,
+   "risk-sorumluluk": 50,
+   "duzen-belirsizlik": 35,
+   "yaraticilik": 50,
+   "detay-hassasiyet": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12246,7 +12700,7 @@
   "resmiAd": null,
   "kisa": "Şirketlerin sorunlarını inceleyerek daha iyi çalışmaları için çözümler önerir.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12257,7 +12711,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 75,
+   "insanla-temas": 55,
+   "risk-sorumluluk": 65,
+   "duzen-belirsizlik": 20,
+   "yaraticilik": 70,
+   "detay-hassasiyet": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12270,7 +12731,7 @@
   "resmiAd": null,
   "kisa": "İnternet üzerinden ürün satan mağazaları kurar, yönetir ve büyütür.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik",
    "dijital-dunya"
@@ -12282,7 +12743,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 60,
+   "insanla-temas": 40,
+   "risk-sorumluluk": 50,
+   "duzen-belirsizlik": 35,
+   "yaraticilik": 55,
+   "detay-hassasiyet": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12296,7 +12764,7 @@
   "resmiAd": null,
   "kisa": "Şirketlerin mali tablolarının doğru ve dürüst hazırlanıp hazırlanmadığını denetler.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12307,7 +12775,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "detay-hassasiyet": 75,
+   "duzen-belirsizlik": 75,
+   "iletisim-ikna": 45,
+   "akademik-yuk": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12320,7 +12794,7 @@
   "resmiAd": null,
   "kisa": "Bir mağazanın satışını, personelini ve müşteri memnuniyetini yönetir.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12331,7 +12805,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 70,
+   "insanla-temas": 75,
+   "risk-sorumluluk": 40,
+   "duzen-belirsizlik": 45,
+   "yaraticilik": 30,
+   "detay-hassasiyet": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12344,7 +12825,7 @@
   "resmiAd": null,
   "kisa": "Müşterilerin bir şirketle yaşadığı her adımı daha kolay ve keyifli hale getirir.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -12355,7 +12836,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 75,
+   "insanla-temas": 75,
+   "risk-sorumluluk": 30,
+   "duzen-belirsizlik": 45,
+   "yaraticilik": 30,
+   "detay-hassasiyet": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12368,7 +12856,7 @@
   "resmiAd": null,
   "kisa": "Veteriner hekimine hayvanların bakımı, aşısı ve muayenesinde yardımcı olur.",
   "kategori": "Hayvanlar ve tarım",
-  "soruKategoriId": null,
+  "soruKategoriId": "hayvan-tarim",
   "alanlar": [
    "doga-tarim-cevre",
    "saglik-bakim"
@@ -12380,7 +12868,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 35,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 60,
+   "detay-hassasiyet": 60,
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 35,
+   "el-becerisi": 70,
+   "analiz-sayisal": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12394,7 +12891,7 @@
   "resmiAd": null,
   "kisa": "Drone'larla tarlaları gözler, ilaçlama ve haritalama yaparak çiftçilere veri sağlar.",
   "kategori": "Hayvanlar ve tarım",
-  "soruKategoriId": null,
+  "soruKategoriId": "hayvan-tarim",
   "alanlar": [
    "doga-tarim-cevre",
    "ulasim-havacilik-uzay"
@@ -12406,7 +12903,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 45,
+   "analiz-sayisal": 45,
+   "detay-hassasiyet": 55,
+   "duzen-belirsizlik": 35,
+   "el-becerisi": 60,
+   "fiziksel-kosullar": 75,
+   "insanla-temas": 35,
+   "risk-sorumluluk": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12420,7 +12926,7 @@
   "resmiAd": null,
   "kisa": "Katlı raflarda, topraksız ve kontrollü ortamda az suyla sebze ve meyve yetiştirir.",
   "kategori": "Hayvanlar ve tarım",
-  "soruKategoriId": null,
+  "soruKategoriId": "hayvan-tarim",
   "alanlar": [
    "doga-tarim-cevre",
    "teknoloji-uretim"
@@ -12432,7 +12938,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "analiz-sayisal": 70,
+   "detay-hassasiyet": 70,
+   "duzen-belirsizlik": 50,
+   "el-becerisi": 50,
+   "fiziksel-kosullar": 60,
+   "insanla-temas": 40,
+   "risk-sorumluluk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12446,7 +12961,7 @@
   "resmiAd": null,
   "kisa": "Atıkların toplanması, ayrılması ve yeniden kullanıma kazandırılması süreçlerini planlar.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "doga-tarim-cevre"
   ],
@@ -12457,7 +12972,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 60,
+   "fiziksel-kosullar": 55,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12470,7 +12992,7 @@
   "resmiAd": null,
   "kisa": "Bina ve şirketlerin ne kadar enerji tükettiğini ölçer ve tasarruf yolları önerir.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "doga-tarim-cevre"
   ],
@@ -12481,7 +13003,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 70,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 75,
+   "fiziksel-kosullar": 35,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12494,7 +13023,7 @@
   "resmiAd": null,
   "kisa": "Doğada yürüyüş, kamp ve gözlem gezileri düzenler; insanlara doğayı ve yaban hayatını tanıtır.",
   "kategori": "Turizm ve organizasyon",
-  "soruKategoriId": null,
+  "soruKategoriId": "turizm-organizasyon",
   "alanlar": [
    "doga-tarim-cevre",
    "turizm-misafir-hizmetleri"
@@ -12506,7 +13035,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 85,
+   "iletisim-ikna": 75,
+   "duzen-belirsizlik": 30,
+   "fiziksel-kosullar": 60,
+   "detay-hassasiyet": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12520,7 +13055,7 @@
   "resmiAd": null,
   "kisa": "Canlıların birbiriyle ve çevreyle ilişkisini inceler; doğal yaşam alanlarının korunmasına katkı sağlar.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "doga-tarim-cevre",
    "bilim-arastirma"
@@ -12532,7 +13067,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 60,
+   "akademik-yuk": 75,
+   "detay-hassasiyet": 65,
+   "fiziksel-kosullar": 55,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12546,7 +13088,7 @@
   "resmiAd": null,
   "kisa": "Baraj, göl ve yer altı sularının verimli ve adil kullanılması için planlar yapar.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "doga-tarim-cevre",
    "yapi-mekan"
@@ -12558,7 +13100,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 60,
+   "fiziksel-kosullar": 60,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12572,7 +13121,7 @@
   "resmiAd": null,
   "kisa": "Sporcuların ve takımların verilerini inceleyerek antrenman ve maç stratejilerine yardımcı olur.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket",
    "bilim-arastirma"
@@ -12584,7 +13133,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 75,
+   "duzen-belirsizlik": 70,
+   "insanla-temas": 90,
+   "risk-sorumluluk": 45,
+   "akademik-yuk": 60,
+   "detay-hassasiyet": 60,
+   "iletisim-ikna": 85,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12598,7 +13156,7 @@
   "resmiAd": null,
   "kisa": "İnsanların sağlıklı yaşaması için egzersiz programları hazırlar ve spor yapmayı öğretir.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket"
   ],
@@ -12609,7 +13167,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 70,
+   "insanla-temas": 90,
+   "risk-sorumluluk": 40,
+   "akademik-yuk": 55,
+   "detay-hassasiyet": 60,
+   "iletisim-ikna": 85
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12622,7 +13188,7 @@
   "resmiAd": null,
   "kisa": "Havuz ve plajlarda güvenliği sağlar, insanlara yüzmeyi öğretir.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket"
   ],
@@ -12633,7 +13199,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 85,
+   "duzen-belirsizlik": 80,
+   "insanla-temas": 55,
+   "risk-sorumluluk": 55,
+   "akademik-yuk": 35,
+   "detay-hassasiyet": 75,
+   "iletisim-ikna": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12646,7 +13220,7 @@
   "resmiAd": null,
   "kisa": "Sporcuların stres, motivasyon ve odaklanma gibi zihinsel yönlerini geliştirmelerine yardımcı olur.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket",
    "egitim-destek"
@@ -12658,7 +13232,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 75,
+   "duzen-belirsizlik": 70,
+   "insanla-temas": 90,
+   "risk-sorumluluk": 45,
+   "akademik-yuk": 60,
+   "detay-hassasiyet": 60,
+   "iletisim-ikna": 85,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12672,7 +13255,7 @@
   "resmiAd": null,
   "kisa": "Dağcılık, rafting, paraşüt gibi açık hava sporlarında güvenli şekilde rehberlik eder.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket",
    "turizm-misafir-hizmetleri"
@@ -12684,7 +13267,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 65,
+   "iletisim-ikna": 60,
+   "fiziksel-kosullar": 80,
+   "detay-hassasiyet": 70,
+   "duzen-belirsizlik": 75,
+   "akademik-yuk": 40,
+   "risk-sorumluluk": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12698,7 +13289,7 @@
   "resmiAd": null,
   "kisa": "Sayılar ve veri setleriyle haberler hazırlar; karmaşık bilgileri grafiklerle anlaşılır hale getirir.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim",
    "dijital-dunya"
@@ -12710,7 +13301,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 65,
+   "iletisim-ikna": 50,
+   "detay-hassasiyet": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 30,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12724,7 +13322,7 @@
   "resmiAd": null,
   "kisa": "Sosyal medyada ve haberlerde dolaşan bilgilerin doğru olup olmadığını araştırır ve kanıtlarla açıklar.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
@@ -12735,7 +13333,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 65,
+   "iletisim-ikna": 50,
+   "detay-hassasiyet": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 30,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12748,23 +13353,31 @@
   "resmiAd": null,
   "kisa": "Televizyon ve radyoda haber, program ve etkinlikleri sunar.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/sunucu.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 45,
+   "iletisim-ikna": 75,
+   "detay-hassasiyet": 45,
+   "insanla-temas": 70,
+   "duzen-belirsizlik": 35,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "medya-dil-iletisim"
-  ]
+  ],
+  "fotografBenzer": "Sunucu"
  },
  {
   "id": "film-yonetmeni",
@@ -12772,7 +13385,7 @@
   "resmiAd": null,
   "kisa": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
   "kategori": "Sinema, sahne ve müzik",
-  "soruKategoriId": null,
+  "soruKategoriId": "sahne-muzik",
   "alanlar": [
    "tasarim-sanat",
    "medya-dil-iletisim"
@@ -12784,7 +13397,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 80,
+   "insanla-temas": 40,
+   "iletisim-ikna": 55,
+   "duzen-belirsizlik": 35,
+   "fiziksel-kosullar": 25,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12798,7 +13418,7 @@
   "resmiAd": null,
   "kisa": "Film, dizi ve haberlerde kamerayı kullanarak görüntüyü ve ışığı tasarlar.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim",
    "tasarim-sanat"
@@ -12810,7 +13430,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 55,
+   "iletisim-ikna": 25,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 25,
+   "duzen-belirsizlik": 40,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12824,7 +13451,7 @@
   "resmiAd": null,
   "kisa": "Markaların ve kurumların sosyal medya hesaplarını yönetir ve içerik stratejisi geliştirir.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
@@ -12835,7 +13462,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 75,
+   "iletisim-ikna": 45,
+   "detay-hassasiyet": 50,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 25,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12848,7 +13482,7 @@
   "resmiAd": null,
   "kisa": "Reklam kampanyalarının fikrini, sloganını ve görsel yönünü belirler.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
@@ -12859,7 +13493,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 80,
+   "iletisim-ikna": 40,
+   "detay-hassasiyet": 50,
+   "insanla-temas": 30,
+   "duzen-belirsizlik": 25,
+   "akademik-yuk": 25
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12872,7 +13513,7 @@
   "resmiAd": null,
   "kisa": "Sesli yayınlar hazırlar; konuk bulur, bölüm planlar, kayıt ve düzenleme yapar.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
@@ -12883,7 +13524,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 55,
+   "iletisim-ikna": 75,
+   "detay-hassasiyet": 40,
+   "insanla-temas": 70,
+   "duzen-belirsizlik": 30,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12896,7 +13544,7 @@
   "resmiAd": null,
   "kisa": "Yazarların kitaplarını ve metinlerini okur, düzeltir ve yayına hazırlar.",
   "kategori": "Medya, yazarlık ve içerik üretimi",
-  "soruKategoriId": null,
+  "soruKategoriId": "medya-icerik",
   "alanlar": [
    "medya-dil-iletisim"
   ],
@@ -12907,7 +13555,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 70,
+   "iletisim-ikna": 45,
+   "detay-hassasiyet": 60,
+   "insanla-temas": 35,
+   "duzen-belirsizlik": 30,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12920,7 +13575,7 @@
   "resmiAd": null,
   "kisa": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -12931,7 +13586,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 65,
+   "akademik-yuk": 75,
+   "duzen-belirsizlik": 60,
+   "risk-sorumluluk": 50,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12944,7 +13606,7 @@
   "resmiAd": null,
   "kisa": "Engelli bireylerin günlük yaşamda bağımsız ve eşit şekilde yer almasına destek olur.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek",
    "saglik-bakim"
@@ -12956,7 +13618,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 50,
+   "akademik-yuk": 55,
+   "duzen-belirsizlik": 25,
+   "risk-sorumluluk": 70,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12970,7 +13639,7 @@
   "resmiAd": null,
   "kisa": "Deprem, sel ve yangın gibi afetlerde planlama ve koordinasyon yaparak insanların hayatını korur.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum",
    "saglik-bakim"
@@ -12982,7 +13651,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 90,
+   "risk-sorumluluk": 80,
+   "duzen-belirsizlik": 35,
+   "insanla-temas": 50,
+   "detay-hassasiyet": 55,
+   "akademik-yuk": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -12996,7 +13672,7 @@
   "resmiAd": null,
   "kisa": "İşitme engelli bireylerle işiten bireyler arasında iletişimi işaret diliyle sağlar.",
   "kategori": "Dil, tarih ve kültür",
-  "soruKategoriId": null,
+  "soruKategoriId": "dil-tarih-kultur",
   "alanlar": [
    "medya-dil-iletisim",
    "egitim-destek"
@@ -13008,7 +13684,12 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 75,
+   "duzen-belirsizlik": 50,
+   "insanla-temas": 25
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13022,7 +13703,7 @@
   "resmiAd": null,
   "kisa": "Dernek ve vakıflarda toplumsal sorunlara çözüm üreten projeler hazırlar ve yönetir.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -13033,7 +13714,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 75,
+   "iletisim-ikna": 60,
+   "akademik-yuk": 55,
+   "duzen-belirsizlik": 35,
+   "risk-sorumluluk": 60,
+   "detay-hassasiyet": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13046,7 +13734,7 @@
   "resmiAd": null,
   "kisa": "İnsanların hedeflerini belirlemelerine, motivasyonlarını artırmalarına ve kendi çözümlerini bulmalarına destek olur.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -13057,7 +13745,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 65,
+   "akademik-yuk": 65,
+   "duzen-belirsizlik": 60,
+   "risk-sorumluluk": 45,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13070,7 +13765,7 @@
   "resmiAd": null,
   "kisa": "Madde, teknoloji ya da kumar bağımlılığıyla mücadele eden kişilere ve ailelerine destek olur.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -13081,7 +13776,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 65,
+   "akademik-yuk": 75,
+   "duzen-belirsizlik": 60,
+   "risk-sorumluluk": 50,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13094,7 +13796,7 @@
   "resmiAd": null,
   "kisa": "Gönüllülerin bulunması, eğitilmesi ve doğru görevlerde çalışması için organizasyonu yürütür.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -13105,7 +13807,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 50,
+   "akademik-yuk": 55,
+   "duzen-belirsizlik": 25,
+   "risk-sorumluluk": 70,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13118,7 +13827,7 @@
   "resmiAd": null,
   "kisa": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
   "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": null,
+  "soruKategoriId": "psikoloji-destek",
   "alanlar": [
    "egitim-destek"
   ],
@@ -13129,7 +13838,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "iletisim-ikna": 65,
+   "akademik-yuk": 65,
+   "duzen-belirsizlik": 60,
+   "risk-sorumluluk": 45,
+   "detay-hassasiyet": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13142,7 +13858,7 @@
   "resmiAd": null,
   "kisa": "İnsansız hava araçlarını kullanarak haritalama, görüntüleme, kontrol ve taşıma işleri yapar.",
   "kategori": "Havacılık ve uzay",
-  "soruKategoriId": null,
+  "soruKategoriId": "havacilik-uzay",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
@@ -13153,7 +13869,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 50,
+   "akademik-yuk": 55,
+   "risk-sorumluluk": 80,
+   "duzen-belirsizlik": 45,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13166,23 +13889,31 @@
   "resmiAd": null,
   "kisa": "İnsanları ya da yükleri karayoluyla güvenli şekilde taşır.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/otobus-soforu.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 50,
+   "fiziksel-kosullar": 60,
+   "insanla-temas": 40,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "ulasim-havacilik-uzay"
-  ]
+  ],
+  "fotografBenzer": "Otobüs şoförü"
  },
  {
   "id": "depo-operatoru",
@@ -13190,7 +13921,7 @@
   "resmiAd": null,
   "kisa": "Depolarda malları kabul eder, düzenler, istifler ve sevk eder.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
@@ -13201,7 +13932,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 45,
+   "duzen-belirsizlik": 35,
+   "fiziksel-kosullar": 65,
+   "insanla-temas": 25,
+   "detay-hassasiyet": 40,
+   "akademik-yuk": 15
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13214,7 +13952,7 @@
   "resmiAd": null,
   "kisa": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik",
    "ulasim-havacilik-uzay"
@@ -13226,7 +13964,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 75,
+   "insanla-temas": 65,
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 25,
+   "yaraticilik": 55,
+   "detay-hassasiyet": 50,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13240,7 +13986,7 @@
   "resmiAd": null,
   "kisa": "Limanlarda konteyner ve ağır yükleri vinç ve ağır araçlarla taşır.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
@@ -13251,7 +13997,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 70,
+   "duzen-belirsizlik": 55,
+   "fiziksel-kosullar": 75,
+   "insanla-temas": 35,
+   "detay-hassasiyet": 55,
+   "akademik-yuk": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13264,7 +14017,7 @@
   "resmiAd": null,
   "kisa": "Akıllı depolarda robotları ve otomatik sistemleri izler, programlar ve bakımını yapar.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay",
    "teknoloji-uretim"
@@ -13276,7 +14029,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 70,
+   "duzen-belirsizlik": 60,
+   "fiziksel-kosullar": 60,
+   "insanla-temas": 30,
+   "detay-hassasiyet": 65,
+   "akademik-yuk": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13290,7 +14050,7 @@
   "resmiAd": null,
   "kisa": "Şehirlerde trafik, toplu taşıma ve yol sistemlerini veri ve teknolojiyle daha verimli hale getirir.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay",
    "yapi-mekan"
@@ -13302,7 +14062,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 70,
+   "duzen-belirsizlik": 60,
+   "fiziksel-kosullar": 60,
+   "insanla-temas": 30,
+   "detay-hassasiyet": 65,
+   "akademik-yuk": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13316,7 +14083,7 @@
   "resmiAd": null,
   "kisa": "Havalimanında uçuş, yer hizmetleri ve yolcu akışının sorunsuz yürütülmesini koordine eder.",
   "kategori": "Havacılık ve uzay",
-  "soruKategoriId": null,
+  "soruKategoriId": "havacilik-uzay",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
@@ -13327,7 +14094,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "akademik-yuk": 60,
+   "risk-sorumluluk": 90,
+   "duzen-belirsizlik": 35,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13340,7 +14114,7 @@
   "resmiAd": null,
   "kisa": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
   "kategori": "Yemek ve pastacılık",
-  "soruKategoriId": null,
+  "soruKategoriId": "yemek-pastacilik",
   "alanlar": [
    "gida-mutfak"
   ],
@@ -13351,7 +14125,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 70,
+   "yaraticilik": 55,
+   "fiziksel-kosullar": 70,
+   "detay-hassasiyet": 55,
+   "duzen-belirsizlik": 45,
+   "insanla-temas": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13364,23 +14145,31 @@
   "resmiAd": null,
   "kisa": "Ekmek, pasta, tatlı ve unlu mamuller hazırlayıp pişirir.",
   "kategori": "Yemek ve pastacılık",
-  "soruKategoriId": null,
+  "soruKategoriId": "yemek-pastacilik",
   "alanlar": [
    "gida-mutfak"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/firinci.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 70,
+   "yaraticilik": 45,
+   "fiziksel-kosullar": 60,
+   "detay-hassasiyet": 65,
+   "duzen-belirsizlik": 60,
+   "insanla-temas": 20
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "gida-mutfak"
-  ]
+  ],
+  "fotografBenzer": "Fırıncı"
  },
  {
   "id": "garson-servis-sefi",
@@ -13388,7 +14177,7 @@
   "resmiAd": null,
   "kisa": "Restoran ve kafelerde misafirlerin siparişini alır ve servis yapar.",
   "kategori": "Turizm ve organizasyon",
-  "soruKategoriId": null,
+  "soruKategoriId": "turizm-organizasyon",
   "alanlar": [
    "turizm-misafir-hizmetleri",
    "gida-mutfak"
@@ -13400,7 +14189,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 70,
+   "iletisim-ikna": 55,
+   "duzen-belirsizlik": 65,
+   "fiziksel-kosullar": 35,
+   "detay-hassasiyet": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13414,23 +14209,30 @@
   "resmiAd": null,
   "kisa": "Otel misafirlerini karşılar, giriş-çıkış ve rezervasyon işlemlerini yönetir.",
   "kategori": "Turizm ve organizasyon",
-  "soruKategoriId": null,
+  "soruKategoriId": "turizm-organizasyon",
   "alanlar": [
    "turizm-misafir-hizmetleri"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/resepsiyon-gorevlisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "insanla-temas": 70,
+   "iletisim-ikna": 55,
+   "duzen-belirsizlik": 65,
+   "fiziksel-kosullar": 35,
+   "detay-hassasiyet": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "turizm-misafir-hizmetleri"
-  ]
+  ],
+  "fotografBenzer": "Resepsiyon görevlisi"
  },
  {
   "id": "alternatif-protein-uzmani",
@@ -13438,7 +14240,7 @@
   "resmiAd": null,
   "kisa": "Bitki bazlı et, laboratuvarda üretilen gıda ve böcek proteini gibi yeni nesil ve sürdürülebilir gıdaları geliştirir.",
   "kategori": "Hayvanlar ve tarım",
-  "soruKategoriId": null,
+  "soruKategoriId": "hayvan-tarim",
   "alanlar": [
    "gida-mutfak",
    "bilim-arastirma"
@@ -13450,7 +14252,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 50,
+   "analiz-sayisal": 55,
+   "detay-hassasiyet": 65,
+   "duzen-belirsizlik": 40,
+   "el-becerisi": 45,
+   "fiziksel-kosullar": 60,
+   "insanla-temas": 35,
+   "risk-sorumluluk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13464,7 +14275,7 @@
   "resmiAd": null,
   "kisa": "Ev, okul, fabrika ve iş yerlerinde elektrik tesisatını kurar, bakımını ve onarımını yapar.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13475,7 +14286,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 90,
+   "fiziksel-kosullar": 85,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 50,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 35,
+   "analiz-sayisal": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13488,7 +14307,7 @@
   "resmiAd": null,
   "kisa": "Arabaların motorunu, fren ve elektrik sistemini kontrol eder ve onarır.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim",
    "ulasim-havacilik-uzay"
@@ -13500,7 +14319,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 90,
+   "fiziksel-kosullar": 85,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 55,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 35,
+   "analiz-sayisal": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13514,7 +14341,7 @@
   "resmiAd": null,
   "kisa": "Elektrikli arabaların batarya, motor ve şarj sistemlerinin bakımını ve onarımını yapar.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim",
    "ulasim-havacilik-uzay"
@@ -13522,17 +14349,26 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/elektrikli-arac-bakim-uzmani.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 85,
+   "fiziksel-kosullar": 75,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 50,
+   "risk-sorumluluk": 85,
+   "akademik-yuk": 40,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "teknoloji-uretim",
    "ulasim-havacilik-uzay"
-  ]
+  ],
+  "fotografBenzer": "Elektrikli araç bakım uzmanı"
  },
  {
   "id": "fayans-seramik-ustasi",
@@ -13540,23 +14376,30 @@
   "resmiAd": null,
   "kisa": "Zemin ve duvarlara fayans, seramik ve karo döşer.",
   "kategori": "İnşaat ve yapı işleri",
-  "soruKategoriId": null,
+  "soruKategoriId": "insaat-yapi-isleri",
   "alanlar": [
    "yapi-mekan"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/fayans-ustasi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 75,
+   "fiziksel-kosullar": 65,
+   "detay-hassasiyet": 65,
+   "risk-sorumluluk": 35,
+   "duzen-belirsizlik": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "yapi-mekan"
-  ]
+  ],
+  "fotografBenzer": "Fayans ustası"
  },
  {
   "id": "camci",
@@ -13564,7 +14407,7 @@
   "resmiAd": null,
   "kisa": "Cam ve pencere sistemlerini keser, monte eder ve onarır.",
   "kategori": "İnşaat ve yapı işleri",
-  "soruKategoriId": null,
+  "soruKategoriId": "insaat-yapi-isleri",
   "alanlar": [
    "yapi-mekan",
    "teknoloji-uretim"
@@ -13576,7 +14419,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 75,
+   "fiziksel-kosullar": 75,
+   "detay-hassasiyet": 50,
+   "risk-sorumluluk": 55,
+   "duzen-belirsizlik": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13590,7 +14439,7 @@
   "resmiAd": null,
   "kisa": "Deriden ayakkabı, çanta ve kemer gibi ürünleri tasarlar ve üretir.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim",
    "tasarim-sanat"
@@ -13602,7 +14451,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 95,
+   "fiziksel-kosullar": 30,
+   "detay-hassasiyet": 95,
+   "insanla-temas": 70,
+   "risk-sorumluluk": 35,
+   "akademik-yuk": 20,
+   "analiz-sayisal": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13616,7 +14473,7 @@
   "resmiAd": null,
   "kisa": "Cilt bakımı, makyaj ve güzellik uygulamaları yaparak insanların kendilerini iyi hissetmesine yardımcı olur.",
   "kategori": "Güzellik ve kişisel bakım",
-  "soruKategoriId": null,
+  "soruKategoriId": "guzellik-bakim",
   "alanlar": [
    "saglik-bakim",
    "tasarim-sanat"
@@ -13628,7 +14485,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 65,
+   "yaraticilik": 55,
+   "insanla-temas": 65,
+   "detay-hassasiyet": 60,
+   "fiziksel-kosullar": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13642,7 +14505,7 @@
   "resmiAd": null,
   "kisa": "Saç ve sakal kesimi, tıraş ve bakım hizmeti verir.",
   "kategori": "Güzellik ve kişisel bakım",
-  "soruKategoriId": null,
+  "soruKategoriId": "guzellik-bakim",
   "alanlar": [
    "saglik-bakim",
    "tasarim-sanat"
@@ -13654,7 +14517,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 75,
+   "yaraticilik": 50,
+   "insanla-temas": 65,
+   "detay-hassasiyet": 50,
+   "fiziksel-kosullar": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13668,7 +14537,7 @@
   "resmiAd": null,
   "kisa": "Saat, telefon ve küçük elektronik cihazların arızasını bulur ve onarır.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13679,7 +14548,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 85,
+   "fiziksel-kosullar": 45,
+   "detay-hassasiyet": 85,
+   "insanla-temas": 70,
+   "risk-sorumluluk": 40,
+   "akademik-yuk": 30,
+   "analiz-sayisal": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13692,7 +14569,7 @@
   "resmiAd": null,
   "kisa": "Klima, buzdolabı ve soğutma sistemlerini kurar, bakımını yapar ve onarır.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13703,7 +14580,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "fiziksel-kosullar": 70,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 50,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 40,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13716,7 +14601,7 @@
   "resmiAd": null,
   "kisa": "Asansör ve yürüyen merdivenlerin kurulum, bakım ve onarımını yapar.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13727,7 +14612,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "fiziksel-kosullar": 75,
+   "detay-hassasiyet": 75,
+   "insanla-temas": 45,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 45,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13740,7 +14633,7 @@
   "resmiAd": null,
   "kisa": "3D yazıcılarla prototip, yedek parça ve özel ürünler üretir ve cihazları bakımda tutar.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13751,7 +14644,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "fiziksel-kosullar": 65,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 40,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 45,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13764,7 +14665,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayar, telefon ve tabletlerin donanım ve yazılım arızalarını giderir.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim",
    "dijital-dunya"
@@ -13772,17 +14673,26 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/telefon-tamircisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 85,
+   "fiziksel-kosullar": 50,
+   "detay-hassasiyet": 85,
+   "insanla-temas": 60,
+   "risk-sorumluluk": 55,
+   "akademik-yuk": 35,
+   "analiz-sayisal": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "teknoloji-uretim",
    "dijital-dunya"
-  ]
+  ],
+  "fotografBenzer": "Telefon tamircisi"
  },
  {
   "id": "fiber-telekom-teknisyeni",
@@ -13790,7 +14700,7 @@
   "resmiAd": null,
   "kisa": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -13801,7 +14711,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "detay-hassasiyet": 80,
+   "risk-sorumluluk": 80,
+   "fiziksel-kosullar": 65,
+   "analiz-sayisal": 55,
+   "akademik-yuk": 40,
+   "insanla-temas": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13814,7 +14732,7 @@
   "resmiAd": null,
   "kisa": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim",
    "yapi-mekan"
@@ -13826,7 +14744,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "fiziksel-kosullar": 65,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 40,
+   "risk-sorumluluk": 80,
+   "akademik-yuk": 45,
+   "analiz-sayisal": 65
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13840,7 +14766,7 @@
   "resmiAd": null,
   "kisa": "Silahlı Kuvvetlerde görev yaparak ülkenin güvenliğini sağlar ve birliklere liderlik eder.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -13851,7 +14777,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 75,
+   "risk-sorumluluk": 70,
+   "duzen-belirsizlik": 60,
+   "insanla-temas": 50,
+   "detay-hassasiyet": 45,
+   "akademik-yuk": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13864,7 +14797,7 @@
   "resmiAd": null,
   "kisa": "Sınırlarda kaçakçılığı önler ve yasa dışı eşya girişini engeller.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -13875,7 +14808,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 60,
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 50,
+   "insanla-temas": 55,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13888,7 +14828,7 @@
   "resmiAd": null,
   "kisa": "Cezaevlerinde güvenliği ve düzeni sağlar, hükümlülerin hak ve eğitimlerini destekler.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
@@ -13899,7 +14839,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 65,
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 75,
+   "insanla-temas": 45,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -13912,7 +14859,7 @@
   "resmiAd": null,
   "kisa": "Denizlerde güvenliği, arama kurtarmayı ve kaçakçılıkla mücadeleyi yürütür.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum",
    "ulasim-havacilik-uzay"
@@ -13920,17 +14867,25 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/sahil-guvenlik-gorevlisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 85,
+   "risk-sorumluluk": 75,
+   "duzen-belirsizlik": 60,
+   "insanla-temas": 40,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 35
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "hukuk-guvenlik-toplum",
    "ulasim-havacilik-uzay"
-  ]
+  ],
+  "fotografBenzer": "Sahil güvenlik görevlisi"
  },
  {
   "id": "arama-kurtarma-uzmani",
@@ -13938,23 +14893,31 @@
   "resmiAd": null,
   "kisa": "Deprem, çığ, sel gibi afetlerde enkaz altı ve zor bölgelerde insanları bulup kurtarır.",
   "kategori": "Güvenlik ve kurtarma",
-  "soruKategoriId": null,
+  "soruKategoriId": "guvenlik-kurtarma",
   "alanlar": [
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/arama-kurtarma-gorevlisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 90,
+   "risk-sorumluluk": 80,
+   "duzen-belirsizlik": 45,
+   "insanla-temas": 50,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "hukuk-guvenlik-toplum"
-  ]
+  ],
+  "fotografBenzer": "Arama kurtarma görevlisi"
  },
  {
   "id": "biyoinformatisyen",
@@ -13962,7 +14925,7 @@
   "resmiAd": null,
   "kisa": "Biyoloji ve bilgisayar bilgisini birleştirerek DNA ve protein verilerini analiz eder.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "bilim-arastirma",
    "dijital-dunya"
@@ -13970,17 +14933,25 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/biyoinformatik-uzmani.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 80,
+   "akademik-yuk": 90,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 30,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "bilim-arastirma",
    "dijital-dunya"
-  ]
+  ],
+  "fotografBenzer": "Biyoinformatik uzmanı"
  },
  {
   "id": "molekuler-biyolog",
@@ -13988,7 +14959,7 @@
   "resmiAd": null,
   "kisa": "Genleri, DNA'yı ve hücre içi süreçleri inceleyerek hastalıkların nedenlerini ve tedavi yollarını araştırır.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "bilim-arastirma",
    "saglik-bakim"
@@ -14000,7 +14971,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 60,
+   "akademik-yuk": 90,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 45,
+   "yaraticilik": 45,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14014,7 +14992,7 @@
   "resmiAd": null,
   "kisa": "Denizlerin ve okyanusların fiziğini, kimyasını ve canlı yaşamını inceler.",
   "kategori": "Bilim, doğa ve çevre",
-  "soruKategoriId": null,
+  "soruKategoriId": "bilim-doga",
   "alanlar": [
    "bilim-arastirma",
    "doga-tarim-cevre"
@@ -14026,7 +15004,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 65,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 65,
+   "fiziksel-kosullar": 45,
+   "yaraticilik": 40,
+   "duzen-belirsizlik": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14040,7 +15025,7 @@
   "resmiAd": null,
   "kisa": "Bilgisayarların Türkçe ve diğer dilleri anlaması, çevirmesi ve konuşması için yazılımlar geliştirir.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "bilim-arastirma",
    "dijital-dunya",
@@ -14053,7 +15038,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 75,
+   "yaraticilik": 60,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14068,7 +15060,7 @@
   "resmiAd": null,
   "kisa": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
   "kategori": "Mimarlık ve mekân tasarımı",
-  "soruKategoriId": null,
+  "soruKategoriId": "tasarim-yapi",
   "alanlar": [
    "yapi-mekan",
    "teknoloji-uretim"
@@ -14080,7 +15072,16 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "yaraticilik": 65,
+   "analiz-sayisal": 85,
+   "detay-hassasiyet": 85,
+   "akademik-yuk": 80,
+   "insanla-temas": 60,
+   "iletisim-ikna": 65,
+   "fiziksel-kosullar": 70,
+   "risk-sorumluluk": 80
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14094,23 +15095,32 @@
   "resmiAd": null,
   "kisa": "Tenis kortunda tek ya da çift olarak yarışır; vuruş teknikleri ve strateji üzerinde çalışır.",
   "kategori": "Spor",
-  "soruKategoriId": null,
+  "soruKategoriId": "sporda-performans",
   "alanlar": [
    "spor-hareket"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/tenisci.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "fiziksel-kosullar": 90,
+   "duzen-belirsizlik": 80,
+   "insanla-temas": 40,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 25,
+   "detay-hassasiyet": 85,
+   "iletisim-ikna": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "spor-hareket"
-  ]
+  ],
+  "fotografBenzer": "Tenisçi"
  },
  {
   "id": "restoran-kafe-isletmecisi",
@@ -14118,7 +15128,7 @@
   "resmiAd": null,
   "kisa": "Restoran ya da kafenin günlük işleyişini, personelini, menüsünü ve müşteri memnuniyetini yönetir.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "turizm-misafir-hizmetleri",
    "is-ticaret-girisimcilik",
@@ -14127,18 +15137,26 @@
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/restoran-isletmecisi.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 50,
+   "insanla-temas": 65,
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 40,
+   "yaraticilik": 45,
+   "detay-hassasiyet": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "turizm-misafir-hizmetleri",
    "is-ticaret-girisimcilik",
    "gida-mutfak"
-  ]
+  ],
+  "fotografBenzer": "Restoran işletmecisi"
  },
  {
   "id": "arsiv-uzmani",
@@ -14146,7 +15164,7 @@
   "resmiAd": null,
   "kisa": "Kurumların ve devletin önemli belgelerini düzenli, güvenli ve erişilebilir şekilde saklar.",
   "kategori": "Dil, tarih ve kültür",
-  "soruKategoriId": null,
+  "soruKategoriId": "dil-tarih-kultur",
   "alanlar": [
    "medya-dil-iletisim",
    "hukuk-guvenlik-toplum"
@@ -14158,7 +15176,12 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "akademik-yuk": 50,
+   "detay-hassasiyet": 60,
+   "duzen-belirsizlik": 50,
+   "insanla-temas": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14172,7 +15195,7 @@
   "resmiAd": null,
   "kisa": "Banka şubelerinde ve operasyon merkezlerinde para yatırma, havale, hesap ve belge işlemlerini düzenli ve hatasız yürütür.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -14183,7 +15206,13 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 55,
+   "detay-hassasiyet": 65,
+   "duzen-belirsizlik": 70,
+   "iletisim-ikna": 50,
+   "akademik-yuk": 40
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14196,7 +15225,7 @@
   "resmiAd": null,
   "kisa": "Anket, form ve kayıtlarla toplanan verileri düzenli şekilde kaydeder, kontrol eder ve tablolara dönüştürür.",
   "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": null,
+  "soruKategoriId": "soyut-cozumleme",
   "alanlar": [
    "bilim-arastirma",
    "dijital-dunya"
@@ -14208,7 +15237,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 90,
+   "akademik-yuk": 70,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 50,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 55
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14222,23 +15258,30 @@
   "resmiAd": null,
   "kisa": "Şirketlerin fatura, fiş ve ödeme kayıtlarını düzenli tutar, muhasebeyi hazırlar.",
   "kategori": "Finans ve muhasebe",
-  "soruKategoriId": null,
+  "soruKategoriId": "finans-muhasebe",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
   "rekabet_etiketi": null,
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/muhasebeci.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "analiz-sayisal": 60,
+   "detay-hassasiyet": 75,
+   "duzen-belirsizlik": 75,
+   "iletisim-ikna": 40,
+   "akademik-yuk": 50
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
    "is-ticaret-girisimcilik"
-  ]
+  ],
+  "fotografBenzer": "Muhasebeci"
  },
  {
   "id": "kalite-kontrol-teknisyeni",
@@ -14246,7 +15289,7 @@
   "resmiAd": null,
   "kisa": "Üretilen ürünlerin ölçü, görünüm ve standartlara uygunluğunu kontrol eder.",
   "kategori": "Tamir, teknik işler ve üretim",
-  "soruKategoriId": null,
+  "soruKategoriId": "sistem-kurma",
   "alanlar": [
    "teknoloji-uretim"
   ],
@@ -14257,7 +15300,15 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "el-becerisi": 80,
+   "fiziksel-kosullar": 70,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 35,
+   "risk-sorumluluk": 75,
+   "akademik-yuk": 40,
+   "analiz-sayisal": 60
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14270,7 +15321,7 @@
   "resmiAd": null,
   "kisa": "Depo ve mağazalardaki ürünlerin miktarını, giriş-çıkışını ve yerini düzenli olarak takip eder.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay",
    "is-ticaret-girisimcilik"
@@ -14282,7 +15333,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 60,
+   "duzen-belirsizlik": 45,
+   "fiziksel-kosullar": 65,
+   "insanla-temas": 35,
+   "detay-hassasiyet": 50,
+   "akademik-yuk": 45
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14296,7 +15354,7 @@
   "resmiAd": null,
   "kisa": "Çalışanların maaş, izin ve özlük kayıtlarını düzenli ve doğru şekilde hazırlar.",
   "kategori": "Ticaret, işletme ve girişimcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ticaret-girisim",
   "alanlar": [
    "is-ticaret-girisimcilik"
   ],
@@ -14307,7 +15365,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "iletisim-ikna": 70,
+   "insanla-temas": 75,
+   "risk-sorumluluk": 30,
+   "duzen-belirsizlik": 45,
+   "yaraticilik": 30,
+   "detay-hassasiyet": 30
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [
@@ -14320,7 +15385,7 @@
   "resmiAd": null,
   "kisa": "Mektup, paket ve kargoları adreslere dağıtır; gönderileri kayıt altına alır.",
   "kategori": "Ulaşım ve denizcilik",
-  "soruKategoriId": null,
+  "soruKategoriId": "ulasim-denizcilik",
   "alanlar": [
    "ulasim-havacilik-uzay"
   ],
@@ -14331,7 +15396,14 @@
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
-  "boyutProfili": null,
+  "boyutProfili": {
+   "risk-sorumluluk": 40,
+   "duzen-belirsizlik": 25,
+   "fiziksel-kosullar": 55,
+   "insanla-temas": 40,
+   "detay-hassasiyet": 30,
+   "akademik-yuk": 10
+  },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
   "ilgiKategoriIds": [

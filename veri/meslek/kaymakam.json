@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "mulki idare amiri"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 75,
+  "analiz-sayisal": 75,
+  "detay-hassasiyet": 70,
+  "insanla-temas": 45,
+  "iletisim-ikna": 55,
+  "risk-sorumluluk": 85
+ },
  "kisaTanim": "Bir ilçeyi yönetir; devlet hizmetlerinin vatandaşlara düzgün ulaşmasını sağlar.",
  "gunlukIsler": [
   "İlçedeki kamu hizmetlerini koordine eder",
@@ -196,7 +203,7 @@
    "İlçe kaymakamlıkları",
    "İçişleri Bakanlığı"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

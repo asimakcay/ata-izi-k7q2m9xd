@@ -5,13 +5,19 @@
  "esAnlamlilar": [
   "erkek kuaforu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guzellik-bakim",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 75,
+  "yaraticilik": 50,
+  "insanla-temas": 65,
+  "detay-hassasiyet": 50,
+  "fiziksel-kosullar": 60
+ },
  "kisaTanim": "Saç ve sakal kesimi, tıraş ve bakım hizmeti verir.",
  "gunlukIsler": [
   "Saç ve sakal keser",
@@ -213,7 +219,7 @@
    "Berber salonları",
    "Kendi dükkânı"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir salonda, müşteri mahremiyetine saygı çerçevesinde işin nasıl yapıldığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

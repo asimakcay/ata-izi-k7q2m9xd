@@ -6,12 +6,19 @@
   "editor",
   "redaktor"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "medya-icerik",
  "ilgiKategoriIds": [
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 70,
+  "iletisim-ikna": 45,
+  "detay-hassasiyet": 60,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 30,
+  "akademik-yuk": 35
+ },
  "kisaTanim": "Yazarların kitaplarını ve metinlerini okur, düzeltir ve yayına hazırlar.",
  "gunlukIsler": [
   "Metni dil ve içerik açısından düzenler",
@@ -191,7 +198,7 @@
    "Gazete ve dergiler",
    "Dijital yayın platformları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yayın kuruluşunda ya da içerik ekibinde, bir içeriğin fikirden yayına nasıl ilerlediğini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,21 @@
   "bina otomasyon uzmani",
   "akilli ev teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim",
   "yapi-mekan"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 80,
+  "fiziksel-kosullar": 65,
+  "detay-hassasiyet": 80,
+  "insanla-temas": 40,
+  "risk-sorumluluk": 80,
+  "akademik-yuk": 45,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Evlerde ve binalarda ışık, ısıtma, güvenlik ve diğer sistemleri akıllı hale getirir.",
  "gunlukIsler": [
   "Sensörlü sistemleri kurar",
@@ -194,7 +202,7 @@
    "Bina otomasyon firmaları",
    "Elektrik ve elektronik firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

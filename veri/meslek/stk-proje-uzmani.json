@@ -6,12 +6,19 @@
   "proje uzmani",
   "sivil toplum uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 75,
+  "iletisim-ikna": 60,
+  "akademik-yuk": 55,
+  "duzen-belirsizlik": 35,
+  "risk-sorumluluk": 60,
+  "detay-hassasiyet": 50
+ },
  "kisaTanim": "Dernek ve vakıflarda toplumsal sorunlara çözüm üreten projeler hazırlar ve yönetir.",
  "gunlukIsler": [
   "Proje fikri geliştirir",
@@ -193,7 +200,7 @@
    "Uluslararası kuruluşlar",
    "Belediyeler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

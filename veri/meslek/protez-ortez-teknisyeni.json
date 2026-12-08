@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "ortez protez teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 65,
+  "risk-sorumluluk": 65,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 75,
+  "duzen-belirsizlik": 60,
+  "el-becerisi": 90,
+  "analiz-sayisal": 50
+ },
  "kisaTanim": "Uzuv kaybı yaşayan ya da destek gerektiren kişiler için protez ve ortez (destek aparatı) hazırlar.",
  "gunlukIsler": [
   "Kişinin vücut ölçüsünü alır",
@@ -194,7 +203,7 @@
    "Fizik tedavi ve rehabilitasyon merkezleri",
    "Hastaneler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

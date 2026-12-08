@@ -7,12 +7,21 @@
   "cocuk hekimi",
   "cocuk doktoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 90,
+  "risk-sorumluluk": 85,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 85,
+  "fiziksel-kosullar": 70,
+  "duzen-belirsizlik": 55,
+  "el-becerisi": 75,
+  "analiz-sayisal": 70
+ },
  "kisaTanim": "Bebeklerin, çocukların ve gençlerin sağlığını izler, hastalandıklarında tedavi eder.",
  "gunlukIsler": [
   "Büyüme ve gelişimi kontrol eder",
@@ -82,7 +91,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/doktor.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -199,7 +208,7 @@
    "Çocuk poliklinikleri",
    "Muayenehaneler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -222,5 +231,6 @@
   "kategori": "Sağlık",
   "ad": "Çocuk Doktoru",
   "kisa": "Bebeklerin, çocukların ve gençlerin sağlığını izler, hastalandıklarında tedavi eder."
- }
+ },
+ "fotografBenzer": "Doktor"
 }

@@ -7,12 +7,17 @@
   "it destek uzmani",
   "yardim masasi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "detay-hassasiyet": 80,
+  "insanla-temas": 55,
+  "akademik-yuk": 50,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Bilgisayar ve yazılım sorunu yaşayan insanlara yardım ederek sorunu çözer.",
  "gunlukIsler": [
   "Kullanıcının sorununu dinler",
@@ -188,7 +193,7 @@
    "Okullar ve kamu kurumları",
    "Teknik destek firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,22 @@
   "zirai drone operatoru",
   "tarim iha operatoru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hayvan-tarim",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 45,
+  "analiz-sayisal": 45,
+  "detay-hassasiyet": 55,
+  "duzen-belirsizlik": 35,
+  "el-becerisi": 60,
+  "fiziksel-kosullar": 75,
+  "insanla-temas": 35,
+  "risk-sorumluluk": 45
+ },
  "kisaTanim": "Drone'larla tarlaları gözler, ilaçlama ve haritalama yaparak çiftçilere veri sağlar.",
  "gunlukIsler": [
   "Drone uçuşlarını planlar",
@@ -197,7 +206,7 @@
    "Tarım teknolojisi şirketleri",
    "Kooperatifler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir çiftlikte, serada ya da klinikte, günlük bakım ve üretim işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

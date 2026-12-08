@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "kariyer kocu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 65,
+  "akademik-yuk": 65,
+  "duzen-belirsizlik": 60,
+  "risk-sorumluluk": 45,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "Öğrenci ve yetişkinlerin ilgi ve yeteneklerine uygun meslek ve eğitim yollarını bulmasına yardım eder.",
  "gunlukIsler": [
   "İlgi ve yetenek değerlendirmesi yapar",
@@ -191,7 +198,7 @@
    "İnsan kaynakları şirketleri",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

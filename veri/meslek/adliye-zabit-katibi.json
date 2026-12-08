@@ -6,12 +6,19 @@
   "zabit katibi",
   "yazi isleri gorevlisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 55,
+  "analiz-sayisal": 55,
+  "detay-hassasiyet": 80,
+  "insanla-temas": 75,
+  "iletisim-ikna": 85,
+  "risk-sorumluluk": 55
+ },
  "kisaTanim": "Mahkeme duruşmalarını kayda alır, dava dosyalarını düzenler ve işlemleri takip eder.",
  "gunlukIsler": [
   "Duruşma tutanağı yazar",
@@ -223,7 +230,7 @@
    "Adliyeler",
    "Mahkemeler ve savcılıklar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

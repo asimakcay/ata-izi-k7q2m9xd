@@ -6,13 +6,21 @@
   "urun yoneticisi",
   "product manager"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya",
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 75,
+  "iletisim-ikna": 75,
+  "insanla-temas": 60,
+  "yaraticilik": 60,
+  "risk-sorumluluk": 65,
+  "duzen-belirsizlik": 55
+ },
  "kisaTanim": "Bir uygulamanın ya da dijital ürünün ne olacağına, nasıl gelişeceğine karar veren ekibin lideridir.",
  "gunlukIsler": [
   "Kullanıcı ihtiyaçlarını belirler",
@@ -198,7 +206,7 @@
    "Bankalar",
    "Girişimler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

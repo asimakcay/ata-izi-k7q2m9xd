@@ -6,13 +6,19 @@
   "estetisyen",
   "cilt bakim uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guzellik-bakim",
  "ilgiKategoriIds": [
   "saglik-bakim",
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 65,
+  "yaraticilik": 55,
+  "insanla-temas": 65,
+  "detay-hassasiyet": 60,
+  "fiziksel-kosullar": 50
+ },
  "kisaTanim": "Cilt bakımı, makyaj ve güzellik uygulamaları yaparak insanların kendilerini iyi hissetmesine yardımcı olur.",
  "gunlukIsler": [
   "Cilt analizi yapar",
@@ -212,7 +218,7 @@
    "Güzellik salonları",
    "Spa merkezleri ve oteller"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir salonda, müşteri mahremiyetine saygı çerçevesinde işin nasıl yapıldığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

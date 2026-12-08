@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "deprem muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-yapi",
  "ilgiKategoriIds": [
   "yapi-mekan",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 65,
+  "analiz-sayisal": 85,
+  "detay-hassasiyet": 85,
+  "akademik-yuk": 80,
+  "insanla-temas": 60,
+  "iletisim-ikna": 65,
+  "fiziksel-kosullar": 70,
+  "risk-sorumluluk": 80
+ },
  "kisaTanim": "Binaların ve köprülerin deprem anında ayakta kalması için hesaplamalar yapar ve projeler hazırlar.",
  "gunlukIsler": [
   "Yapı ve zemin hesaplarını yapar",
@@ -75,8 +84,8 @@
      "seviye": "lisansustu",
      "programAdi": "Deprem Mühendisliği lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -200,7 +209,7 @@
    "Yapı denetim firmaları",
    "Kamu kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yapının çizimden uygulamaya nasıl ilerlediğini ofiste ve uygunsa sahada izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

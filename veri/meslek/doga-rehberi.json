@@ -5,13 +5,19 @@
  "esAnlamlilar": [
   "yaban hayati rehberi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "turizm-organizasyon",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "turizm-misafir-hizmetleri"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 85,
+  "iletisim-ikna": 75,
+  "duzen-belirsizlik": 30,
+  "fiziksel-kosullar": 60,
+  "detay-hassasiyet": 30
+ },
  "kisaTanim": "Doğada yürüyüş, kamp ve gözlem gezileri düzenler; insanlara doğayı ve yaban hayatını tanıtır.",
  "gunlukIsler": [
   "Doğa gezilerini planlar",
@@ -231,7 +237,7 @@
    "Milli parklar",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir otelde ya da etkinlik alanında, misafir karşılama ve organizasyon işlerini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

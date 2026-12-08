@@ -7,12 +7,19 @@
   "ios gelistirici",
   "mobil yazilimci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 70,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Telefon ve tablet uygulamaları yapar; oyunlardan alışveriş uygulamalarına kadar birçok şeyi kodlar.",
  "gunlukIsler": [
   "Uygulamanın ekranlarını ve işlevlerini planlar",
@@ -225,7 +232,7 @@
    "Bankalar ve büyük şirketlerin yazılım ekipleri",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

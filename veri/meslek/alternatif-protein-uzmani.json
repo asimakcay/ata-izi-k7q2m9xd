@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "alternatif gida uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hayvan-tarim",
  "ilgiKategoriIds": [
   "gida-mutfak",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 50,
+  "analiz-sayisal": 55,
+  "detay-hassasiyet": 65,
+  "duzen-belirsizlik": 40,
+  "el-becerisi": 45,
+  "fiziksel-kosullar": 60,
+  "insanla-temas": 35,
+  "risk-sorumluluk": 40
+ },
  "kisaTanim": "Bitki bazlı et, laboratuvarda üretilen gıda ve böcek proteini gibi yeni nesil ve sürdürülebilir gıdaları geliştirir.",
  "gunlukIsler": [
   "Yeni gıda formülleri geliştirir",
@@ -194,7 +203,7 @@
    "Gıda girişimleri",
    "Üniversiteler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir çiftlikte, serada ya da klinikte, günlük bakım ve üretim işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

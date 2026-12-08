@@ -6,13 +6,20 @@
   "ses muhendisi",
   "ses teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sahne-muzik",
  "ilgiKategoriIds": [
   "tasarim-sanat",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 70,
+  "insanla-temas": 60,
+  "iletisim-ikna": 35,
+  "duzen-belirsizlik": 20,
+  "fiziksel-kosullar": 45,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Film, oyun ve müzik için ses kayıtları alır, düzenler ve karıştırır; özel sesler oluşturur.",
  "gunlukIsler": [
   "Ses kaydı yapar",
@@ -231,7 +238,7 @@
    "Televizyon, sinema ve oyun yapımları",
    "Konser ve etkinlikler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir prova ya da prodüksiyon sırasında, bir işin sahneye nasıl hazırlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

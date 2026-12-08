@@ -5,12 +5,18 @@
  "esAnlamlilar": [
   "finans analisti"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "detay-hassasiyet": 55,
+  "duzen-belirsizlik": 55,
+  "iletisim-ikna": 55,
+  "akademik-yuk": 55
+ },
  "kisaTanim": "Şirketlerin finansal durumunu inceleyerek yatırım ve bütçe kararlarına yön verir.",
  "gunlukIsler": [
   "Mali tabloları analiz eder",
@@ -190,7 +196,7 @@
    "Şirketlerin finans birimleri",
    "Aracı kurumlar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

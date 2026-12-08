@@ -8,12 +8,19 @@
   "tezhip sanatcisi",
   "hali dokuma"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
   "tasarim-sanat"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 85,
+  "detay-hassasiyet": 75,
+  "el-becerisi": 85,
+  "insanla-temas": 20,
+  "iletisim-ikna": 20,
+  "akademik-yuk": 20
+ },
  "kisaTanim": "Ebru, hat, tezhip, halı dokuma gibi yüzyıllardır süren sanatları yaşatır ve yeni nesillere öğretir.",
  "gunlukIsler": [
   "Geleneksel tekniklerle eser yapar",
@@ -216,7 +223,7 @@
    "Halk eğitim merkezleri",
    "Müze ve kültür merkezleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

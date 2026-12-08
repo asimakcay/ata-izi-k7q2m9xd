@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "proje muduru"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 60,
+  "insanla-temas": 60,
+  "risk-sorumluluk": 50,
+  "duzen-belirsizlik": 35,
+  "yaraticilik": 50,
+  "detay-hassasiyet": 30
+ },
  "kisaTanim": "Bir işin planlanması, ekibinin yönlendirilmesi ve zamanında bitirilmesi için sorumluluk alır.",
  "gunlukIsler": [
   "Proje planı hazırlar",
@@ -191,7 +198,7 @@
    "İnşaat, yazılım ve sanayi şirketleri",
    "Danışmanlık firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

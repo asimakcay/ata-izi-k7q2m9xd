@@ -6,12 +6,19 @@
   "oyun programcisi",
   "oyun yazilimcisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 70,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Bilgisayar, telefon ve konsol oyunlarının kodunu yazarak oyunun çalışmasını sağlar.",
  "gunlukIsler": [
   "Oyun mekaniklerini kodlar",
@@ -227,7 +234,7 @@
    "Bağımsız oyun stüdyoları",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,20 @@
   "denizbilimci",
   "osinograf"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "bilim-arastirma",
   "doga-tarim-cevre"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 65,
+  "fiziksel-kosullar": 45,
+  "yaraticilik": 40,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Denizlerin ve okyanusların fiziğini, kimyasını ve canlı yaşamını inceler.",
  "gunlukIsler": [
   "Araştırma gemisinde örnek toplar",
@@ -196,7 +203,7 @@
    "Araştırma enstitüleri ve gemileri",
    "Kamu kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

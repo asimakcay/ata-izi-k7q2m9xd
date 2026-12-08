@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "arabuluculuk"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 80,
+  "analiz-sayisal": 65,
+  "detay-hassasiyet": 65,
+  "insanla-temas": 60,
+  "iletisim-ikna": 65,
+  "risk-sorumluluk": 65
+ },
  "kisaTanim": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
  "gunlukIsler": [
   "Tarafları dinler",
@@ -194,7 +201,7 @@
    "Arabuluculuk büroları",
    "Adliyelerdeki arabuluculuk büroları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

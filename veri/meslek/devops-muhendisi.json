@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "devops uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
  "gunlukIsler": [
   "Otomatik yayınlama sistemleri kurar",
@@ -191,7 +198,7 @@
    "Bankalar",
    "E-ticaret şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

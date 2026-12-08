@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "sahil guvenlik"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guvenlik-kurtarma",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum",
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 85,
+  "risk-sorumluluk": 75,
+  "duzen-belirsizlik": 60,
+  "insanla-temas": 40,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 35
+ },
  "kisaTanim": "Denizlerde güvenliği, arama kurtarmayı ve kaçakçılıkla mücadeleyi yürütür.",
  "gunlukIsler": [
   "Denizde devriye gezer",
@@ -80,7 +87,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/sahil-guvenlik-gorevlisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -196,7 +203,7 @@
    "Sahil Güvenlik Komutanlığı birimleri",
    "Gemi ve botlar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir kurumun tanıtım ya da açık gün etkinliğinde, görevlilerin çalışma düzenini ve ekipmanlarını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -219,5 +226,6 @@
   "kategori": "Güvenlik ve kurtarma",
   "ad": "Sahil Güvenlik Personeli",
   "kisa": "Denizlerde güvenliği, arama kurtarmayı ve kaçakçılıkla mücadeleyi yürütür."
- }
+ },
+ "fotografBenzer": "Sahil güvenlik görevlisi"
 }

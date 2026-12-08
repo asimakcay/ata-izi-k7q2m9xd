@@ -6,13 +6,20 @@
   "dizi yonetmeni",
   "sinema yonetmeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sahne-muzik",
  "ilgiKategoriIds": [
   "tasarim-sanat",
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "yaraticilik": 80,
+  "insanla-temas": 40,
+  "iletisim-ikna": 55,
+  "duzen-belirsizlik": 35,
+  "fiziksel-kosullar": 25,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Senaryoyu görüntüye çevirir; oyuncu ve teknik ekibi yöneterek filmi ortaya çıkarır.",
  "gunlukIsler": [
   "Senaryoyu sahnelere böler",
@@ -198,7 +205,7 @@
    "Televizyon kanalları",
    "Bağımsız yapımlar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir prova ya da prodüksiyon sırasında, bir işin sahneye nasıl hazırlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

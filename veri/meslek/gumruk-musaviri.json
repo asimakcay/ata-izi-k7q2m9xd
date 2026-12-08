@@ -5,13 +5,21 @@
  "esAnlamlilar": [
   "gumrukcu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ticaret-girisim",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik",
   "ulasim-havacilik-uzay"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "iletisim-ikna": 75,
+  "insanla-temas": 65,
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 25,
+  "yaraticilik": 55,
+  "detay-hassasiyet": 50,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Ürünlerin ülkeye giriş ve çıkışındaki gümrük işlemlerini yasal şekilde yürütür.",
  "gunlukIsler": [
   "Gümrük belgelerini hazırlar",
@@ -225,7 +233,7 @@
    "Gümrük müşavirliği firmaları",
    "Lojistik ve dış ticaret şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir işletmede, planlama, satış ve müşteri işlerinin nasıl yürüdüğünü izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

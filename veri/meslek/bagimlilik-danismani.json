@@ -3,12 +3,19 @@
  "ad": "Bağımlılık Danışmanı",
  "katalogDurumu": "okul-eki",
  "esAnlamlilar": null,
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 65,
+  "akademik-yuk": 75,
+  "duzen-belirsizlik": 60,
+  "risk-sorumluluk": 50,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "Madde, teknoloji ya da kumar bağımlılığıyla mücadele eden kişilere ve ailelerine destek olur.",
  "gunlukIsler": [
   "Kişiyle görüşerek ihtiyacı anlar",
@@ -190,7 +197,7 @@
    "Rehabilitasyon merkezleri",
    "Sivil toplum kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

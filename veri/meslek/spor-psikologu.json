@@ -5,13 +5,22 @@
  "esAnlamlilar": [
   "spor psikolojisi uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket",
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 75,
+  "duzen-belirsizlik": 70,
+  "insanla-temas": 90,
+  "risk-sorumluluk": 45,
+  "akademik-yuk": 60,
+  "detay-hassasiyet": 60,
+  "iletisim-ikna": 85,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Sporcuların stres, motivasyon ve odaklanma gibi zihinsel yönlerini geliştirmelerine yardımcı olur.",
  "gunlukIsler": [
   "Sporcularla görüşme yapar",
@@ -75,8 +84,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -200,7 +209,7 @@
    "Federasyonlar",
    "Özel danışmanlık"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

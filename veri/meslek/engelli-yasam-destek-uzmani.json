@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "engelli bakim uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek",
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 50,
+  "akademik-yuk": 55,
+  "duzen-belirsizlik": 25,
+  "risk-sorumluluk": 70,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "Engelli bireylerin günlük yaşamda bağımsız ve eşit şekilde yer almasına destek olur.",
  "gunlukIsler": [
   "Günlük ihtiyaçlarda destek sağlar",
@@ -227,7 +234,7 @@
    "Özel eğitim kurumları",
    "Evde bakım hizmetleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,12 +6,18 @@
   "banka gise gorevlisi",
   "veznedar"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 55,
+  "detay-hassasiyet": 65,
+  "duzen-belirsizlik": 70,
+  "iletisim-ikna": 50,
+  "akademik-yuk": 40
+ },
  "kisaTanim": "Banka şubelerinde ve operasyon merkezlerinde para yatırma, havale, hesap ve belge işlemlerini düzenli ve hatasız yürütür.",
  "gunlukIsler": [
   "Müşteri işlemlerini kaydeder",
@@ -222,7 +228,7 @@
   "nerede": [
    "Banka şubeleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,20 @@
   "stok sorumlusu",
   "envanter sorumlusu"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ulasim-denizcilik",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay",
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 45,
+  "fiziksel-kosullar": 65,
+  "insanla-temas": 35,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 45
+ },
  "kisaTanim": "Depo ve mağazalardaki ürünlerin miktarını, giriş-çıkışını ve yerini düzenli olarak takip eder.",
  "gunlukIsler": [
   "Stok sayımı yapar",
@@ -216,7 +223,7 @@
    "Depolar",
    "Mağazalar ve fabrikalar"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir depoda, limanda ya da araç filosunda, taşıma ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

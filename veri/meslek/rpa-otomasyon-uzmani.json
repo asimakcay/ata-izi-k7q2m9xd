@@ -6,12 +6,19 @@
   "rpa uzmani",
   "surec otomasyonu uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Tekrarlanan bilgisayar işlerini yazılım robotlarına yaptırarak şirketlerin zaman kazanmasını sağlar.",
  "gunlukIsler": [
   "Hangi işlerin otomatikleşebileceğini belirler",
@@ -223,7 +230,7 @@
    "Büyük şirketler",
    "Danışmanlık firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,20 @@
   "kuantum bilisim uzmani",
   "kuantum programci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 80,
+  "akademik-yuk": 60,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Kuantum bilgisayarlar için yeni tür programlar yazar; bugünün bilgisayarlarının çözemediği problemlerin peşine düşer.",
  "gunlukIsler": [
   "Kuantum algoritmaları geliştirir",
@@ -73,8 +80,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -197,7 +204,7 @@
    "Üniversiteler ve araştırma merkezleri",
    "Büyük teknoloji şirketlerinin araştırma birimleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

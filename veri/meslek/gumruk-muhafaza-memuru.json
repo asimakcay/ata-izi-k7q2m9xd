@@ -5,12 +5,19 @@
  "esAnlamlilar": [
   "gumruk muhafaza"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guvenlik-kurtarma",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 60,
+  "risk-sorumluluk": 60,
+  "duzen-belirsizlik": 50,
+  "insanla-temas": 55,
+  "detay-hassasiyet": 50,
+  "akademik-yuk": 35
+ },
  "kisaTanim": "Sınırlarda kaçakçılığı önler ve yasa dışı eşya girişini engeller.",
  "gunlukIsler": [
   "Sınır ve gümrük kontrolü yapar",
@@ -190,7 +197,7 @@
    "Gümrük kapıları",
    "Limanlar ve havalimanları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir kurumun tanıtım ya da açık gün etkinliğinde, görevlilerin çalışma düzenini ve ekipmanlarını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

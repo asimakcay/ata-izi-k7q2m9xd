@@ -7,13 +7,21 @@
   "dag rehberi",
   "rafting rehberi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sporda-performans",
  "ilgiKategoriIds": [
   "spor-hareket",
   "turizm-misafir-hizmetleri"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 65,
+  "iletisim-ikna": 60,
+  "fiziksel-kosullar": 80,
+  "detay-hassasiyet": 70,
+  "duzen-belirsizlik": 75,
+  "akademik-yuk": 40,
+  "risk-sorumluluk": 50
+ },
  "kisaTanim": "Dağcılık, rafting, paraşüt gibi açık hava sporlarında güvenli şekilde rehberlik eder.",
  "gunlukIsler": [
   "Rotaları planlar",
@@ -198,7 +206,7 @@
    "Doğa sporları kulüpleri",
    "Turizm işletmeleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir antrenmanda ya da spor tesisinde, çalışma düzenini ve hazırlık sürecini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

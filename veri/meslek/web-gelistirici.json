@@ -8,12 +8,19 @@
   "backend gelistirici",
   "web yazilimci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 70,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "İnternet sitelerinin hem görünen yüzünü hem de arkada çalışan sistemlerini yapar.",
  "gunlukIsler": [
   "Web sitesi tasarımlarını koda döker",
@@ -225,7 +232,7 @@
    "Dijital ajanslar",
    "Serbest çalışma"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

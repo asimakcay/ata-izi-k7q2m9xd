@@ -25,6 +25,16 @@
   const insanAdi = (k) => MI.ilkBuyuk(String(k).replace(/_/g, ' ').replace(/([a-zçğıöşü])([A-ZÇĞİÖŞÜ])/g, '$1 $2').toLocaleLowerCase('tr'));
   const URL_ALANI = /^(url|link|href|baglanti|canonical|seo|og:|jsonld|@)/i;
 
+
+  /** Veri dosyasındaki piyasa_gercegi (competition_label, ai_shift_summary … şeması) → arayüzün okuduğu anahtarlar.
+   *  Böylece teknik anahtar adları ekranda ham metin olarak görünmez. Tanınmayan şema olduğu gibi bırakılır. */
+  const YZ_ETKI = { donusuyor: 'Dönüşüyor', dusuk: 'Etkisi düşük', yuksek: 'Güçlü etki' };
+  function piyasaNormal(pg) {
+    if (!pg || typeof pg !== 'object' || !('competition_label' in pg || 'ai_shift_summary' in pg || 'standout_actions' in pg)) return pg;
+    const gun = Array.isArray(pg.typical_day_breakdown) ? pg.typical_day_breakdown.map((x) => ({ baslik: x.label, yuzde: parseInt(String(x.share || '').replace(/\D/g, ''), 10) || 0, aciklama: x.detail })) : [];
+    return { rekabet: pg.competition_label, rekabet_nasil: pg.competition_note, yapay_zeka: YZ_ETKI[pg.ai_impact_level] || '', yapay_zeka_neyi_degistiriyor: pg.ai_shift_summary,
+      hamleler: pg.standout_actions, is_gunu: gun };
+  }
   /** Bilinmeyen nesneyi okunur bölümlere çevirir (yalnızca textContent) */
   function genelIcerik(obj, atla = []) {
     const kap = el('div', { class: 'genel-icerik' });
@@ -207,12 +217,15 @@
           el('p', { class: 'ipucu' }, MI.AD + '’nin genel tanıtım değerlendirmesidir; resmî bir veri ya da senin yeteneğin hakkında bir ölçü değildir.')) : null));
 
     // Piyasa gerçeği
-    const pg = m.piyasa_gercegi || null;
+    const pgHam = m.piyasa_gercegi || null;
+    const pg = piyasaNormal(pgHam);
     const tuik = m.tuik || kart.tuik;
     const piyasaKartlari = [];
     const rek = pg && ilk(pg, 'rekabet', 'rekabet_yogunlugu', 'rekabetYogunlugu');
     if (rek || kart.rekabet_etiketi) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('hedef'), el('span', { class: 'kucuk-etiket' }, 'Rekabet yoğunluğu'), el('strong', null, metinOf(rek) || kart.rekabet_etiketi), rek && typeof rek === 'object' && ilk(rek, 'aciklama', 'metin') ? el('p', null, ilk(rek, 'aciklama', 'metin')) : null));
     if (tuik && tuik.ilk_is_ay != null) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('saat'), el('span', { class: 'kucuk-etiket' }, 'Ortalama ilk iş süresi'), el('strong', null, MI.sayiTr(tuik.ilk_is_ay) + ' ay'), el('p', null, tuik.ilk_is_ay <= 6 ? '0-6 ay' : tuik.ilk_is_ay <= 12 ? '6-12 ay' : '12+ ay')));
+    if (pgHam && pgHam.first_job_timeline && !(tuik && tuik.ilk_is_ay != null)) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('saat'), el('span', { class: 'kucuk-etiket' }, 'İlk işe girme süresi'), el('strong', null, String(pgHam.first_job_timeline)), el('p', null, 'Editör tahmini; resmî istatistik değildir.')));
+    if (pgHam && pgHam.future_outlook_short) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('sparkles'), el('span', { class: 'kucuk-etiket' }, 'Önümüzdeki yıllar'), el('p', null, String(pgHam.future_outlook_short))));
     if (tuik && tuik.kazanc_etiketi) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('para'), el('span', { class: 'kucuk-etiket' }, 'Kazanç grubu'), el('strong', null, tuik.kazanc_etiketi), tuik.kazanc_grubu ? el('p', null, 'Kazanç grubu: ' + tuik.kazanc_etiketi + ', beş gruptan ' + tuik.kazanc_grubu + '.') : null));
     const yz = pg && ilk(pg, 'yapay_zeka', 'yapay_zeka_etkisi', 'yapayZeka', 'yapayZekaEtkisi', 'yz');
     if (yz) piyasaKartlari.push(el('div', { class: 'piyasa-kart' }, ikon('robot'), el('span', { class: 'kucuk-etiket' }, 'Yapay zekâ dönüşümü'), el('strong', null, metinOf(yz))));
@@ -231,6 +244,7 @@
       hamle.length ? el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, 'Bu Alanda Öne Çıkanların 3 Hamlesi'),
         el('ol', { class: 'hamle-liste' }, hamle.map((h) => el('li', null, el('strong', null, metinOf(h)), typeof h === 'object' && ilk(h, 'aciklama') && ilk(h, 'aciklama') !== metinOf(h) ? el('p', null, ilk(h, 'aciklama')) : null)))) : null,
       piyasaYedek && piyasaYedek.childNodes.length ? el('div', { class: 'kart' }, piyasaYedek) : null,
+      pgHam && pgHam.source_note ? el('p', { class: 'ipucu' }, String(pgHam.source_note)) : null,
       tuik ? el('p', { class: 'ipucu' }, 'Kaynak: ', tuik.kaynak || 'TÜİK', ' (ilgili ', tuik.duzey === 'onlisans' ? 'önlisans' : 'lisans', ' mezunları). Süre, mezuniyetten ilk sigortalı işe kadardır; kazanç grubu brüt aylık kazanca göredir.') : null) : null;
 
     const isGunu = gun.length || (gunMetin && gunMetin.length) ? el('section', { class: 'bolum', id: 'is-gunu' },
@@ -273,7 +287,7 @@
       el('div', { class: 'kart' },
         el('p', null, m.ad, ' olmak için okuyabileceğin bölümler:'),
         el('ul', { class: 'siralama-liste' }, lisanslar.map((a) => el('li', null, el('strong', null, a.programAdi), el('span', null, SEVIYE[a.seviye] || a.seviye, a.sureYil ? ' · ' + a.sureYil + ' yıl' : ''), el('span', { class: 'rozet' }, 'Sıralama: yakında')))),
-        el('p', { class: 'ipucu' }, 'Başarı sıralamaları bu sürümde yok; bölüm ve üniversite seçeneklerini rehber öğretmeninle konuşabilirsin.'))) : null;
+        el('p', { class: 'ipucu' }, 'Bölümlerin başarı sıralamaları her yıl ÖSYM ve YÖK Atlas’ta yayımlanır; güncel sıralamalara oradan bak, seçeneklerini rehber öğretmeninle birlikte konuş.'))) : null;
 
     // Meslekte 1 gün
     const g1 = m.meslekte_1_gun;
@@ -488,7 +502,7 @@
       kabulBu && (Array.isArray(kabulBu) ? kabulBu.length : true) ? MI.bolum('Kabul yöntemi', el('div', { class: 'kart' }, Array.isArray(kabulBu) ? kabulBu.map((k) => genelIcerik(k)) : typeof kabulBu === 'string' ? el('p', null, kabulBu) : genelIcerik(kabulBu))) : null,
       programBu && (Array.isArray(programBu) ? programBu.length : true) ? MI.bolum('Program türü', el('div', { class: 'kart' }, Array.isArray(programBu) ? programBu.map((k) => genelIcerik(k)) : typeof programBu === 'string' ? el('p', null, programBu) : genelIcerik(programBu))) : null,
       ilgili.length ? MI.bolum('Bu lise türünden geçen meslek yolları', el('div', { class: 'meslek-izgara sik' }, ilgili.slice(0, 24).map((m) => MI.meslekKarti(m)))) : null,
-      el('p', { class: 'ipucu' }, 'Okul listeleri bu sürümde yok; bu, yolun geçerli olmadığı anlamına gelmez. Ayrıntıları rehber öğretmeninle konuşabilirsin.')));
+      el('p', { class: 'ipucu' }, 'Okulların tek tek listesi ve taban puanları her yıl MEB tarafından yayımlanır; güncel listeye MEB’in lise yerleştirme duyurularından bak, seçeneklerini rehber öğretmeninle birlikte konuş.')));
     MI.Baykus.sayfa('Bu lise türünün kabul yöntemini ve eğitim ortamını inceleyebilirsin. Karar tamamen sana ait.', 'sunum');
   }
 

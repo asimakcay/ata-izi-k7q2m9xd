@@ -7,12 +7,19 @@
   "sef",
   "ahci"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "yemek-pastacilik",
  "ilgiKategoriIds": [
   "gida-mutfak"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 70,
+  "yaraticilik": 55,
+  "fiziksel-kosullar": 70,
+  "detay-hassasiyet": 55,
+  "duzen-belirsizlik": 45,
+  "insanla-temas": 35
+ },
  "kisaTanim": "Yemekleri hazırlar, pişirir ve sunar; menü ve tarifler geliştirir.",
  "gunlukIsler": [
   "Malzemeleri seçer ve hazırlar",
@@ -248,7 +255,7 @@
    "Toplu yemek şirketleri",
    "Kendi işletmesi"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir mutfakta ya da fırında, bir ürünün hazırlanıp servise çıkışını güvenli mesafeden izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

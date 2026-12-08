@@ -6,12 +6,17 @@
   "ag teknisyeni",
   "bilgisayar teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "detay-hassasiyet": 80,
+  "insanla-temas": 55,
+  "akademik-yuk": 50,
+  "analiz-sayisal": 65
+ },
  "kisaTanim": "Bilgisayarları kurar, ağ kablolarını döşer ve internet bağlantısını çalışır hale getirir.",
  "gunlukIsler": [
   "Bilgisayar ve ağ cihazlarını kurar",
@@ -215,7 +220,7 @@
    "İnternet servis sağlayıcıları",
    "Teknik servis firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

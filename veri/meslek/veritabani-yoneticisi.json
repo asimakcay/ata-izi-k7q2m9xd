@@ -6,12 +6,19 @@
   "veri tabani yoneticisi",
   "dba"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 80,
+  "yaraticilik": 50,
+  "insanla-temas": 35,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Şirketlerin tüm bilgilerinin düzenli, güvenli ve hızlı erişilebilir şekilde saklanmasını sağlar.",
  "gunlukIsler": [
   "Veritabanlarını kurar ve düzenler",
@@ -225,7 +232,7 @@
    "Kamu kurumları",
    "Yazılım şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,12 +6,20 @@
   "fiber teknisyeni",
   "telekom teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 80,
+  "detay-hassasiyet": 80,
+  "risk-sorumluluk": 80,
+  "fiziksel-kosullar": 65,
+  "analiz-sayisal": 55,
+  "akademik-yuk": 40,
+  "insanla-temas": 35
+ },
  "kisaTanim": "İnternet, telefon ve 5G altyapısının kurulumu ve bakımını yapar.",
  "gunlukIsler": [
   "Fiber kablo ve baz istasyonu kurar",
@@ -212,7 +220,7 @@
    "İnternet ve telekom şirketleri",
    "Altyapı firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

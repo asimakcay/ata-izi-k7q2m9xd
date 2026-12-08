@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "ekosistem uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 60,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 65,
+  "fiziksel-kosullar": 55,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 40
+ },
  "kisaTanim": "Canlıların birbiriyle ve çevreyle ilişkisini inceler; doğal yaşam alanlarının korunmasına katkı sağlar.",
  "gunlukIsler": [
   "Doğada saha çalışması yapar",
@@ -195,7 +202,7 @@
    "Çevre kuruluşları ve kamu kurumları",
    "Çevre danışmanlık firmaları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

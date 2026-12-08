@@ -7,13 +7,21 @@
   "telefon tamircisi",
   "donanim teknisyeni"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim",
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 85,
+  "fiziksel-kosullar": 50,
+  "detay-hassasiyet": 85,
+  "insanla-temas": 60,
+  "risk-sorumluluk": 55,
+  "akademik-yuk": 35,
+  "analiz-sayisal": 50
+ },
  "kisaTanim": "Bilgisayar, telefon ve tabletlerin donanım ve yazılım arızalarını giderir.",
  "gunlukIsler": [
   "Arızayı bulur",
@@ -101,7 +109,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/telefon-tamircisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -218,7 +226,7 @@
    "Teknik servisler",
    "Kendi dükkânı"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -241,5 +249,6 @@
   "kategori": "Tamir, teknik işler ve üretim",
   "ad": "Bilgisayar ve Telefon Tamircisi",
   "kisa": "Bilgisayar, telefon ve tabletlerin donanım ve yazılım arızalarını giderir."
- }
+ },
+ "fotografBenzer": "Telefon tamircisi"
 }

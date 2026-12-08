@@ -8,13 +8,21 @@
   "docent",
   "universite hocasi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "ogretmenlik",
  "ilgiKategoriIds": [
   "egitim-destek",
   "bilim-arastirma"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "akademik-yuk": 65,
+  "detay-hassasiyet": 60,
+  "duzen-belirsizlik": 65,
+  "fiziksel-kosullar": 45,
+  "iletisim-ikna": 65,
+  "insanla-temas": 75,
+  "risk-sorumluluk": 45
+ },
  "kisaTanim": "Üniversitede ders verir ve bilimsel araştırma yapar.",
  "gunlukIsler": [
   "Ders verir ve öğrencilere rehberlik eder",
@@ -203,7 +211,7 @@
    "Üniversiteler",
    "Araştırma enstitüleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir okulda ya da eğitim kurumunda, bir dersin hazırlığını ve işlenişini izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

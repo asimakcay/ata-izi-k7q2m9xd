@@ -6,12 +6,18 @@
   "on muhasebe elemani",
   "muhasebe personeli"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 60,
+  "detay-hassasiyet": 75,
+  "duzen-belirsizlik": 75,
+  "iletisim-ikna": 40,
+  "akademik-yuk": 50
+ },
  "kisaTanim": "Şirketlerin fatura, fiş ve ödeme kayıtlarını düzenli tutar, muhasebeyi hazırlar.",
  "gunlukIsler": [
   "Fatura ve belgeleri kaydeder",
@@ -106,7 +112,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/muhasebeci.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -223,7 +229,7 @@
    "Muhasebe büroları",
    "Şirketlerin muhasebe birimleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -246,5 +252,6 @@
   "kategori": "Finans ve muhasebe",
   "ad": "Ön Muhasebe ve Muhasebe Elemanı",
   "kisa": "Şirketlerin fatura, fiş ve ödeme kayıtlarını düzenli tutar, muhasebeyi hazırlar."
- }
+ },
+ "fotografBenzer": "Muhasebeci"
 }

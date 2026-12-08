@@ -6,12 +6,18 @@
   "denetci",
   "denetim uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "finans-muhasebe",
  "ilgiKategoriIds": [
   "is-ticaret-girisimcilik"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "detay-hassasiyet": 75,
+  "duzen-belirsizlik": 75,
+  "iletisim-ikna": 45,
+  "akademik-yuk": 55
+ },
  "kisaTanim": "Şirketlerin mali tablolarının doğru ve dürüst hazırlanıp hazırlanmadığını denetler.",
  "gunlukIsler": [
   "Hesapları inceler",
@@ -194,7 +200,7 @@
   "nerede": [
    "Bağımsız denetim şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

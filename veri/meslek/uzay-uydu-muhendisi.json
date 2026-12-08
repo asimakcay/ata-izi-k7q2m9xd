@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "uydu muhendisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "havacilik-uzay",
  "ilgiKategoriIds": [
   "ulasim-havacilik-uzay",
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 90,
+  "akademik-yuk": 90,
+  "risk-sorumluluk": 65,
+  "duzen-belirsizlik": 55,
+  "detay-hassasiyet": 75,
+  "insanla-temas": 25
+ },
  "kisaTanim": "Uydu, roket ve uzay araçlarını tasarlar; uzaydan gelen verilerin kullanılmasını sağlar.",
  "gunlukIsler": [
   "Uydu sistemlerini tasarlar",
@@ -77,7 +84,7 @@
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/uzay-muhendisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
  "beceriler": [
@@ -194,7 +201,7 @@
    "Uydu operatörleri",
    "Araştırma kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir havalimanında ya da tanıtım gününde, uçuş ve operasyon işlerinin nasıl yürüdüğünü görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
@@ -217,5 +224,6 @@
   "kategori": "Havacılık ve uzay",
   "ad": "Uzay ve Uydu Mühendisi",
   "kisa": "Uydu, roket ve uzay araçlarını tasarlar; uzaydan gelen verilerin kullanılmasını sağlar."
- }
+ },
+ "fotografBenzer": "Uzay mühendisi"
 }

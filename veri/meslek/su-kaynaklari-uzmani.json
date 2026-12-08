@@ -5,13 +5,20 @@
  "esAnlamlilar": [
   "su yonetimi uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "doga-tarim-cevre",
   "yapi-mekan"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 65,
+  "akademik-yuk": 70,
+  "detay-hassasiyet": 60,
+  "fiziksel-kosullar": 60,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 45
+ },
  "kisaTanim": "Baraj, göl ve yer altı sularının verimli ve adil kullanılması için planlar yapar.",
  "gunlukIsler": [
   "Su kaynaklarını ölçer ve izler",
@@ -193,7 +200,7 @@
    "Mühendislik firmaları",
    "Araştırma kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -7,12 +7,19 @@
   "pentester",
   "beyaz sapkali hacker"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "dijital-dunya"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 75,
+  "detay-hassasiyet": 95,
+  "yaraticilik": 55,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "İzin alarak şirketlerin sistemlerine saldırı denemesi yapar ve güvenlik açıklarını saldırganlardan önce bulur.",
  "gunlukIsler": [
   "Sistemde açık arar",
@@ -225,7 +232,7 @@
    "Bankalar ve büyük kurumların güvenlik ekipleri",
    "Kamu kurumları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

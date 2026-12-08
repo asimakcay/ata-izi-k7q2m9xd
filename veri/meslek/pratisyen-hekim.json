@@ -7,12 +7,21 @@
   "pratisyen doktor",
   "genel pratisyen"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "canliya-mudahale",
  "ilgiKategoriIds": [
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 90,
+  "risk-sorumluluk": 90,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 80,
+  "fiziksel-kosullar": 80,
+  "duzen-belirsizlik": 55,
+  "el-becerisi": 70,
+  "analiz-sayisal": 60
+ },
  "kisaTanim": "İnsanların hastalıklarını tanır, tedavi eder ve sağlıklı yaşamları için öneriler verir. Çoğu zaman ilk başvurulan doktor odur.",
  "gunlukIsler": [
   "Hastaları muayene edip hastalığı tespit eder",
@@ -191,7 +200,7 @@
    "Hastaneler",
    "Özel muayenehaneler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

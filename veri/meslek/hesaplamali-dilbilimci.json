@@ -6,14 +6,21 @@
   "dogal dil isleme uzmani",
   "nlp uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
   "bilim-arastirma",
   "dijital-dunya",
   "medya-dil-iletisim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 90,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 75,
+  "yaraticilik": 60,
+  "insanla-temas": 40,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Bilgisayarların Türkçe ve diğer dilleri anlaması, çevirmesi ve konuşması için yazılımlar geliştirir.",
  "gunlukIsler": [
   "Dil verilerini hazırlar",
@@ -80,8 +87,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -206,7 +213,7 @@
    "Teknoloji şirketleri",
    "Üniversiteler"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

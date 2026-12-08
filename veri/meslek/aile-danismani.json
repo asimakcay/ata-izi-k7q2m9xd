@@ -3,12 +3,19 @@
  "ad": "Aile Danışmanı",
  "katalogDurumu": "okul-eki",
  "esAnlamlilar": null,
- "soruKategoriId": null,
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "egitim-destek"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "iletisim-ikna": 65,
+  "akademik-yuk": 75,
+  "duzen-belirsizlik": 60,
+  "risk-sorumluluk": 50,
+  "detay-hassasiyet": 55
+ },
  "kisaTanim": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
  "gunlukIsler": [
   "Aile üyeleriyle görüşür",
@@ -193,7 +200,7 @@
    "Belediyeler ve kamu kurumları",
    "Özel danışmanlık büroları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir destek ya da danışmanlık merkezinde, kişilerin gizliliğine saygı çerçevesinde çalışmayı uzaktan izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

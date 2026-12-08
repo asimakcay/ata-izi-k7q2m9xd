@@ -6,13 +6,20 @@
   "genetikci",
   "molekuler biyoloji uzmani"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "bilim-doga",
  "ilgiKategoriIds": [
   "bilim-arastirma",
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "analiz-sayisal": 60,
+  "akademik-yuk": 90,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 45,
+  "yaraticilik": 45,
+  "duzen-belirsizlik": 50
+ },
  "kisaTanim": "Genleri, DNA'yı ve hücre içi süreçleri inceleyerek hastalıkların nedenlerini ve tedavi yollarını araştırır.",
  "gunlukIsler": [
   "DNA ve hücre deneyleri yapar",
@@ -73,8 +80,8 @@
      "seviye": "lisansustu",
      "programAdi": "Lisansüstü",
      "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "girisKosulu": "Lisans diploması; ayrıca programa göre ALES ve yabancı dil gibi koşullar aranabilir",
+     "kazanilanUnvanBelge": "Yüksek lisans ya da doktora diploması"
     }
    ],
    "oneriDurumu": "birincil",
@@ -198,7 +205,7 @@
    "Hastanelerin genetik birimleri",
    "İlaç ve biyoteknoloji şirketleri"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir laboratuvarda ya da arazi çalışmasında, verilerin nasıl toplanıp yorumlandığını izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

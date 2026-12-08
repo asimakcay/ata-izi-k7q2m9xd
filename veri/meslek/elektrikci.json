@@ -6,12 +6,20 @@
   "elektrikci",
   "elektrik ustasi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "sistem-kurma",
  "ilgiKategoriIds": [
   "teknoloji-uretim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "el-becerisi": 90,
+  "fiziksel-kosullar": 85,
+  "detay-hassasiyet": 75,
+  "insanla-temas": 50,
+  "risk-sorumluluk": 80,
+  "akademik-yuk": 35,
+  "analiz-sayisal": 50
+ },
  "kisaTanim": "Ev, okul, fabrika ve iş yerlerinde elektrik tesisatını kurar, bakımını ve onarımını yapar.",
  "gunlukIsler": [
   "Elektrik projelerini okur ve kablolama yapar",
@@ -214,7 +222,7 @@
    "Binalar ve fabrikalar",
    "Kendi işi"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir sistemin kurulumunu, arızasının bulunmasını ve bakımını yerinde görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",

@@ -6,13 +6,20 @@
   "afet uzmani",
   "acil durum yoneticisi"
  ],
- "soruKategoriId": null,
+ "soruKategoriId": "guvenlik-kurtarma",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum",
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
- "boyutProfili": null,
+ "boyutProfili": {
+  "fiziksel-kosullar": 90,
+  "risk-sorumluluk": 80,
+  "duzen-belirsizlik": 35,
+  "insanla-temas": 50,
+  "detay-hassasiyet": 55,
+  "akademik-yuk": 45
+ },
  "kisaTanim": "Deprem, sel ve yangın gibi afetlerde planlama ve koordinasyon yaparak insanların hayatını korur.",
  "gunlukIsler": [
   "Afet planı hazırlar",
@@ -233,7 +240,7 @@
    "Belediyeler ve valilikler",
    "Sivil toplum kuruluşları"
   ],
-  "gozlem_aciklamasi": null,
+  "gozlem_aciklamasi": "Bir kurumun tanıtım ya da açık gün etkinliğinde, görevlilerin çalışma düzenini ve ekipmanlarını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
