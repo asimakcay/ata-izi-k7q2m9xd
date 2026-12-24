@@ -1,9 +1,12 @@
 {
  "id": "devops-muhendisi",
- "ad": "DevOps Mühendisi",
- "katalogDurumu": "okul-eki",
+ "ad": "DevOps mühendisi",
+ "katalogDurumu": "arastirildi",
  "esAnlamlilar": [
-  "devops uzmani"
+  "devops muhendisi",
+  "devops",
+  "bulut muhendisi",
+  "sistem otomasyon muhendisi"
  ],
  "soruKategoriId": "soyut-cozumleme",
  "ilgiKategoriIds": [
@@ -11,27 +14,32 @@
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "analiz-sayisal": 80,
-  "akademik-yuk": 65,
+  "analiz-sayisal": 85,
+  "akademik-yuk": 55,
   "detay-hassasiyet": 80,
-  "yaraticilik": 60,
+  "yaraticilik": 35,
   "insanla-temas": 40,
-  "duzen-belirsizlik": 45
+  "duzen-belirsizlik": 70
  },
- "kisaTanim": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
+ "kisaTanim": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir.",
  "gunlukIsler": [
-  "Otomatik yayınlama sistemleri kurar",
-  "Uygulamanın sağlığını izler",
-  "Hataları hızla bulup çözer"
+  "Yazılımı yayına alan otomatik süreçleri kurmak",
+  "Sunucuları ve bulut sistemlerini izlemek",
+  "Sorun çıktığında sistemi hızla düzeltmek"
  ],
  "calismaKosullari": [
-  "Bilgisayar başında çalışılır",
-  "Nöbetçi olarak sistem sorunlarına müdahale edilebilir"
+  "Yazılım şirketlerinde ve teknoloji ekiplerinde çalışma",
+  "Gerektiğinde sistem arızası için nöbet tutulabilir",
+  "Yazılımcılarla birlikte yoğun çalışılır"
  ],
  "rotaIdleri": [
-  "devops-muhendisi-rota-1"
+  "devops-muhendisi-bolum-1",
+  "devops-muhendisi-bolum-2"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
@@ -43,183 +51,211 @@
   "id": "soyut-cozumleme",
   "ad": "Bilgisayar ve teknoloji"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "devops-muhendisi",
+  "competition_level": "yuksek",
+  "competition_label": "Yükselen Alan",
+  "competition_note": "Yazılımı hızlı ve güvenli yayına almayı sağlayan bu alana ilgi artıyor; temel yazılım ve sistem bilgisi arayan işverenler çok.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Otomasyon araçları rutin işleri üstleniyor; sistemi tasarlayan, sorun çözen ve güvenliği gözeten mühendise ihtiyaç sürüyor.",
+  "future_outlook_short": "Yazılım ürünleri büyüdükçe onları kesintisiz çalıştıracak mühendislere ihtiyaç artıyor.",
+  "standout_actions": [
+   "Linux, ağ ve sürüm kontrolü gibi temelleri öğren; her ileri araç bunların üzerine kurulur.",
+   "Kendi küçük projeni otomatik yayına alan bir düzen kurup portföyüne ekle.",
+   "Yazılımcılarla ve test ekipleriyle açık iletişim kurmayı çalış; bu alanda iş birliği çok önemli."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Otomasyon ve boru hattı",
+    "share": "%35",
+    "detail": "Yazılımın otomatik derlenip yayına alınmasını sağlayan düzeni kurar."
+   },
+   {
+    "label": "İzleme ve sorun giderme",
+    "share": "%30",
+    "detail": "Sistemlerin sağlıklı çalışıp çalışmadığını izler, aksaklıkları çözer."
+   },
+   {
+    "label": "Altyapı yönetimi",
+    "share": "%20",
+    "detail": "Sunucu ve bulut kaynaklarını yönetir."
+   },
+   {
+    "label": "Ekiple çalışma",
+    "share": "%15",
+    "detail": "Yazılımcılarla birlikte yayın sürecini iyileştirir."
+   }
+  ],
+  "route_tags": [
+   "global_uzaktan"
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "devops-muhendisi-rota-1",
+   "id": "devops-muhendisi-bolum-1",
    "meslekId": "devops-muhendisi",
-   "ad": "Lise → Lisans",
+   "ad": "Lise → Bilgisayar Mühendisliği",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla; Mesleki ve teknik Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
       "fen-lisesi",
-      "mtal"
+      "anadolu-lisesi"
      ]
     },
     {
      "sira": 2,
      "seviye": "lisans",
-     "programAdi": "Bilgisayar Mühendisliği ya da Yazılım Mühendisliği (lisans)",
+     "programAdi": "Bilgisayar Mühendisliği (lisans)",
      "sureYil": 4,
      "girisKosulu": "YKS (sayısal puan türü)",
-     "kazanilanUnvanBelge": "Lisans diploması"
+     "kazanilanUnvanBelge": "Bilgisayar mühendisi"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "DevOps Mühendisi olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "nedenOnerildi": "DevOps mühendisi mesleğine en doğrudan Bilgisayar Mühendisliği lisans programından ulaşılır; programa sayısal puanla öğrenci alınır.",
    "uyarilar": [],
-   "kaynakIds": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "devops-muhendisi-bolum-2",
+   "meslekId": "devops-muhendisi",
+   "ad": "Lise → Yazılım Mühendisliği",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Yazılım Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Yazılım mühendisi"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "DevOps mühendisi mesleğine en doğrudan Yazılım Mühendisliği lisans programından ulaşılır; programa sayısal puanla öğrenci alınır.",
+   "uyarilar": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/devops-muhendisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Programlama",
-  "Sistem bilgisi",
-  "Problem çözme",
-  "İletişim",
-  "Otomasyon"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/devops-muhendisi",
   "seo": {
-   "title": "DevOps Mühendisi: Ne İş Yapar?",
-   "description": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
-   "og:title": "DevOps Mühendisi: Ne İş Yapar?",
-   "og:description": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
-   "og:image": null,
-   "canonical": null
+   "title": "DevOps mühendisi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir.",
+   "og:title": "DevOps mühendisi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/devops-muhendisi.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/devops-muhendisi"
   },
-  "bolumler": [
-   {
-    "baslik": "DevOps Mühendisi nedir?",
-    "satirlar": [
-     "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
-     "Alan",
-     "Bilgisayar ve teknoloji",
-     "Eğitim yolu",
-     "Lise → Lisans",
-     "Toplam",
-     "8",
-     "yıllık eğitim",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Otomatik yayınlama sistemleri kurar",
-     "Uygulamanın sağlığını izler",
-     "Hataları hızla bulup çözer",
-     "Çalışma koşulları",
-     "Bilgisayar başında çalışılır",
-     "Nöbetçi olarak sistem sorunlarına müdahale edilebilir",
-     "Gereken beceriler",
-     "Programlama, Sistem bilgisi, Problem çözme, İletişim, Otomasyon"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Lisans"
-    ]
-   },
-   {
-    "baslik": "DevOps Mühendisi hakkında sık sorulan sorular",
-    "satirlar": [
-     "DevOps Mühendisi ne iş yapar?",
-     "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar. Başlıca işleri: otomatik yayınlama sistemleri kurar; uygulamanın sağlığını izler; hataları hızla bulup çözer.",
-     "DevOps Mühendisi nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Bilgisayar Mühendisliği ya da Yazılım Mühendisliği (lisans) (4 yıl).",
-     "DevOps Mühendisi olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi.",
-     "DevOps Mühendisi için hangi beceriler gerekir?",
-     "Programlama, Sistem bilgisi, Problem çözme, İletişim, Otomasyon."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
-    "soru": "DevOps Mühendisi ne iş yapar?",
-    "cevap": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar. Başlıca işleri: otomatik yayınlama sistemleri kurar; uygulamanın sağlığını izler; hataları hızla bulup çözer."
+    "soru": "DevOps mühendisi ne iş yapar?",
+    "cevap": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir. Başlıca işleri: yazılımı yayına alan otomatik süreçleri kurmak; sunucuları ve bulut sistemlerini izlemek; sorun çıktığında sistemi hızla düzeltmek."
    },
    {
-    "soru": "DevOps Mühendisi nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi ya da Mesleki ve Teknik Anadolu Lisesi (4 yıl) → Bilgisayar Mühendisliği ya da Yazılım Mühendisliği (lisans) (4 yıl)."
+    "soru": "DevOps mühendisi nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Bilgisayar Mühendisliği (4 yıl). Toplam 2 eğitim yolu var; giriş koşullarıyla birlikte “Eğitim yolları” bölümünde."
    },
    {
-    "soru": "DevOps Mühendisi olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi, Mesleki ve Teknik Anadolu Lisesi."
+    "soru": "DevOps mühendisi olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
    },
    {
-    "soru": "DevOps Mühendisi için hangi beceriler gerekir?",
-    "cevap": "Programlama, Sistem bilgisi, Problem çözme, İletişim, Otomasyon."
+    "soru": "DevOps mühendisi olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Bilgisayar Mühendisliği 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "DevOps mühendisi mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
-   "name": "DevOps Mühendisi",
-   "description": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
-   "responsibilities": "Otomatik yayınlama sistemleri kurar; Uygulamanın sağlığını izler; Hataları hızla bulup çözer",
-   "skills": "Programlama, Sistem bilgisi, Problem çözme, İletişim, Otomasyon"
+   "@id": "https://www.meslekizi.com/meslekler/devops-muhendisi#meslek",
+   "name": "DevOps mühendisi",
+   "description": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir.",
+   "responsibilities": "Yazılımı yayına alan otomatik süreçleri kurmak; Sunucuları ve bulut sistemlerini izlemek; Sorun çıktığında sistemi hızla düzeltmek",
+   "url": "https://www.meslekizi.com/meslekler/devops-muhendisi"
   },
   "ilgili_meslekler": {
    "Bilgisayar ve teknoloji alanındaki diğer meslekler": [
+    "adli-bilisim-uzmani",
     "bilgisayar-muhendisi",
     "bilgisayar-teknik-servis",
-    "yapay-zeka-uzmani",
-    "siber-guvenlik-uzmani",
-    "robotik-muhendisi",
-    "veri-bilimci"
+    "fintek-uzmani",
+    "forward-deployed-engineer",
+    "istatistikci"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
-    "yazilim-gelistirici",
-    "ag-ve-sistem-teknikeri"
+    "ag-ve-sistem-teknikeri",
+    "veri-merkezi-teknisyeni",
+    "endustriyel-otomasyon-teknisyeni",
+    "elektrik-elektronik-muhendisi",
+    "mekatronik-muhendisi"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Yazılım ve teknoloji şirketleri",
-   "Bankalar",
-   "E-ticaret şirketleri"
+   "Yazılım şirketi",
+   "Teknoloji ofisi",
+   "Teknopark"
   ],
-  "gozlem_aciklamasi": "Bir yazılım ya da teknoloji ekibinde, bir sorunun nasıl çözüldüğünü ekran başında izlersin.",
+  "gozlem_aciklamasi": "Bir ekibin planlama toplantısına, problem çözme sürecine ve günlük çalışmasına eşlik edersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Otomatik yayınlama sistemleri kurar"
+    "ne": "Yazılımı yayına alan otomatik süreçleri kurmak"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Uygulamanın sağlığını izler"
+    "ne": "Sunucuları ve bulut sistemlerini izlemek"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Hataları hızla bulup çözer"
+    "ne": "Sorun çıktığında sistemi hızla düzeltmek"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
+  "rozetler": [],
   "kategori": "Bilgisayar ve teknoloji",
-  "ad": "DevOps Mühendisi",
-  "kisa": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar."
+  "ad": "DevOps mühendisi",
+  "kisa": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir."
  }
 }

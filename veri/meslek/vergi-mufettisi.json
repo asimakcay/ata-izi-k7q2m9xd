@@ -1,231 +1,265 @@
 {
  "id": "vergi-mufettisi",
- "ad": "Vergi Müfettişi",
- "katalogDurumu": "okul-eki",
+ "ad": "Vergi müfettişi",
+ "katalogDurumu": "arastirildi",
  "esAnlamlilar": [
-  "vergi denetmeni"
+  "vergi mufettisi",
+  "vergi denetmeni",
+  "maliye mufettisi",
+  "hesap uzmani"
  ],
- "soruKategoriId": "finans-muhasebe",
+ "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
-  "hukuk-guvenlik-toplum",
-  "is-ticaret-girisimcilik"
+  "is-ticaret-girisimcilik",
+  "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "analiz-sayisal": 65,
-  "detay-hassasiyet": 75,
-  "duzen-belirsizlik": 75,
-  "iletisim-ikna": 45,
-  "akademik-yuk": 55
+  "akademik-yuk": 80,
+  "analiz-sayisal": 85,
+  "detay-hassasiyet": 95,
+  "insanla-temas": 40,
+  "iletisim-ikna": 55,
+  "risk-sorumluluk": 85,
+  "duzen-belirsizlik": 40
  },
- "kisaTanim": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
+ "kisaTanim": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler.",
  "gunlukIsler": [
-  "Hesap ve belgeleri inceler",
-  "Hata ya da usulsüzlük arar",
-  "Rapor hazırlar"
+  "Muhasebe kayıtlarını ve belgeleri incelemek",
+  "Vergi mevzuatına göre değerlendirme yapmak",
+  "Denetim sonucunu rapora dönüştürmek"
  ],
  "calismaKosullari": [
-  "Şirketlerin defter ve kayıtları incelenir",
-  "Görev için başka şehirlere gidilebilir"
+  "Devlet kurumunda çalışma",
+  "Denetim için farklı şehirlere gidilebilir",
+  "Dikkat, titizlik ve tarafsızlık çok önemlidir"
  ],
  "rotaIdleri": [
-  "vergi-mufettisi-rota-1"
+  "vergi-mufettisi-bolum-1",
+  "vergi-mufettisi-bolum-2"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
-   "id": "hukuk-guvenlik-toplum",
-   "ad": "Hukuk, Güvenlik ve Toplum"
-  },
-  {
    "id": "is-ticaret-girisimcilik",
    "ad": "İş, Ticaret ve Girişimcilik"
+  },
+  {
+   "id": "hukuk-guvenlik-toplum",
+   "ad": "Hukuk, Güvenlik ve Toplum"
   }
  ],
  "soru_kategorisi": {
-  "id": "finans-muhasebe",
-  "ad": "Finans ve muhasebe"
+  "id": "hukuk-adalet",
+  "ad": "Hukuk ve adalet"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "vergi-mufettisi",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Kamu kurumunda çalışan vergi müfettişliğine genellikle sınavla girilir; hukuk, iktisat ya da işletme gibi bölümlerden mezunlar başvurabilir.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Veri analizi ve elektronik denetim araçları yaygınlaşıyor; bulguları yorumlayıp rapora dökmek müfettişe ait.",
+  "future_outlook_short": "Vergi düzeninin sürmesi için denetim hizmetleri her dönem gerekli.",
+  "standout_actions": [
+   "Muhasebe, vergi hukuku ve iktisat derslerini sağlam çalış.",
+   "Veri analizi ve tablolama araçlarını öğren.",
+   "Sistemli, dikkatli ve tarafsız çalışma alışkanlığı kazan."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Dosya ve veri inceleme",
+    "share": "%40",
+    "detail": "Kayıtları ve beyanları inceler."
+   },
+   {
+    "label": "Yerinde inceleme",
+    "share": "%25",
+    "detail": "İşletmeleri ziyaret edip belge ve kayıtları kontrol eder."
+   },
+   {
+    "label": "Rapor yazma",
+    "share": "%25",
+    "detail": "Bulguları açık ve belgeli bir raporla yazar."
+   },
+   {
+    "label": "Bilgilendirme",
+    "share": "%10",
+    "detail": "Mükellefle görüşür, süreci anlatır."
+   }
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "vergi-mufettisi-rota-1",
+   "id": "vergi-mufettisi-bolum-1",
    "meslekId": "vergi-mufettisi",
-   "ad": "Lise → Lisans → Müfettişlik sınavı",
+   "ad": "Lise → Maliye",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "programAdi": "Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "sosyal-bilimler-lisesi",
-      "imam-hatip-lisesi"
+      "anadolu-lisesi"
      ]
     },
     {
      "sira": 2,
      "seviye": "lisans",
-     "programAdi": "İktisat ya da İşletme ya da Maliye ya da Hukuk ya da Muhasebe (lisans)",
+     "programAdi": "Maliye (lisans)",
      "sureYil": 4,
      "girisKosulu": "YKS (eşit ağırlık puan türü)",
-     "kazanilanUnvanBelge": "Lisans diploması"
-    },
-    {
-     "sira": 3,
-     "seviye": "sertifika",
-     "programAdi": "Müfettişlik sınavı",
-     "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "kazanilanUnvanBelge": "Maliye mezunu"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "Vergi Müfettişi olarak çalışanların çoğu bu lisans programlarından gelir.",
+   "nedenOnerildi": "Vergi müfettişi mesleğine en doğrudan Maliye lisans programından ulaşılır; programa eşit ağırlık puanla öğrenci alınır.",
+   "uyarilar": [
+    "Vergi müfettişi olmak için üniversiteden sonra kamu giriş sınavı ve yeterlik aşamaları gerekir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "vergi-mufettisi-bolum-2",
+   "meslekId": "vergi-mufettisi",
+   "ad": "Lise → İktisat",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İktisat (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (eşit ağırlık puan türü)",
+     "kazanilanUnvanBelge": "İktisat mezunu"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Vergi müfettişi mesleğine en doğrudan İktisat lisans programından ulaşılır; programa eşit ağırlık puanla öğrenci alınır.",
    "uyarilar": [],
-   "kaynakIds": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/vergi-mufettisi.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Dikkat",
-  "Analiz",
-  "Matematik",
-  "Hukuk bilgisi",
-  "Tarafsızlık"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/vergi-mufettisi",
   "seo": {
-   "title": "Vergi Müfettişi: Ne İş Yapar?",
-   "description": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
-   "og:title": "Vergi Müfettişi: Ne İş Yapar?",
-   "og:description": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
-   "og:image": null,
-   "canonical": null
+   "title": "Vergi müfettişi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Vergi müfettişi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/vergi-mufettisi.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/vergi-mufettisi"
   },
-  "bolumler": [
-   {
-    "baslik": "Vergi Müfettişi nedir?",
-    "satirlar": [
-     "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
-     "Alan",
-     "Finans ve muhasebe",
-     "Eğitim yolu",
-     "Lise → Lisans → Müfettişlik sınavı",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Hesap ve belgeleri inceler",
-     "Hata ya da usulsüzlük arar",
-     "Rapor hazırlar",
-     "Çalışma koşulları",
-     "Şirketlerin defter ve kayıtları incelenir",
-     "Görev için başka şehirlere gidilebilir",
-     "Gereken beceriler",
-     "Dikkat, Analiz, Matematik, Hukuk bilgisi, Tarafsızlık"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Lisans → Müfettişlik sınavı"
-    ]
-   },
-   {
-    "baslik": "Vergi Müfettişi hakkında sık sorulan sorular",
-    "satirlar": [
-     "Vergi Müfettişi ne iş yapar?",
-     "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler. Başlıca işleri: hesap ve belgeleri inceler; hata ya da usulsüzlük arar; rapor hazırlar.",
-     "Vergi Müfettişi nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İktisat ya da İşletme ya da Maliye ya da Hukuk ya da Muhasebe (lisans) (4 yıl) → Müfettişlik sınavı.",
-     "Vergi Müfettişi olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
-     "Vergi Müfettişi için hangi beceriler gerekir?",
-     "Dikkat, Analiz, Matematik, Hukuk bilgisi, Tarafsızlık."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
-    "soru": "Vergi Müfettişi ne iş yapar?",
-    "cevap": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler. Başlıca işleri: hesap ve belgeleri inceler; hata ya da usulsüzlük arar; rapor hazırlar."
+    "soru": "Vergi müfettişi ne iş yapar?",
+    "cevap": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler. Başlıca işleri: muhasebe kayıtlarını ve belgeleri incelemek; vergi mevzuatına göre değerlendirme yapmak; denetim sonucunu rapora dönüştürmek."
    },
    {
-    "soru": "Vergi Müfettişi nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → İktisat ya da İşletme ya da Maliye ya da Hukuk ya da Muhasebe (lisans) (4 yıl) → Müfettişlik sınavı."
+    "soru": "Vergi müfettişi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → Maliye (4 yıl). Toplam 2 eğitim yolu var; giriş koşullarıyla birlikte “Eğitim yolları” bölümünde."
    },
    {
-    "soru": "Vergi Müfettişi olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+    "soru": "Vergi müfettişi olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi yer alır."
    },
    {
-    "soru": "Vergi Müfettişi için hangi beceriler gerekir?",
-    "cevap": "Dikkat, Analiz, Matematik, Hukuk bilgisi, Tarafsızlık."
+    "soru": "Vergi müfettişi olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Maliye 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "Vergi müfettişi mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
-   "name": "Vergi Müfettişi",
-   "description": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
-   "responsibilities": "Hesap ve belgeleri inceler; Hata ya da usulsüzlük arar; Rapor hazırlar",
-   "skills": "Dikkat, Analiz, Matematik, Hukuk bilgisi, Tarafsızlık"
+   "@id": "https://www.meslekizi.com/meslekler/vergi-mufettisi#meslek",
+   "name": "Vergi müfettişi",
+   "description": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler.",
+   "responsibilities": "Muhasebe kayıtlarını ve belgeleri incelemek; Vergi mevzuatına göre değerlendirme yapmak; Denetim sonucunu rapora dönüştürmek",
+   "url": "https://www.meslekizi.com/meslekler/vergi-mufettisi"
   },
   "ilgili_meslekler": {
-   "Finans ve muhasebe alanındaki diğer meslekler": [
-    "muhasebeci",
-    "bankaci",
-    "ekonomist",
-    "finans-analisti",
-    "sigorta-uzmani",
-    "aktuer"
+   "Hukuk ve adalet alanındaki diğer meslekler": [
+    "adliye-kalem-gorevlisi",
+    "arabulucu",
+    "avukat",
+    "hakim",
+    "kamu-yoneticisi",
+    "kisisel-veri-koruma-uzmani"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
-    "mali-musavir"
+    "muhasebeci",
+    "mali-musavir",
+    "ekonomist",
+    "finans-analisti",
+    "istatistikci",
+    "dis-ticaret-uzmani"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Hazine ve Maliye Bakanlığına bağlı Vergi Denetim Kurulu"
+   "Hukuk bürosu",
+   "Adliye",
+   "Kurum hukuk birimi"
   ],
-  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
+  "gozlem_aciklamasi": "Dosya hazırlığından duruşmaya, hukukçuların bir gününü yakından görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Hesap ve belgeleri inceler"
+    "ne": "Muhasebe kayıtlarını ve belgeleri incelemek"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Hata ya da usulsüzlük arar"
+    "ne": "Vergi mevzuatına göre değerlendirme yapmak"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Rapor hazırlar"
+    "ne": "Denetim sonucunu rapora dönüştürmek"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
-  "kategori": "Finans ve muhasebe",
-  "ad": "Vergi Müfettişi",
-  "kisa": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler."
+  "rozetler": [],
+  "kategori": "Hukuk ve adalet",
+  "ad": "Vergi müfettişi",
+  "kisa": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler."
  }
 }

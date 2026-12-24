@@ -204,14 +204,17 @@
     }
 
     // ---- Tanışma (A/B) yardımcıları ----
-    /** kesif.te: tanışma cevaplarını [{soru, secenek, diger}] listesine çevirir. {k1:'a', ...} */
+    /** kesif.re: tanışma cevaplarını [{soru, secenek, diger, ikisi, agirlik}] listesine çevirir. {k1:'a'|'b'|'ab', ...}
+     *  24 Aralık 2026: 'ab' = "Her ikisi de" → iki seçeneğin yetkinlik/ilgi yönleri birleşir, ağırlık 0,75 (kesif.ne, kesif.m). */
+    const IKISI_AGIRLIK = 0.75;
     function tanimaListesi(tanima) {
       if (!tanima) return [];
       return K_SORULARI.flatMap((q) => {
         const n = tanima[q.id]; if (!n) return [];
         const A = { eksen: q.a_etki.eksen, yetkinlikler: q.a_etki.yetkinlikler, ilgiYonleri: q.a_etki.ilgi_yonleri };
         const B = { eksen: q.b_etki.eksen, yetkinlikler: q.b_etki.yetkinlikler, ilgiYonleri: q.b_etki.ilgi_yonleri };
-        return [{ soru: q, secenek: n === 'a' ? A : B, diger: n === 'a' ? B : A }];
+        if (n === 'ab') { const E = { yetkinlikler: [...new Set([...A.yetkinlikler, ...B.yetkinlikler])], ilgiYonleri: [...new Set([...A.ilgiYonleri, ...B.ilgiYonleri])] }; return [{ soru: q, secenek: E, diger: E, ikisi: true, agirlik: IKISI_AGIRLIK }]; }
+        return [{ soru: q, secenek: n === 'a' ? A : B, diger: n === 'a' ? B : A, ikisi: false, agirlik: 1 }];
       });
     }
 
@@ -232,13 +235,22 @@
     function profilKademe(e) { return Math.min(5, Math.max(1, Math.ceil(e / 20))); }
     const stilF = (e, t) => { const n = (e + STIL_YUMUSAK) / (e + t + 0.04); return Math.min(95, Math.max(5, 50 + (n - 0.5) * 100 * STIL_KAZANC)); };
     function stilL(tanima, sol, sag) {
-      const i = tanimaListesi(tanima).filter((e) => e.secenek.eksen === sol || e.secenek.eksen === sag);
-      if (i.length === 0) return null;
-      let a = i.filter((e) => e.secenek.eksen === sol).length, o = i.length - a, s = 0, c = 0;
-      for (const [e, ek] of Object.entries(K_EK)) { const x = tanima && tanima[e]; if (x) { if (ek[x].includes(sol)) s += K_EK_AGIRLIK; if (ek[x].includes(sag)) c += K_EK_AGIRLIK; } }
-      a += s; o += c;
-      const l = i[i.length - 1].secenek.eksen === sol;
-      return { sol: (a / (a + o)) * 100, egilimSol: s === c ? l : s > c };
+      // 24 Aralık 2026: stil eksenleri doğrudan tanışma sorularından okunur; "Her ikisi de" iki tarafa yarım sayılır.
+      let i = 0, a = 0, o = 0, son = null;
+      for (const q of K_SORULARI) {
+        if (![q.a_etki.eksen, q.b_etki.eksen].some((e) => e === sol || e === sag)) continue;
+        const x = tanima && tanima[q.id];
+        if (x) {
+          o += 1;
+          if (x === 'ab') { i += 0.5; a += 0.5; continue; }
+          if ((x === 'a' ? q.a_etki : q.b_etki).eksen === sol) { i += 1; son = true; } else { a += 1; son = false; }
+        }
+      }
+      if (o === 0) return null;
+      let s = 0, c = 0;
+      for (const [e, ek] of Object.entries(K_EK)) { const x = tanima && tanima[e]; if (x && x !== 'ab') { if (ek[x].includes(sol)) s += K_EK_AGIRLIK; if (ek[x].includes(sag)) c += K_EK_AGIRLIK; } }
+      i += s; a += c;
+      return { sol: (i / (i + a)) * 100, egilimSol: s === c ? (son ?? true) : s > c };
     }
     function stilR(e, t) {
       const n = e - 50, r = Math.abs(n), i = r < 0.5 ? t : n > 0;
@@ -257,27 +269,32 @@
       t.forEach(({ d, i }, k) => { const a = k < YETKINLIK_TAVAN.length ? YETKINLIK_TAVAN[k] : k === t.length - 1 ? YSON : k === 3 ? Y4 : k === 4 ? Y5 : YDIGER; n[i] = Math.round(Math.min(100, Math.max(d, a))); });
       return n;
     }
-    function profilHesapla(duzeyler, tanima, yalnizTanima) {
+    function yetkinlikHam(duzeyler, a, yalnizTanima) {
       const i = {};
       for (const { id } of YETKINLIKLER) {
         let n = 0, r = 0;
         for (const x of duzeyler) { const t = W_ALAN * (V[x.alan][id] ?? 0) + W_BOYUT * (Y[x.boyut][id] ?? 0); n += t * x.duzey; r += t; }
         i[id] = r > 0 ? n / r : 0;
       }
-      const a = tanimaListesi(tanima);
       for (const { id } of YETKINLIKLER) {
         const t = a.filter((e) => e.secenek.yetkinlikler.includes(id) || e.diger.yetkinlikler.includes(id)).length;
         if (t === 0) continue;
-        const n = a.filter((e) => e.secenek.yetkinlikler.includes(id)).length;
+        const n = a.filter((e) => e.secenek.yetkinlikler.includes(id)).reduce((s, e) => s + e.agirlik, 0);
         i[id] = yalnizTanima ? n / t : 0.75 * i[id] + (n / t) * K_YETKINLIK_PAYI;
       }
+      return i;
+    }
+    function profilHesapla(duzeyler, tanima, yalnizTanima) {
+      const a = tanimaListesi(tanima);
+      const i = yetkinlikHam(duzeyler, a, yalnizTanima);
       const o = Math.max(...Object.values(i), 1e-4);
       const s = (id) => a.some((e) => e.secenek.yetkinlikler.includes(id) || e.diger.yetkinlikler.includes(id));
       const c = YETKINLIKLER.filter((e) => !yalnizTanima || s(e.id));
       const l = yetkinlikTabani(c.map((e) => Math.min(100, 100 * (0.55 * i[e.id] + 0.45 * (i[e.id] / o)))));
       const yet = c.map((e, k) => ({ ...e, deger: l[k] }));
       const [Yd, Ad, Td, Dd, Gd, Pd] = ['Y', 'A', 'T', 'D', 'G', 'P'].map((b) => { const n = duzeyler.filter((x) => x.boyut === b); return n.length > 0 ? mean(...n.map((e) => e.duzey)) : 0; });
-      const S = i, D = ICERIK.stil_eksenleri;
+      // 24 Aralık 2026: stil eksenleri "Her ikisi de" cevapları dışarıda bırakılarak hesaplanan yetkinliklerden kurulur.
+      const S = a.some((e) => e.ikisi) ? yetkinlikHam(duzeyler, a.filter((e) => !e.ikisi), yalnizTanima) : i, D = ICERIK.stil_eksenleri;
       const C = [
         eksenKur(D[0], mean(S.analitik, S.teknoloji, S.el), mean(S.insan, S.iletisim), tanima),
         eksenKur(D[1], mean(Yd, S.el, S.fiziksel), mean(Td, Ad, Gd), tanima),
@@ -315,7 +332,7 @@
       const _ = ILGI_YONLERI.map((b) => {
         let n = 0, r = 0;
         for (const { soru: q, secenek: s } of p) if (!s.belirsiz) { r += Math.max(0, ...q.options.map((o) => o.boyutPuanlari?.[b.id] ?? 0)); n += s.boyutPuanlari?.[b.id] ?? 0; }
-        for (const { secenek: s, diger: d } of tanimaListesi(tanima)) if (s.ilgiYonleri.includes(b.id) || d.ilgiYonleri.includes(b.id)) { r += 1; if (s.ilgiYonleri.includes(b.id)) n += 1; }
+        for (const { secenek: s, diger: d, agirlik: ag } of tanimaListesi(tanima)) if (s.ilgiYonleri.includes(b.id) || d.ilgiYonleri.includes(b.id)) { r += 1; if (s.ilgiYonleri.includes(b.id)) n += 1 * ag; }
         return { boyut: b, ham: n, ulasilabilir: r, oran: g && r > 0 ? n / r : null, durum: 'veri-yok' };
       });
       const v = _.filter((e) => e.oran !== null), y = v.length > 0 ? Math.max(...v.map((e) => e.oran)) : 0;
@@ -352,8 +369,8 @@
         const e = b.map((z) => `“${z.boyut.ad}”`); let t;
         if (b.length === 3) { P = `${trUpper(b[0].boyut.kisa)}, ${b[1].boyut.kisa} ve ${b[2].boyut.kisa} ilgini çekiyor.`; t = `${listeBirlestir(e)} yönleri ${M ? 'eşit' : 'birbirine yakın'} puan aldı; hiçbiri diğerlerinden öne çıkmadı.`; }
         else if (b.length > 3) { const d = SAYI_YAZI[b.length] ?? String(b.length); P = `${trUpper(d)} farklı yön ilgini çekiyor.`; t = `Cevapların ${d} farklı yönde ${M ? 'eşit' : 'benzer'} ölçüde toplandı; hiçbiri diğerlerinden öne çıkmadı.`; }
-        else { P = 'İlgilerin henüz tek bir yönde belirginleşmedi.'; t = 'Hiçbir yön diğerlerinden belirgin biçimde öne çıkmadı.'; }
-        F = [t, 'Bu bir eksiklik değil: farklı etkinlikleri denemek ilgilerini netleştirir.', j, N].filter(Boolean).join(' ');
+        else { P = 'İlgilerin geniş; henüz tek bir yönde belirginleşmedi.'; t = 'Hiçbir yön diğerlerinden belirgin biçimde öne çıkmadı.'; }
+        F = [t, 'Bu bir eksiklik değil, bu yaşta yaygın bir durum: farklı etkinlikleri denemek ilgilerini netleştirir.', j, N].filter(Boolean).join(' ');
       }
       return { soruSayisi: sorular.length, yanitSayisi: m, gecilenSayisi: C, tamam: C === 0, boyutlar: _, oneCikanlar: w, baslik: P, aciklama: F, kanitlar: E };
     }
@@ -387,30 +404,49 @@
     /** Tanışma cevapları ile meslek boyut profili uyumu (0..100) ya da null. */
     function tanimaUyumu(tanima, profil) {
       if (!tanima || !profil) return null; let n = 0, r = 0, i = 0;
-      for (const a of K_IDLERI) { const o = tanima[a]; if (!o) continue; const s = tanimaMeslekEtkisi(K_CUBUK[a], profil); if (s !== null) { n += 1; r += Math.abs(s); i += o === 'a' ? s : -s; } }
+      for (const a of K_IDLERI) { const o = tanima[a]; if (!o) continue; const s = tanimaMeslekEtkisi(K_CUBUK[a], profil); if (s !== null) { n += 1; r += Math.abs(s); i += o === 'a' ? s : o === 'b' ? -s : 0; } }
       return n < TANIMA_MIN_SORU || r < TANIMA_MIN_TOPLAM_ETKI ? null : Math.round(50 + (50 * i) / r);
     }
     /** Bir mesleğin keşif yüzdesi. kategori: meslek_kesfi.kategoriler[i]; r: kategori.meslekler[j] (puanlar). */
+    /** kesif.I: 15 Aralık 2026'dan beri 4 sorunun bir kısmı yanıtlanmadıysa "ön puan" hesaplanır (24 Aralık'ta aynı). */
     function meslekUyumu(kategori, r, cevaplar, tanima, cubuklar) {
-      const { enYuksekToplam: s, yuzdeAdimi: c } = KESIF.puanlama; let l = 0;
-      for (const q of kategori.sorular) { const e = secenekSec(q, cevaplar), n = e === null ? undefined : r.puanlar[q.id]?.[e]; if (n === undefined) return { meslekId: r.meslekId, hamPuan: null, yuzde: null }; l += n; }
-      const u = Math.round(((l / s) * 100) / c) * c, d = meslekById.get(r.meslekId)?.boyutProfili;
-      const f = tanimaUyumu(tanima, d), p = cubukUyumu(cubuklar, d); let m;
-      if (p !== null) { const e = [{ deger: u, pay: KESIF_AG_TEST }, ...(f === null ? [] : [{ deger: f, pay: KESIF_AG_TANIMA }]), { deger: p, pay: KESIF_AG_CUBUK }]; const t = e.reduce((a, b) => a + b.pay, 0); m = Math.round(e.reduce((a, b) => a + b.deger * b.pay, 0) / t); }
-      else m = f === null ? u : Math.round(u * 0.6 + f * 0.4);
-      return { meslekId: r.meslekId, hamPuan: l, yuzde: m, testYuzdesi: u, tanimaUyumu: f, cubukUyumu: p };
+      const { enYuksekToplam: s, yuzdeAdimi: c } = KESIF.puanlama;
+      const l0 = kategori.sorular.length; let u0 = 0, d = 0;
+      for (const q of kategori.sorular) { const e = secenekSec(q, cevaplar), n = e === null ? undefined : r.puanlar[q.id]?.[e]; if (n !== undefined) { u0 += n; d += 1; } }
+      const f0 = d === l0;
+      const p0 = d === 0 ? undefined : Math.round(((u0 / ((s / l0) * d)) * 100) / c) * c;
+      const bp = meslekById.get(r.meslekId)?.boyutProfili;
+      const h = tanimaUyumu(tanima, bp), g = cubukUyumu(cubuklar, bp); let m;
+      if (f0) {
+        if (g !== null) { const e = [{ deger: p0, pay: KESIF_AG_TEST }, ...(h === null ? [] : [{ deger: h, pay: KESIF_AG_TANIMA }]), { deger: g, pay: KESIF_AG_CUBUK }]; const t = e.reduce((a, b) => a + b.pay, 0); m = Math.round(e.reduce((a, b) => a + b.deger * b.pay, 0) / t); }
+        else m = h === null ? p0 : Math.round(p0 * 0.6 + h * 0.4);
+      } else {
+        const e = d / l0;
+        const t = [...(p0 === undefined ? [] : [{ deger: p0, pay: (g === null ? 0.6 : KESIF_AG_TEST) * e }]), ...(h === null ? [] : [{ deger: h, pay: g === null ? 0.4 : KESIF_AG_TANIMA }]), ...(g === null ? [] : [{ deger: g, pay: KESIF_AG_CUBUK }])];
+        const n = t.reduce((a, b) => a + b.pay, 0);
+        m = n > 0 ? Math.round(t.reduce((a, b) => a + b.deger * b.pay, 0) / n) : null;
+        if (m === null) return { meslekId: r.meslekId, hamPuan: null, yuzde: null };
+      }
+      return { meslekId: r.meslekId, hamPuan: f0 ? u0 : null, yuzde: m, testYuzdesi: p0, tanimaUyumu: h, cubukUyumu: g, ...(f0 ? {} : { cevapSayisi: d }) };
     }
     /** 4 soruluk meslek keşfi sonucu: hedef meslek + aynı kategorideki diğer meslekler (yüzdeye göre). */
     function meslekKesfiSonucu(soruKategoriId, hedefMeslekId, cevaplar, tanima, cubuklar) {
       const k = kategoriById.get(soruKategoriId); if (!k) return null;
+      const c = k.sorular.map((q) => ({ soru: q, secenekId: secenekSec(q, cevaplar) }));
       const h = k.meslekler.filter((e) => { const t = meslekById.get(e.meslekId); return t !== undefined && t.katalogDurumu !== 'taslak'; }).map((e) => meslekUyumu(k, e, cevaplar, tanima, cubuklar));
       const hedef = h.find((e) => e.meslekId === hedefMeslekId) ?? null;
-      const tamam = k.sorular.every((q) => secenekSec(q, cevaplar) !== null);
-      const dolayli = k.sorular.filter((q) => { const t = secenekSec(q, cevaplar); return t !== null && t === q.dolayliSecenekId; }).length;
-      return { hedef, digerleri: h.filter((e) => e.meslekId !== hedefMeslekId).sort((a, b) => (b.yuzde ?? -1) - (a.yuzde ?? -1)), tamam, kararsizSayisi: k.sorular.filter((q) => cevaplar.some((e) => e.questionId === q.id && e.optionId === UNDECIDED)).length, dolayliSecimSayisi: dolayli, farkliTercihNotu: tamam && dolayli >= 2, uyumluNotu: tamam && hedef?.yuzde != null && hedef.yuzde >= 70 };
+      const tamam = c.every((e) => e.secenekId !== null);
+      const dolayli = c.filter((e) => e.secenekId !== null && e.secenekId === e.soru.dolayliSecenekId).length;
+      const kayit = k.meslekler.find((e) => e.meslekId === hedefMeslekId);
+      return { hedef, digerleri: h.filter((e) => e.meslekId !== hedefMeslekId).sort((a, b) => (b.yuzde ?? -1) - (a.yuzde ?? -1)), tamam,
+        cevaplananSayisi: c.filter((e) => e.secenekId !== null).length, soruSayisi: k.sorular.length,
+        secilenCevaplar: c.flatMap(({ secenekId: t, soru: q }) => { const n = q.secenekler.find((x) => x.id === t)?.text; return n ? [n] : []; }),
+        cevapPuanlari: c.flatMap(({ soru: q, secenekId: t }) => { const n = q.secenekler.find((x) => x.id === t)?.text; const r = t === null ? undefined : kayit?.puanlar[q.id]?.[t]; const i = q.secenekler.find((x) => x.id === t)?.iliskili ?? false; return n && r !== undefined ? [{ metin: n, puan: r, alanlaIlgili: i }] : []; }),
+        kararsizSayisi: k.sorular.filter((q) => cevaplar.some((e) => e.questionId === q.id && e.optionId === UNDECIDED)).length, dolayliSecimSayisi: dolayli, farkliTercihNotu: tamam && dolayli >= 2, uyumluNotu: tamam && hedef?.yuzde != null && hedef.yuzde >= 70 };
     }
     /** Yüzde -> kademe etiketi (k()). 5 üzerinden puan: >=4 uyumlu, 3 orta, aksi uyumsuz. */
-    const puanKademesi = (e) => (e >= 4 ? 'uyumlu' : e === 3 ? 'orta' : 'uyumsuz');
+    /** kesif.A: 5 üzerinden puan. 15 Aralık 2026'dan beri: >=4 uyumlu; alanla ilgili seçenekte 3 de uyumlu; >=2 orta; aksi 'az'. */
+    const puanKademesi = (e, alanlaIlgili) => (e >= 4 ? 'uyumlu' : alanlaIlgili ? (e >= 3 ? 'uyumlu' : 'orta') : e >= 2 ? 'orta' : 'az');
 
     return { sabitler: { UNDECIDED, OLCEK_EN_YUKSEK, GOREV_SAYISI, ADAY_SAYISI, GOREV_SECIM_AGIRLIGI, ALAN_ESIGI_PUAN, MIN_YUZDE_ESIK, GENEL_SORU_SAYISI },
       karistir, cubukYonleri, olcekSorusu, gorevSorusu, genelCozum: genelCozumDogru, genelPuanlari, genelTercihleri, genelSonuc, adaylariSec: adaylar_,

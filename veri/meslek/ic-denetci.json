@@ -1,0 +1,257 @@
+{
+ "id": "ic-denetci",
+ "ad": "İç denetçi",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "ic denetci",
+  "ic denetim uzmani",
+  "denetci",
+  "ic denetim"
+ ],
+ "soruKategoriId": "finans-muhasebe",
+ "ilgiKategoriIds": [
+  "is-ticaret-girisimcilik"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "analiz-sayisal": 82,
+  "detay-hassasiyet": 92,
+  "duzen-belirsizlik": 80,
+  "iletisim-ikna": 60,
+  "akademik-yuk": 70,
+  "insanla-temas": 45
+ },
+ "kisaTanim": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar.",
+ "gunlukIsler": [
+  "Kurum süreçlerini ve kayıtlarını incelemek",
+  "Riskli noktaları belirleyip test etmek",
+  "Bulguları yönetim için rapora dökmek"
+ ],
+ "calismaKosullari": [
+  "Şirket ve bankaların denetim birimlerinde çalışma",
+  "Rapor ve analiz ağırlıklıdır",
+  "Tarafsız ve güvenilir olmak gerekir"
+ ],
+ "rotaIdleri": [
+  "ic-denetci-bolum-1",
+  "ic-denetci-bolum-2"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "is-ticaret-girisimcilik",
+   "ad": "İş, Ticaret ve Girişimcilik"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "finans-muhasebe",
+  "ad": "Finans ve muhasebe"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "ic-denetci",
+  "competition_level": "orta",
+  "competition_label": "Dengeli Talep",
+  "competition_note": "Kurumların süreçlerini bağımsız değerlendiren iç denetim, özellikle büyük şirket ve bankalarda yer alır; sertifikalar öne çıkarır.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Veri analizi araçları denetimi hızlandırıyor; riski yorumlamak ve öneri geliştirmek denetçiye ait.",
+  "future_outlook_short": "Kurumlar risk ve uyum konusuna önem verdikçe iç denetime ihtiyaç sürüyor.",
+  "standout_actions": [
+   "Muhasebe, finans ve risk yönetimi konularında temelini sağlamlaştır.",
+   "Veri analizi için tablolama ve temel istatistik becerisi kazan.",
+   "Bulgularını nazik ama net bir dille yazma ve sunma alışkanlığı geliştir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Risk değerlendirme",
+    "share": "%25",
+    "detail": "Hangi süreçlerin öncelikle incelenmesi gerektiğini belirler."
+   },
+   {
+    "label": "İnceleme ve test",
+    "share": "%40",
+    "detail": "Kayıtları ve süreçleri kontrol eder."
+   },
+   {
+    "label": "Rapor yazma",
+    "share": "%20",
+    "detail": "Bulguları ve önerileri yönetime sunar."
+   },
+   {
+    "label": "Görüşmeler",
+    "share": "%15",
+    "detail": "Birim çalışanlarıyla süreçleri konuşur."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "ic-denetci-bolum-1",
+   "meslekId": "ic-denetci",
+   "ad": "Lise → İşletme",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "İşletme (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (eşit ağırlık puan türü)",
+     "kazanilanUnvanBelge": "İşletme mezunu"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İç denetçi mesleğine en doğrudan İşletme lisans programından ulaşılır; programa eşit ağırlık puanla öğrenci alınır.",
+   "uyarilar": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  },
+  {
+   "id": "ic-denetci-bolum-2",
+   "meslekId": "ic-denetci",
+   "ad": "Lise → Maliye",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Maliye (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (eşit ağırlık puan türü)",
+     "kazanilanUnvanBelge": "Maliye mezunu"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İç denetçi mesleğine en doğrudan Maliye lisans programından ulaşılır; programa eşit ağırlık puanla öğrenci alınır.",
+   "uyarilar": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/ic-denetci.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/ic-denetci",
+  "seo": {
+   "title": "İç denetçi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar.",
+   "og:title": "İç denetçi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/ic-denetci.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/ic-denetci"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "İç denetçi ne iş yapar?",
+    "cevap": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar. Başlıca işleri: kurum süreçlerini ve kayıtlarını incelemek; riskli noktaları belirleyip test etmek; bulguları yönetim için rapora dökmek."
+   },
+   {
+    "soru": "İç denetçi nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → İşletme (4 yıl). Toplam 2 eğitim yolu var; giriş koşullarıyla birlikte “Eğitim yolları” bölümünde."
+   },
+   {
+    "soru": "İç denetçi olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "İç denetçi olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: İşletme 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "İç denetçi mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/ic-denetci#meslek",
+   "name": "İç denetçi",
+   "description": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar.",
+   "responsibilities": "Kurum süreçlerini ve kayıtlarını incelemek; Riskli noktaları belirleyip test etmek; Bulguları yönetim için rapora dökmek",
+   "url": "https://www.meslekizi.com/meslekler/ic-denetci"
+  },
+  "ilgili_meslekler": {
+   "Finans ve muhasebe alanındaki diğer meslekler": [
+    "aktuer",
+    "bankaci",
+    "ekonomist",
+    "finans-analisti",
+    "mali-musavir",
+    "muhasebeci"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "kisisel-veri-koruma-uzmani",
+    "siber-guvenlik-uzmani",
+    "istatistikci",
+    "insan-kaynaklari-uzmani",
+    "endustri-muhendisi",
+    "lojistik-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Muhasebe bürosu",
+   "Banka şubesi",
+   "Şirket finans birimi"
+  ],
+  "gozlem_aciklamasi": "Rakamların arkasındaki planlama, kontrol ve raporlama işini görürsün.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kurum süreçlerini ve kayıtlarını incelemek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Riskli noktaları belirleyip test etmek"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Bulguları yönetim için rapora dökmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Finans ve muhasebe",
+  "ad": "İç denetçi",
+  "kisa": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar."
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "id": "ortopedist",
+ "ad": "Ortopedist",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "ortopedist",
+  "ortopedi",
+  "ortopedi ve travmatoloji uzmani",
+  "kemik doktoru",
+  "kemik ve eklem cerrahi"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 60,
+  "risk-sorumluluk": 85,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 80,
+  "fiziksel-kosullar": 88,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 92,
+  "analiz-sayisal": 60
+ },
+ "kisaTanim": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+ "gunlukIsler": [
+  "Kırık ve çıkık hastalarını muayene edip tedavi etmek",
+  "Eklem ve kemik ameliyatları yapmak",
+  "Hastanın tedavi sonrası iyileşmesini takip etmek"
+ ],
+ "calismaKosullari": [
+  "Hastane, ameliyathane ve poliklinikte çalışma",
+  "Ameliyatlar fiziksel olarak yorucudur",
+  "Acil yaralanmalar için nöbet tutulabilir"
+ ],
+ "rotaIdleri": [
+  "ortopedist-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "ortopedist",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Kemik ve eklem hastalıklarına bakan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; ameliyat ağırlıklı bir daldır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Planlama ve görüntü destekleri artıyor; ameliyatı yapan ve karar veren hekimin el becerisi ve deneyimi yerine konmuyor.",
+  "future_outlook_short": "Spor yaralanmaları ve yaşlanmayla ilgili eklem sorunları sürdüğü için alan her dönem gerekli.",
+  "standout_actions": [
+   "Anatomi dersini çok iyi çalış; kemik ve kas yapısını bilmek bu dalın temelidir.",
+   "Acil servis ve ortopedi stajlarında alçı ve atel uygulamalarını yakından öğren.",
+   "Takım çalışmasına alış; ameliyatlar ekip işidir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik muayenesi",
+    "share": "%35",
+    "detail": "Eklem ve kemik şikâyetlerini muayene eder, filmleri inceler."
+   },
+   {
+    "label": "Ameliyat",
+    "share": "%35",
+    "detail": "Kırık tedavisi ve eklem ameliyatlarına katılır."
+   },
+   {
+    "label": "Hasta takibi",
+    "share": "%20",
+    "detail": "Ameliyat sonrası iyileşmeyi ve rehabilitasyonu izler."
+   },
+   {
+    "label": "Kayıt ve eğitim",
+    "share": "%10",
+    "detail": "Dosyaları tutar, hastaya egzersiz ve bakım anlatır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "ortopedist-bolum-1",
+   "meslekId": "ortopedist",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Ortopedist olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Ortopedi ve travmatoloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/ortopedist.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/ortopedist",
+  "seo": {
+   "title": "Ortopedist: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Ortopedist: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/ortopedist.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/ortopedist"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Ortopedist ne iş yapar?",
+    "cevap": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Başlıca işleri: kırık ve çıkık hastalarını muayene edip tedavi etmek; eklem ve kemik ameliyatları yapmak; hastanın tedavi sonrası iyileşmesini takip etmek."
+   },
+   {
+    "soru": "Ortopedist nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Ortopedist olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Ortopedist olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Ortopedist mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/ortopedist#meslek",
+   "name": "Ortopedist",
+   "description": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+   "responsibilities": "Kırık ve çıkık hastalarını muayene edip tedavi etmek; Eklem ve kemik ameliyatları yapmak; Hastanın tedavi sonrası iyileşmesini takip etmek",
+   "url": "https://www.meslekizi.com/meslekler/ortopedist"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyomedikal-muhendisi",
+    "malzeme-muhendisi",
+    "egzersiz-ve-spor-bilimleri-uzmani",
+    "antrenor",
+    "fitness-antrenoru",
+    "makine-muhendisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kırık ve çıkık hastalarını muayene edip tedavi etmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Eklem ve kemik ameliyatları yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Hastanın tedavi sonrası iyileşmesini takip etmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Ortopedist",
+  "kisa": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar."
+ }
+}

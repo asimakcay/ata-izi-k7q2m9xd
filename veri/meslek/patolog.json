@@ -1,0 +1,227 @@
+{
+ "id": "patolog",
+ "ad": "Patolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "patolog",
+  "patoloji",
+  "patoloji uzmani",
+  "doku inceleme uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 15,
+  "risk-sorumluluk": 70,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 98,
+  "fiziksel-kosullar": 10,
+  "duzen-belirsizlik": 30,
+  "el-becerisi": 40,
+  "analiz-sayisal": 85
+ },
+ "kisaTanim": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar.",
+ "gunlukIsler": [
+  "Doku ve hücre örneklerini mikroskopla incelemek",
+  "Teşhis raporlarını yazmak",
+  "Ameliyat sırasında hızlı inceleme yapmak"
+ ],
+ "calismaKosullari": [
+  "Hastane laboratuvarlarında çalışma",
+  "Hastayla doğrudan temas azdır",
+  "Çok dikkatli ve ayrıntıcı olmak gerekir"
+ ],
+ "rotaIdleri": [
+  "patolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "patolog",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Doku ve hücre örneklerini inceleyerek tanıya katkı yapan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; hastayla az, mikroskopla çok çalışılır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Dijital görüntü ve yazılım destekleri artıyor; raporu onaylayan ve ekibe açıklayan uzman olarak patolog yine gerekli.",
+  "future_outlook_short": "Doğru tanı koymak için doku incelemesi her dönem gerekli olduğundan alan değerini koruyor.",
+  "standout_actions": [
+   "Histoloji ve patoloji derslerinde mikroskop başında vakit geçir.",
+   "Dikkat ve ayrıntıyı fark etme alışkanlığı geliştir; küçük farklar tanıyı değiştirebilir.",
+   "Klinik hekimlerle konuşup raporunun kararlara nasıl yansıdığını öğren."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Mikroskop incelemesi",
+    "share": "%50",
+    "detail": "Doku ve hücre örneklerini inceler."
+   },
+   {
+    "label": "Rapor yazma",
+    "share": "%25",
+    "detail": "Bulguları açık ve anlaşılır bir raporla yazar."
+   },
+   {
+    "label": "Klinikle görüşme",
+    "share": "%15",
+    "detail": "Tedavi eden hekimlerle olguları konuşur."
+   },
+   {
+    "label": "Örnek hazırlığı ve eğitim",
+    "share": "%10",
+    "detail": "Laboratuvar süreçlerini denetler, meslektaşlarla vaka tartışır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "patolog-bolum-1",
+   "meslekId": "patolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Patolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Patoloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/patolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/patolog",
+  "seo": {
+   "title": "Patolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Patolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/patolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/patolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Patolog ne iş yapar?",
+    "cevap": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar. Başlıca işleri: doku ve hücre örneklerini mikroskopla incelemek; teşhis raporlarını yazmak; ameliyat sırasında hızlı inceleme yapmak."
+   },
+   {
+    "soru": "Patolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Patolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Patolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Patolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/patolog#meslek",
+   "name": "Patolog",
+   "description": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar.",
+   "responsibilities": "Doku ve hücre örneklerini mikroskopla incelemek; Teşhis raporlarını yazmak; Ameliyat sırasında hızlı inceleme yapmak",
+   "url": "https://www.meslekizi.com/meslekler/patolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyolog",
+    "biyokimyager",
+    "adli-bilimci",
+    "biyoteknolog",
+    "veri-bilimci",
+    "kimyager"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Doku ve hücre örneklerini mikroskopla incelemek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Teşhis raporlarını yazmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Ameliyat sırasında hızlı inceleme yapmak"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Patolog",
+  "kisa": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar."
+ }
+}

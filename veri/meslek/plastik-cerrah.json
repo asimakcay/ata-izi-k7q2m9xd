@@ -1,0 +1,229 @@
+{
+ "id": "plastik-cerrah",
+ "ad": "Plastik cerrah",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "plastik cerrah",
+  "plastik cerrahi",
+  "estetik cerrah",
+  "plastik rekonstruktif ve estetik cerrah",
+  "estetik cerrahi uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 70,
+  "risk-sorumluluk": 85,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 96,
+  "fiziksel-kosullar": 60,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 96,
+  "analiz-sayisal": 55,
+  "yaraticilik": 85
+ },
+ "kisaTanim": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar.",
+ "gunlukIsler": [
+  "Ameliyat planlamak ve hastayla beklentileri konuşmak",
+  "Onarıcı ve estetik ameliyatlar yapmak",
+  "İyileşme sürecini takip etmek"
+ ],
+ "calismaKosullari": [
+  "Hastane ve özel klinik ameliyathanelerinde çalışma",
+  "Çok ince el becerisi ve sabır gerekir",
+  "Hasta beklentisini doğru yönetmek önemlidir"
+ ],
+ "rotaIdleri": [
+  "plastik-cerrah-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "plastik-cerrah",
+  "competition_level": "yuksek",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Onarıcı ve estetik cerrahi yapan bu uzmanlık çok tercih edildiği için uzmanlık sınavında yoğun bir ilgi var.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Planlama ve görüntüleme yazılımları işi kolaylaştırıyor; ameliyatı yapan elin becerisi ve sanat anlayışı yerine konmuyor.",
+  "future_outlook_short": "Yanık, kaza ve doğuştan farklılıkların onarımı ile estetik cerrahi her dönem ilgi gören bir alan.",
+  "standout_actions": [
+   "Genel cerrahi stajında temel ameliyat becerilerini sağlam öğren.",
+   "Çizim ve heykel gibi uğraşlar el–göz uyumunu ve oran duygusunu geliştirir.",
+   "Hastayı gerçekçi beklentiler konusunda açık ve dürüst bilgilendirmeyi öğren."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Muayene ve planlama",
+    "share": "%30",
+    "detail": "Hastayı dinler, ameliyat planını ve seçenekleri anlatır."
+   },
+   {
+    "label": "Ameliyat",
+    "share": "%45",
+    "detail": "Onarım ve estetik ameliyatlarını yapar."
+   },
+   {
+    "label": "Yara ve hasta takibi",
+    "share": "%15",
+    "detail": "İyileşmeyi izler, pansuman ve bakımı yönlendirir."
+   },
+   {
+    "label": "Kayıt ve bilgilendirme",
+    "share": "%10",
+    "detail": "Dosyaları tutar, hastaya süreci anlatır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "plastik-cerrah-bolum-1",
+   "meslekId": "plastik-cerrah",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Plastik cerrah olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Plastik, rekonstrüktif ve estetik cerrahi uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/plastik-cerrah.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/plastik-cerrah",
+  "seo": {
+   "title": "Plastik cerrah: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar. Ne iş yapar, nasıl olunur, hangi lise ve kaç yıl okunur: {{AD}}’nde.",
+   "og:title": "Plastik cerrah: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar. Ne iş yapar, nasıl olunur, hangi lise ve kaç yıl okunur: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/plastik-cerrah.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/plastik-cerrah"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Plastik cerrah ne iş yapar?",
+    "cevap": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar. Başlıca işleri: ameliyat planlamak ve hastayla beklentileri konuşmak; onarıcı ve estetik ameliyatlar yapmak; iyileşme sürecini takip etmek."
+   },
+   {
+    "soru": "Plastik cerrah nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Plastik cerrah olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Plastik cerrah olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Plastik cerrah mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/plastik-cerrah#meslek",
+   "name": "Plastik cerrah",
+   "description": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar.",
+   "responsibilities": "Ameliyat planlamak ve hastayla beklentileri konuşmak; Onarıcı ve estetik ameliyatlar yapmak; İyileşme sürecini takip etmek",
+   "url": "https://www.meslekizi.com/meslekler/plastik-cerrah"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "guzellik-uzmani",
+    "heykeltiras",
+    "biyomedikal-muhendisi",
+    "malzeme-muhendisi",
+    "psikolog",
+    "ressam"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Ameliyat planlamak ve hastayla beklentileri konuşmak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Onarıcı ve estetik ameliyatlar yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "İyileşme sürecini takip etmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Plastik cerrah",
+  "kisa": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar."
+ }
+}

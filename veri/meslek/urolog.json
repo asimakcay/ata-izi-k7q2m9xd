@@ -1,0 +1,226 @@
+{
+ "id": "urolog",
+ "ad": "Ürolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "urolog",
+  "uroloji",
+  "uroloji uzmani",
+  "bobrek ve idrar yollari uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 65,
+  "risk-sorumluluk": 78,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 85,
+  "fiziksel-kosullar": 55,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 85,
+  "analiz-sayisal": 70
+ },
+ "kisaTanim": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+ "gunlukIsler": [
+  "İdrar yolları ve böbrek şikâyetlerini muayene etmek",
+  "Taş, enfeksiyon ve tümör gibi sorunları tedavi etmek",
+  "Kapalı ve açık ameliyatlar yapmak"
+ ],
+ "calismaKosullari": [
+  "Hastane, ameliyathane ve poliklinikte çalışma",
+  "Hassas konularda hastayla güvenli iletişim gerekir",
+  "Nöbet ve acil müdahale olabilir"
+ ],
+ "rotaIdleri": [
+  "urolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "urolog",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Böbrek ve idrar yolları hastalıklarına bakan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Görüntüleme ve robotik ameliyat destekleri artıyor; kararı veren ve ameliyatı yapan hekim olmaya devam ediyor.",
+  "future_outlook_short": "Yaşlanan toplumda üroloji hizmetlerine duyulan ihtiyaç sürüyor.",
+  "standout_actions": [
+   "Anatomi ve fizyoloji derslerinde idrar yolları ile böbreği iyi çalış.",
+   "Cerrahi stajlarında temel işlemleri dikkatle izle ve el becerini geliştir.",
+   "Hassas konularda hastayla saygılı ve rahat bir dil kurmayı öğren."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik",
+    "share": "%40",
+    "detail": "Hastaları dinler ve muayene eder."
+   },
+   {
+    "label": "Ameliyat ve işlemler",
+    "share": "%35",
+    "detail": "Taş tedavisi ve sistoskopi gibi işlemleri yapar."
+   },
+   {
+    "label": "Tetkik değerlendirme",
+    "share": "%15",
+    "detail": "Ultrason ve laboratuvar sonuçlarını yorumlar."
+   },
+   {
+    "label": "Kayıt ve takip",
+    "share": "%10",
+    "detail": "Dosyaları tutar, kontrolleri planlar."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "urolog-bolum-1",
+   "meslekId": "urolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Ürolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Üroloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/urolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/urolog",
+  "seo": {
+   "title": "Ürolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Ürolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/urolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/urolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Ürolog ne iş yapar?",
+    "cevap": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar. Başlıca işleri: idrar yolları ve böbrek şikâyetlerini muayene etmek; taş, enfeksiyon ve tümör gibi sorunları tedavi etmek; kapalı ve açık ameliyatlar yapmak."
+   },
+   {
+    "soru": "Ürolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Ürolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Ürolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Ürolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/urolog#meslek",
+   "name": "Ürolog",
+   "description": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+   "responsibilities": "İdrar yolları ve böbrek şikâyetlerini muayene etmek; Taş, enfeksiyon ve tümör gibi sorunları tedavi etmek; Kapalı ve açık ameliyatlar yapmak",
+   "url": "https://www.meslekizi.com/meslekler/urolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyomedikal-muhendisi",
+    "biyokimyager",
+    "saglik-yoneticisi",
+    "biyoteknolog",
+    "malzeme-muhendisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "İdrar yolları ve böbrek şikâyetlerini muayene etmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Taş, enfeksiyon ve tümör gibi sorunları tedavi etmek"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Kapalı ve açık ameliyatlar yapmak"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Ürolog",
+  "kisa": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar."
+ }
+}

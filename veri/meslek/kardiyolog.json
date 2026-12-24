@@ -1,0 +1,228 @@
+{
+ "id": "kardiyolog",
+ "ad": "Kardiyolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "kardiyolog",
+  "kardiyoloji",
+  "kalp doktoru",
+  "kalp ve damar hastaliklari uzmani",
+  "kalp hastaliklari uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 75,
+  "risk-sorumluluk": 90,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 45,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 55,
+  "analiz-sayisal": 90
+ },
+ "kisaTanim": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder.",
+ "gunlukIsler": [
+  "Kalp ritmini ve kalp görüntülerini yorumlamak",
+  "Tansiyon, kolesterol ve kalp hastalıklarının takibini yapmak",
+  "Acil kalp krizi hastalarına müdahale etmek"
+ ],
+ "calismaKosullari": [
+  "Hastane, kalp merkezi ve kliniklerde çalışma",
+  "Acil durumlar ve nöbetler olabilir",
+  "Kararların sonucu hastanın yaşamını etkileyebilir"
+ ],
+ "rotaIdleri": [
+  "kardiyolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "kardiyolog",
+  "competition_level": "yuksek",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Kalp hastalıklarına bakan uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; hem hastane hem özel alanda çalışma imkânı geniş.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "EKG ve görüntü yorumlamada yazılım destekleri artıyor; kararı veren, hastayla konuşan ve girişimi yapan yine hekimdir.",
+  "future_outlook_short": "Kalp ve damar sağlığı her yaşta önemli olduğu için bu alana ihtiyaç sürekli.",
+  "standout_actions": [
+   "Anatomi ve fizyoloji derslerinde kalbin çalışma mantığını iyi öğren; sonraki bütün dersler buna dayanır.",
+   "Acil servis ve yoğun bakım stajlarında vakaları yakından takip et.",
+   "Hastayla sakin ve anlaşılır konuşmayı çalış; tedaviye uyum çoğu zaman iyi anlatılmasına bağlıdır."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik muayenesi",
+    "share": "%40",
+    "detail": "Hastaları dinler, tansiyon ve kalp ritmi gibi bulguları değerlendirir."
+   },
+   {
+    "label": "Tetkik yorumlama",
+    "share": "%25",
+    "detail": "EKG, eko ve efor testi sonuçlarını inceler."
+   },
+   {
+    "label": "Girişim ve nöbet",
+    "share": "%20",
+    "detail": "Gerektiğinde anjiyo gibi işlemlere katılır, nöbet tutar."
+   },
+   {
+    "label": "Kayıt ve eğitim",
+    "share": "%15",
+    "detail": "Dosyaları tutar, hastaya yaşam tarzı önerileri anlatır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "kardiyolog-bolum-1",
+   "meslekId": "kardiyolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Kardiyolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Kardiyoloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/kardiyolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/kardiyolog",
+  "seo": {
+   "title": "Kardiyolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Kardiyolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/kardiyolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/kardiyolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Kardiyolog ne iş yapar?",
+    "cevap": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder. Başlıca işleri: kalp ritmini ve kalp görüntülerini yorumlamak; tansiyon, kolesterol ve kalp hastalıklarının takibini yapmak; acil kalp krizi hastalarına müdahale etmek."
+   },
+   {
+    "soru": "Kardiyolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Kardiyolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Kardiyolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Kardiyolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/kardiyolog#meslek",
+   "name": "Kardiyolog",
+   "description": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder.",
+   "responsibilities": "Kalp ritmini ve kalp görüntülerini yorumlamak; Tansiyon, kolesterol ve kalp hastalıklarının takibini yapmak; Acil kalp krizi hastalarına müdahale etmek",
+   "url": "https://www.meslekizi.com/meslekler/kardiyolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyomedikal-muhendisi",
+    "biyokimyager",
+    "egzersiz-ve-spor-bilimleri-uzmani",
+    "fitness-antrenoru",
+    "saglik-bilgi-sistemleri-teknikeri",
+    "fizikci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kalp ritmini ve kalp görüntülerini yorumlamak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Tansiyon, kolesterol ve kalp hastalıklarının takibini yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Acil kalp krizi hastalarına müdahale etmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Kardiyolog",
+  "kisa": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder."
+ }
+}

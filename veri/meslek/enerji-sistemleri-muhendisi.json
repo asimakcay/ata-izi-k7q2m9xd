@@ -1,0 +1,228 @@
+{
+ "id": "enerji-sistemleri-muhendisi",
+ "ad": "Enerji sistemleri mühendisi",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "enerji sistemleri muhendisi",
+  "enerji muhendisi",
+  "enerji verimliligi uzmani",
+  "enerji sistemleri"
+ ],
+ "soruKategoriId": "muhendislik-makine",
+ "ilgiKategoriIds": [
+  "teknoloji-uretim",
+  "bilim-arastirma"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "analiz-sayisal": 85,
+  "akademik-yuk": 80,
+  "detay-hassasiyet": 75,
+  "fiziksel-kosullar": 40,
+  "yaraticilik": 50,
+  "el-becerisi": 35
+ },
+ "kisaTanim": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar.",
+ "gunlukIsler": [
+  "Enerji sistemlerinin verimliliğini ölçmek ve hesaplamak",
+  "Santral ve tesis tasarımına katkı vermek",
+  "Enerji tasarrufu ve dönüşüm projeleri geliştirmek"
+ ],
+ "calismaKosullari": [
+  "Enerji şirketleri, fabrikalar ve danışmanlık firmalarında çalışma",
+  "Hem ofiste hem sahada çalışmak gerekebilir",
+  "Hesap ve analiz yoğundur"
+ ],
+ "rotaIdleri": [
+  "enerji-sistemleri-muhendisi-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "teknoloji-uretim",
+   "ad": "Teknoloji ve Üretim"
+  },
+  {
+   "id": "bilim-arastirma",
+   "ad": "Bilim ve Araştırma"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "muhendislik-makine",
+  "ad": "Mühendislik ve makineler"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "enerji-sistemleri-muhendisi",
+  "competition_level": "orta",
+  "competition_label": "Yükselen Alan",
+  "competition_note": "Enerji üretimi, dağıtımı ve verimliliğiyle ilgilenen mühendisliğe temiz enerji yatırımları arttıkça ilgi büyüyor.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Tasarım ve simülasyon araçları gelişiyor; sistemi bütün olarak planlamak ve sahadaki sorunu çözmek mühendise ait.",
+  "future_outlook_short": "Enerji ihtiyacı arttıkça ve temiz enerjiye geçildikçe bu alandaki mühendislere ihtiyaç büyüyor.",
+  "standout_actions": [
+   "Matematik, fizik ve elektrik devreleri derslerini sağlam öğren.",
+   "Güneş ya da rüzgâr enerjisi gibi bir alanda staj ya da proje yap.",
+   "Enerji verimliliği ve ilgili mevzuat konularında kendini güncel tut."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Sistem tasarımı",
+    "share": "%30",
+    "detail": "Enerji sistemlerini planlar ve boyutlandırır."
+   },
+   {
+    "label": "Analiz ve simülasyon",
+    "share": "%30",
+    "detail": "Verimliliği hesaplar ve senaryoları dener."
+   },
+   {
+    "label": "Saha çalışması",
+    "share": "%25",
+    "detail": "Kurulum ve bakım süreçlerini yerinde izler."
+   },
+   {
+    "label": "Rapor ve koordinasyon",
+    "share": "%15",
+    "detail": "Raporlar hazırlar, ekiplerle koordinasyon sağlar."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "enerji-sistemleri-muhendisi-bolum-1",
+   "meslekId": "enerji-sistemleri-muhendisi",
+   "ad": "Lise → Enerji Sistemleri Mühendisliği",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Enerji Sistemleri Mühendisliği (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Enerji sistemleri mühendisi"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Enerji sistemleri mühendisi mesleğine en doğrudan Enerji Sistemleri Mühendisliği lisans programından ulaşılır; programa sayısal puanla öğrenci alınır.",
+   "uyarilar": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/enerji-sistemleri-muhendisi.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/enerji-sistemleri-muhendisi",
+  "seo": {
+   "title": "Enerji sistemleri mühendisi: Ne İş Yapar? | {{AD}}",
+   "description": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Enerji sistemleri mühendisi: Ne İş Yapar? | {{AD}}",
+   "og:description": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/enerji-sistemleri-muhendisi.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/enerji-sistemleri-muhendisi"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Enerji sistemleri mühendisi ne iş yapar?",
+    "cevap": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar. Başlıca işleri: enerji sistemlerinin verimliliğini ölçmek ve hesaplamak; santral ve tesis tasarımına katkı vermek; enerji tasarrufu ve dönüşüm projeleri geliştirmek."
+   },
+   {
+    "soru": "Enerji sistemleri mühendisi nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Enerji Sistemleri Mühendisliği (4 yıl)."
+   },
+   {
+    "soru": "Enerji sistemleri mühendisi olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Enerji sistemleri mühendisi olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Enerji Sistemleri Mühendisliği 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "Enerji sistemleri mühendisi mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/enerji-sistemleri-muhendisi#meslek",
+   "name": "Enerji sistemleri mühendisi",
+   "description": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar.",
+   "responsibilities": "Enerji sistemlerinin verimliliğini ölçmek ve hesaplamak; Santral ve tesis tasarımına katkı vermek; Enerji tasarrufu ve dönüşüm projeleri geliştirmek",
+   "url": "https://www.meslekizi.com/meslekler/enerji-sistemleri-muhendisi"
+  },
+  "ilgili_meslekler": {
+   "Mühendislik ve makineler alanındaki diğer meslekler": [
+    "biyomedikal-muhendisi",
+    "cip-tasarim-muhendisi",
+    "elektrik-elektronik-muhendisi",
+    "endustri-muhendisi",
+    "fizik-muhendisi",
+    "gemi-insaat-muhendisi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "gunes-paneli-kurulum",
+    "ruzgar-turbini-teknisyeni",
+    "cevre-muhendisi",
+    "petrol-ve-dogalgaz-muhendisi",
+    "surdurulebilirlik-uzmani",
+    "elektrik-teknisyeni"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Fabrika",
+   "Mühendislik ofisi",
+   "Ar-Ge birimi"
+  ],
+  "gozlem_aciklamasi": "Tasarım masasından üretim hattına, bir mühendisin gününü yerinde izlersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Enerji sistemlerinin verimliliğini ölçmek ve hesaplamak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Santral ve tesis tasarımına katkı vermek"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Enerji tasarrufu ve dönüşüm projeleri geliştirmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Mühendislik ve makineler",
+  "ad": "Enerji sistemleri mühendisi",
+  "kisa": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar."
+ }
+}

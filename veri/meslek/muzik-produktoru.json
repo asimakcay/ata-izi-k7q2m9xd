@@ -1,0 +1,235 @@
+{
+ "id": "muzik-produktoru",
+ "ad": "Müzik prodüktörü",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "muzik produktoru",
+  "produktor",
+  "beat uretici",
+  "muzik yapimcisi",
+  "ses kayit uzmani"
+ ],
+ "soruKategoriId": "sahne-muzik",
+ "ilgiKategoriIds": [
+  "tasarim-sanat",
+  "medya-dil-iletisim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "yaraticilik": 92,
+  "insanla-temas": 55,
+  "iletisim-ikna": 35,
+  "duzen-belirsizlik": 25,
+  "fiziksel-kosullar": 40,
+  "akademik-yuk": 30,
+  "el-becerisi": 55,
+  "detay-hassasiyet": 80,
+  "analiz-sayisal": 40
+ },
+ "kisaTanim": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar.",
+ "gunlukIsler": [
+  "Şarkının düzenlemesini ve ritmini oluşturmak",
+  "Sanatçılarla stüdyoda kayıt yapmak",
+  "Sesleri dengeleyip son hâline getirmek (miksaj)"
+ ],
+ "calismaKosullari": [
+  "Müzik stüdyolarında ya da kendi ev stüdyosunda çalışma",
+  "Çalışma saatleri esnek ama yoğun olabilir",
+  "Hem müzik kulağı hem teknik bilgi gerekir"
+ ],
+ "rotaIdleri": [
+  "muzik-produktoru-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "tasarim-sanat",
+   "ad": "Tasarım ve Sanat"
+  },
+  {
+   "id": "medya-dil-iletisim",
+   "ad": "Medya, Dil ve İletişim"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "sahne-muzik",
+  "ad": "Sinema, sahne ve müzik"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "muzik-produktoru",
+  "competition_level": "yuksek",
+  "competition_label": "Yüksek Rekabet",
+  "competition_note": "Müzik üretimi alanında çalışanlar çok; kendi eserleri ve iş birlikleriyle tanınanlar öne çıkıyor.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Düzenleme ve ses araçlarına yapay zekâ destekleri geliyor; zevk, yorum ve sanatçıyla çalışma becerisi prodüktörde kalıyor.",
+  "future_outlook_short": "Müzik her mecrada kullanıldığı için üretime duyulan ihtiyaç sürüyor; alan hızla değişiyor.",
+  "standout_actions": [
+   "Bir müzik üretim programı öğren ve kendi çalışmalarını düzenli olarak tamamla.",
+   "Sanatçı ve yorumcularla iş birliği yaparak portföyünü büyüt.",
+   "Ses kaydı ve miksaj konusunda temel teknik bilgiyi kendi çalışmalarında dene."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Müzik fikri ve düzenleme",
+    "share": "%35",
+    "detail": "Parçanın ritmini ve düzenlemesini oluşturur."
+   },
+   {
+    "label": "Kayıt",
+    "share": "%25",
+    "detail": "Sanatçıları stüdyoda kaydeder."
+   },
+   {
+    "label": "Miksaj ve son hâl",
+    "share": "%25",
+    "detail": "Sesleri dengeler ve parçayı tamamlar."
+   },
+   {
+    "label": "İş birliği ve tanıtım",
+    "share": "%15",
+    "detail": "Sanatçılarla görüşür, işlerini paylaşır."
+   }
+  ],
+  "route_tags": [
+   "global_uzaktan"
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "muzik-produktoru-bolum-1",
+   "meslekId": "muzik-produktoru",
+   "ad": "Lise → Müzik ve ses teknolojileri programları",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Tercih ettiğin lise türü (Anadolu Lisesi, MTAL vb.)",
+     "sureYil": 4,
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; MTAL: Anadolu teknik programları merkezî sınav puanıyla, Anadolu meslek programları yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "anadolu-lisesi",
+      "mtal"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Müzik ve ses teknolojileri programları (lisans)",
+     "sureYil": 4,
+     "girisKosulu": "YKS (programın puan türüyle)",
+     "kazanilanUnvanBelge": "Müzik teknolojileri mezunu"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Müzik üretimi için konservatuvar ve müzik teknolojileri programları ya da özel eğitim yolları vardır; öğrenci alan programlar özel yetenek sınavına dayanır.",
+   "uyarilar": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/muzik-produktoru.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/muzik-produktoru",
+  "seo": {
+   "title": "Müzik prodüktörü: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Müzik prodüktörü: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/muzik-produktoru.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/muzik-produktoru"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Müzik prodüktörü ne iş yapar?",
+    "cevap": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar. Başlıca işleri: şarkının düzenlemesini ve ritmini oluşturmak; sanatçılarla stüdyoda kayıt yapmak; sesleri dengeleyip son hâline getirmek (miksaj)."
+   },
+   {
+    "soru": "Müzik prodüktörü nasıl olunur?",
+    "cevap": "Önerilen yol: Tercih ettiğin lise türü (4 yıl) → Müzik ve ses teknolojileri programları (4 yıl)."
+   },
+   {
+    "soru": "Müzik prodüktörü olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi ve Mesleki ve Teknik Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Müzik prodüktörü olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Müzik ve ses teknolojileri programları 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "Müzik prodüktörü mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/muzik-produktoru#meslek",
+   "name": "Müzik prodüktörü",
+   "description": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar.",
+   "responsibilities": "Şarkının düzenlemesini ve ritmini oluşturmak; Sanatçılarla stüdyoda kayıt yapmak; Sesleri dengeleyip son hâline getirmek (miksaj)",
+   "url": "https://www.meslekizi.com/meslekler/muzik-produktoru"
+  },
+  "ilgili_meslekler": {
+   "Sinema, sahne ve müzik alanındaki diğer meslekler": [
+    "dansci",
+    "dj",
+    "dramaturg",
+    "muzisyen",
+    "oyuncu",
+    "sahne-teknisyeni"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "muzik-ogretmeni",
+    "video-editoru",
+    "icerik-ureticisi",
+    "elektronik-teknikeri",
+    "girisimci",
+    "pazarlama-uzmani"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Prova salonu",
+   "Kayıt stüdyosu",
+   "Kültür merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir gösterinin ya da kaydın provadan sahneye nasıl hazırlandığını izlersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Şarkının düzenlemesini ve ritmini oluşturmak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Sanatçılarla stüdyoda kayıt yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Sesleri dengeleyip son hâline getirmek (miksaj)"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sinema, sahne ve müzik",
+  "ad": "Müzik prodüktörü",
+  "kisa": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar."
+ }
+}

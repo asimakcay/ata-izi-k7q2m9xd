@@ -1,0 +1,227 @@
+{
+ "id": "gastroenterolog",
+ "ad": "Gastroenterolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "gastroenterolog",
+  "gastroenteroloji",
+  "sindirim sistemi uzmani",
+  "mide ve bagirsak uzmani",
+  "gastroenteroloji uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 72,
+  "risk-sorumluluk": 70,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 88,
+  "fiziksel-kosullar": 35,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 60,
+  "analiz-sayisal": 82
+ },
+ "kisaTanim": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder.",
+ "gunlukIsler": [
+  "Sindirim şikâyetlerini muayene edip tetkik istemek",
+  "Endoskopi ve kolonoskopi işlemleri yapmak",
+  "Karaciğer ve bağırsak hastalıklarını takip etmek"
+ ],
+ "calismaKosullari": [
+  "Hastane ve endoskopi ünitelerinde çalışma",
+  "Hem muayene hem işlem yapılır",
+  "Hasta ile uzun süreli takip olabilir"
+ ],
+ "rotaIdleri": [
+  "gastroenterolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "gastroenterolog",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Sindirim sistemi hastalıklarına bakan bu alan genellikle iç hastalıkları uzmanlığından sonra yapılan yan dal uzmanlığıdır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Görüntü analizi yapan yazılımlar endoskopi incelemesine yardımcı oluyor; işlemi yapan ve karar veren hekim.",
+  "future_outlook_short": "Sindirim sistemi hastalıkları yaygın olduğu için alan sürekli gerekli.",
+  "standout_actions": [
+   "Fizyoloji dersinde sindirim sistemini ayrıntılı öğren.",
+   "İç hastalıkları stajında karın şikâyetleri olan hastaları yakından takip et.",
+   "Hastanın beslenme alışkanlığını yargılamadan dinlemeyi ve yönlendirmeyi çalış."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik",
+    "share": "%40",
+    "detail": "Karın ve sindirim şikâyetlerini muayene eder."
+   },
+   {
+    "label": "Endoskopi ve işlemler",
+    "share": "%30",
+    "detail": "Endoskopi ve kolonoskopi gibi işlemleri yapar."
+   },
+   {
+    "label": "Tetkik değerlendirme",
+    "share": "%20",
+    "detail": "Kan ve görüntüleme sonuçlarını yorumlar."
+   },
+   {
+    "label": "Kayıt ve eğitim",
+    "share": "%10",
+    "detail": "Dosyaları tutar, beslenme ve tedavi önerilerini anlatır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "gastroenterolog-bolum-1",
+   "meslekId": "gastroenterolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Gastroenterolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Gastroenteroloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/gastroenterolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/gastroenterolog",
+  "seo": {
+   "title": "Gastroenterolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder.",
+   "og:title": "Gastroenterolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/gastroenterolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/gastroenterolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Gastroenterolog ne iş yapar?",
+    "cevap": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder. Başlıca işleri: sindirim şikâyetlerini muayene edip tetkik istemek; endoskopi ve kolonoskopi işlemleri yapmak; karaciğer ve bağırsak hastalıklarını takip etmek."
+   },
+   {
+    "soru": "Gastroenterolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Gastroenterolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Gastroenterolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Gastroenterolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/gastroenterolog#meslek",
+   "name": "Gastroenterolog",
+   "description": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder.",
+   "responsibilities": "Sindirim şikâyetlerini muayene edip tetkik istemek; Endoskopi ve kolonoskopi işlemleri yapmak; Karaciğer ve bağırsak hastalıklarını takip etmek",
+   "url": "https://www.meslekizi.com/meslekler/gastroenterolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyokimyager",
+    "biyoteknolog",
+    "gida-muhendisi",
+    "biyolog",
+    "istatistikci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Sindirim şikâyetlerini muayene edip tetkik istemek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Endoskopi ve kolonoskopi işlemleri yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Karaciğer ve bağırsak hastalıklarını takip etmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Gastroenterolog",
+  "kisa": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder."
+ }
+}

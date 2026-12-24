@@ -233,7 +233,7 @@
     const yzAc = pg && ilk(pg, 'yapay_zeka_neyi_degistiriyor', 'yapayZekaNeyiDegistiriyor', 'yapay_zeka_aciklama', 'yz_aciklama');
     const hamle = pg ? dizi(ilk(pg, 'hamleler', 'uc_hamle', 'ucHamle', '3_hamle', 'oneCikanlarinHamleleri')) : [];
     const gun = pg ? dizi(ilk(pg, 'is_gunu', 'is_gunu_dagilimi', 'isGunu', 'isGunuDagilimi', 'gun_dagilimi', 'siradan_bir_is_gunu')) : [];
-    const piyasaYedek = !pg ? null : genelIcerik(pg, ['rekabet', 'rekabet_yogunlugu', 'rekabetYogunlugu', 'yapay_zeka', 'yapay_zeka_etkisi', 'yapayZeka', 'yapayZekaEtkisi', 'yz', 'rekabet_nasil', 'rekabetNasil', 'rekabet_aciklama', 'yapay_zeka_neyi_degistiriyor', 'yapayZekaNeyiDegistiriyor', 'yapay_zeka_aciklama', 'yz_aciklama', 'hamleler', 'uc_hamle', 'ucHamle', '3_hamle', 'oneCikanlarinHamleleri', 'is_gunu', 'is_gunu_dagilimi', 'isGunu', 'isGunuDagilimi', 'gun_dagilimi', 'siradan_bir_is_gunu', 'kaynak', 'ilk_is', 'kazanc']);
+    const piyasaYedek = !pg ? null : genelIcerik(pg, ['rekabet', 'rekabet_yogunlugu', 'rekabetYogunlugu', 'yapay_zeka', 'yapay_zeka_etkisi', 'yapayZeka', 'yapayZekaEtkisi', 'yz', 'rekabet_nasil', 'rekabetNasil', 'rekabet_aciklama', 'yapay_zeka_neyi_degistiriyor', 'yapayZekaNeyiDegistiriyor', 'yapay_zeka_aciklama', 'yz_aciklama', 'hamleler', 'uc_hamle', 'ucHamle', '3_hamle', 'oneCikanlarinHamleleri', 'is_gunu', 'is_gunu_dagilimi', 'isGunu', 'isGunuDagilimi', 'gun_dagilimi', 'siradan_bir_is_gunu', 'kaynak', 'ilk_is', 'kazanc', 'route_tags', 'alternative_route', 'competition_level', 'ai_impact_level', 'first_job_timeline', 'future_outlook_short', 'source_note', 'reviewed', 'profession_key']);
     const gunMetin = !gun.length ? bolumMetni('Sıradan Bir İş Günü') : null;
     const piyasa = (piyasaKartlari.length || pg) ? el('section', { class: 'bolum', id: 'piyasa' },
       el('h2', { class: 'bolum-baslik' }, 'Piyasa Gerçeği'),
@@ -241,11 +241,16 @@
       el('div', { class: 'piyasa-izgara' }, piyasaKartlari),
       rekAc ? el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, 'Rekabet nasıl?'), el('p', null, metinOf(rekAc))) : null,
       yzAc ? el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, 'Yapay zekâ neyi değiştiriyor?'), el('p', null, metinOf(yzAc))) : null,
+      pgHam && pgHam.alternative_route && typeof pgHam.alternative_route === 'object' ? el('div', { class: 'kart alternatif-yol' },
+        el('h3', { class: 'kucuk-baslik' }, 'Alternatif bir yol'),
+        el('p', null, el('strong', null, String(pgHam.alternative_route.title || '')), pgHam.alternative_route.duration ? ' · ' + String(pgHam.alternative_route.duration) : null),
+        pgHam.alternative_route.scenario_summary ? el('p', null, String(pgHam.alternative_route.scenario_summary)) : null,
+        pgHam.alternative_route.why_consider ? el('p', { class: 'ipucu' }, String(pgHam.alternative_route.why_consider)) : null) : null,
       hamle.length ? el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, 'Bu Alanda Öne Çıkanların 3 Hamlesi'),
         el('ol', { class: 'hamle-liste' }, hamle.map((h) => el('li', null, el('strong', null, metinOf(h)), typeof h === 'object' && ilk(h, 'aciklama') && ilk(h, 'aciklama') !== metinOf(h) ? el('p', null, ilk(h, 'aciklama')) : null)))) : null,
       piyasaYedek && piyasaYedek.childNodes.length ? el('div', { class: 'kart' }, piyasaYedek) : null,
       pgHam && pgHam.source_note ? el('p', { class: 'ipucu' }, String(pgHam.source_note)) : null,
-      tuik ? el('p', { class: 'ipucu' }, 'Kaynak: ', tuik.kaynak || 'TÜİK', ' (ilgili ', tuik.duzey === 'onlisans' ? 'önlisans' : 'lisans', ' mezunları). Süre, mezuniyetten ilk sigortalı işe kadardır; kazanç grubu brüt aylık kazanca göredir.') : null) : null;
+      tuik ? el('p', { class: 'ipucu' }, 'Kaynak: ', tuik.kaynak || 'TÜİK', ' (ilgili ', tuik.duzey === 'onlisans' ? 'önlisans' : 'lisans', ' mezunları). Süre, mezuniyetten ilk sigortalı işe kadardır', tuik.kazanc_etiketi ? '; kazanç grubu brüt aylık kazanca göredir' : '', '. TÜİK bu veride TL tutarı yayımlamaz.') : null) : null;
 
     const isGunu = gun.length || (gunMetin && gunMetin.length) ? el('section', { class: 'bolum', id: 'is-gunu' },
       el('h2', { class: 'bolum-baslik' }, 'Sıradan Bir İş Günü'),
@@ -328,8 +333,9 @@
       if (ayni.length) ilgiliBolumler.push(MI.bolum(kart.kategori + ' alanındaki diğer meslekler', el('div', { class: 'meslek-izgara sik' }, ayni.map((x) => MI.meslekKarti(x)))));
     }
 
+    const isDunyasiBolum = await isDunyasiBolumu(m).catch(() => null);
     MI.temizle(kok).append(el('div', { class: 'meslek-detay' }, hero,
-      el('div', { class: 'sayfa' }, tani, piyasa, isGunu, egitim, siralama, birGun, sssBolum, cagri, ilgiliBolumler,
+      el('div', { class: 'sayfa' }, tani, piyasa, isGunu, egitim, siralama, birGun, isDunyasiBolum, sssBolum, cagri, ilgiliBolumler,
         el('p', { class: 'ipucu' }, 'Genel tanıtım bilgisidir; resmî kaynakla doğrulanmamış olabilir. Eğitim yollarındaki bilgiler ayrı ayrı kaynak durumuyla gösterilir.'),
         kaynaklarKutusu(m),
         !det ? el('p', { class: 'ipucu' }, 'Bu meslek için ayrıntılı veri dosyası (veri/meslek/' + id + '.json) bulunamadı; kart bilgileri gösteriliyor.') : null)));
@@ -405,11 +411,18 @@
       el('p', { class: 'ipucu' }, 'Bilgiler resmî kurum raporlarından elle derlendi, kendiliğinden güncellenmez.')));
     cipCiz(); ciz();
     const hab = dizi(await MI.Veri.yukle('veri/gelecegin-meslekleri-haberler.json', true), 'haberler');
+    haberKap.append(el('a', { class: 'kart is-dunyasi-giris', href: '#/gelecegin-meslekleri/is-dunyasi-2032' },
+      el('p', { class: 'kucuk-etiket' }, 'Yeni · Dünya Ekonomik Forumu raporu'),
+      el('h2', { class: 'kucuk-baslik' }, 'İş dünyası 2032’ye nasıl değişiyor?'),
+      el('p', null, 'Büyüyen işler, dönüşen işler ve öne çıkan beceriler; sade bir dille.'),
+      el('span', { class: 'meslek-kart-link' }, 'İncele', ikon('ok-sag'))));
     if (hab.length) haberKap.append(MI.bolum('Mesleklerden haberler', el('div', { class: 'haber-izgara' }, hab.map((h) => el('article', { class: 'kart haber-kart' },
+      (h.gorseller || [])[0] ? el('div', { class: 'haber-kapak' }, MI.resim('assets' + h.gorseller[0].src, '', 'kapla')) : null,
       el('p', { class: 'kucuk-etiket' }, [metinOf(ilk(h, 'tur', 'kategori')), metinOf(ilk(h, 'tarih'))].filter(Boolean).join(' · ')),
       el('h3', { class: 'kucuk-baslik' }, metinOf(ilk(h, 'baslik', 'ad'))),
       el('p', null, metinOf(ilk(h, 'ozet', 'metin', 'aciklama'))),
-      ilk(h, 'kaynak', 'kaynakAdi') ? el('p', { class: 'ipucu' }, 'Kaynak: ', metinOf(ilk(h, 'kaynak', 'kaynakAdi'))) : null)))));
+      ilk(h, 'kaynak', 'kaynakAdi') ? el('p', { class: 'ipucu' }, 'Kaynak: ', metinOf(ilk(h, 'kaynak', 'kaynakAdi'))) : null,
+      el('a', { class: 'meslek-kart-link', href: '#/gelecegin-meslekleri/haberler/' + encodeURIComponent(h.id) }, 'Haberin devamını oku', ikon('ok-sag')))))));
     MI.Baykus.sayfa('Mesleklerin nasıl değiştiğini keşfet. Bir karta dokunarak ayrıntılarına geçebilirsin.', 'sunum');
   }
 
@@ -502,6 +515,7 @@
       kabulBu && (Array.isArray(kabulBu) ? kabulBu.length : true) ? MI.bolum('Kabul yöntemi', el('div', { class: 'kart' }, Array.isArray(kabulBu) ? kabulBu.map((k) => genelIcerik(k)) : typeof kabulBu === 'string' ? el('p', null, kabulBu) : genelIcerik(kabulBu))) : null,
       programBu && (Array.isArray(programBu) ? programBu.length : true) ? MI.bolum('Program türü', el('div', { class: 'kart' }, Array.isArray(programBu) ? programBu.map((k) => genelIcerik(k)) : typeof programBu === 'string' ? el('p', null, programBu) : genelIcerik(programBu))) : null,
       ilgili.length ? MI.bolum('Bu lise türünden geçen meslek yolları', el('div', { class: 'meslek-izgara sik' }, ilgili.slice(0, 24).map((m) => MI.meslekKarti(m)))) : null,
+      el('p', null, el('a', { class: 'pill pill-ikincil', href: '#/okullar' }, 'Okul listesine bak (Eskişehir, Ankara, İstanbul, Tekirdağ)')),
       el('p', { class: 'ipucu' }, 'Okulların tek tek listesi ve taban puanları her yıl MEB tarafından yayımlanır; güncel listeye MEB’in lise yerleştirme duyurularından bak, seçeneklerini rehber öğretmeninle birlikte konuş.')));
     MI.Baykus.sayfa('Bu lise türünün kabul yöntemini ve eğitim ortamını inceleyebilirsin. Karar tamamen sana ait.', 'sunum');
   }
@@ -554,5 +568,361 @@
     MI.Baykus.sayfa('Bu alandaki meslekleri ve eğitim seçeneklerini inceleyebilirsin. Şimdi bir meslek seçmen gerekmiyor.', 'sunum', ['‘Neden bu alan?’ kutusunda bu alanın derslerinle bağlantısını görebilirsin.', 'Bir mesleğe dokunarak o mesleği yakından inceleyebilirsin.']);
   }
 
-  MI.Sayfalar = { meslekler, meslekDetay, gelecek, liseTurleri, alanlar, alanDetay, genelIcerik };
+
+  /* ======================= 24 Aralık 2026 güncellemesi: yeni sayfalar ======================= */
+  const disLink = (url, metin) => url && /^https?:\/\//.test(url) ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', class: 'dis-link' }, metin || url) : null;
+  const kirinti = (...parca) => el('nav', { class: 'kirinti', 'aria-label': 'Sayfa yolu' }, ...parca.flatMap((p, i) => [i ? ' / ' : null, p]).filter((x) => x !== null));
+  const varlikYolu = (src) => (src ? 'assets' + src : null);
+
+  /* ---- Kaynaklar ---- */
+  const DURUM_AD = { dogrulandi: 'Kontrol edildi', dogrulanmadi: 'Henüz kontrol edilmedi', 'suresi-gecti': 'Süresi geçmiş olabilir' };
+  async function kaynaklar(kok) {
+    MI.sayfaBasligi('Kaynaklar');
+    const liste = dizi(await MI.Veri.yukle('veri/kaynaklar.json', true), 'kaynaklar');
+    let seciliKurum = null, arama = '';
+    const kurumlar = [...new Set(liste.map((k) => k.kurum || 'diger'))];
+    const kurumAd = (k) => (k === 'diger' ? 'Diğer kurumlar ve mevzuat' : k);
+    const izgara = el('div', { class: 'kaynak-izgara' });
+    const cipler = el('div', { class: 'cipler' });
+    const sayac = el('p', { class: 'ipucu', role: 'status' });
+    const ciz = () => {
+      MI.temizle(izgara);
+      const q = MI.normal(arama);
+      const s = liste.filter((k) => (!seciliKurum || (k.kurum || 'diger') === seciliKurum) && (!q || MI.normal([k.ad, k.kurum, k.desteklenenBilgi, k.aciklama].filter(Boolean).join(' ')).includes(q)));
+      sayac.textContent = s.length + ' kaynak gösteriliyor (toplam ' + liste.length + ').';
+      if (!s.length) izgara.append(el('p', { class: 'ipucu' }, 'Bu aramaya uyan kaynak yok.'));
+      s.forEach((k) => izgara.append(el('article', { class: 'kart kaynak-kart', id: 'kaynak-' + k.id },
+        el('p', { class: 'kucuk-etiket' }, kurumAd(k.kurum || 'diger')),
+        el('h3', { class: 'kucuk-baslik' }, k.ad),
+        k.desteklenenBilgi ? el('p', null, k.desteklenenBilgi) : null,
+        k.aciklama && k.aciklama !== k.desteklenenBilgi ? el('p', { class: 'ipucu' }, k.aciklama) : null,
+        el('div', { class: 'rozetler' },
+          k.belgeYili ? el('span', { class: 'rozet' }, 'Belge yılı: ' + k.belgeYili) : null,
+          k.durum ? el('span', { class: 'rozet' + (k.durum === 'dogrulandi' ? ' rozet-dogru' : '') }, DURUM_AD[k.durum] || k.durum) : null),
+        k.erisimTarihi ? el('p', { class: 'ipucu' }, 'Erişim tarihi: ' + k.erisimTarihi) : null,
+        disLink(k.url, 'Kaynağı aç ↗'))));
+    };
+    const cipCiz = () => { MI.temizle(cipler).append(el('button', { class: 'cip' + (!seciliKurum ? ' aktif' : ''), type: 'button', onclick: () => { seciliKurum = null; cipCiz(); ciz(); } }, 'Tümü'),
+      ...kurumlar.map((k) => el('button', { class: 'cip' + (seciliKurum === k ? ' aktif' : ''), type: 'button', onclick: () => { seciliKurum = seciliKurum === k ? null : k; cipCiz(); ciz(); } }, kurumAd(k)))); };
+    const ara = el('input', { class: 'girdi', type: 'search', placeholder: 'Kaynaklarda ara', 'aria-label': 'Kaynaklarda ara', oninput: (e) => { arama = e.target.value; ciz(); } });
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      el('header', { class: 'liste-ust' }, MI.ustEtiket('Bilgilerin dayanağı'),
+        el('h1', { class: 'sayfa-baslik' }, 'Kaynak', el('span', { class: 'vurgu' }, 'lar')),
+        el('p', { class: 'aciklama' }, 'Meslek, eğitim yolu, lise ve gelecek bilgileri hangi kaynaklara dayanıyor? Burada ' + liste.length + ' kaynak listelenir.')),
+      el('div', { class: 'kart bilgi-kart' },
+        el('h2', { class: 'kucuk-baslik' }, 'Bilgiler nasıl hazırlandı?'),
+        el('ul', { class: 'tik-liste' },
+          el('li', null, ikon('tik'), el('span', null, 'Eğitim yolları, lise türleri ve okul listeleri MEB, ÖSYM, YÖK Atlas ve ilgili kurumların yayımladığı belgelere dayanır. Her meslek sayfasının altındaki “Kaynaklar” bölümü o mesleğin kaynaklarını gösterir.')),
+          el('li', null, ikon('tik'), el('span', null, 'İlk işe girme süresi ve kazanç grubu TÜİK’in yükseköğretim istihdam göstergelerinden alınır. TÜİK bu veride TL tutarı yayımlamaz.')),
+          el('li', null, ikon('tik'), el('span', null, '“Piyasa Gerçeği” bölümündeki rekabet, yapay zekâ etkisi ve öneriler editör değerlendirmesidir; resmî istatistik değildir.')),
+          el('li', null, ikon('tik'), el('span', null, 'Geleceğin meslekleri ve “İş dünyası 2032” sayfası Dünya Ekonomik Forumu (WEF) gibi kurumların raporlarına dayanır; bunlar işveren beklentisidir, kesin tahmin değildir.')),
+          el('li', null, ikon('tik'), el('span', null, 'Keşif testi bir yetenek ölçümü değildir; ilgi ve tercihlerini fark etmene yardım eden bir keşif aracıdır.')),
+          el('li', null, ikon('tik'), el('span', null, '“Okul eki” rozetli meslek sayfaları okulumuzca eklenmiştir; bilgiler henüz resmî kaynakla doğrulanmamıştır.')))),
+      el('div', { class: 'ara-satir' }, ara), cipler, sayac, izgara,
+      el('p', { class: 'ipucu' }, 'Kaynaklar elle derlenir ve kendiliğinden güncellenmez. Güncel bilgi için kaynağın kendi sayfasına bak.')));
+    cipCiz(); ciz();
+    MI.Baykus.sayfa('Burada bilgilerin hangi kaynaklara dayandığını görebilirsin.', 'sunum');
+  }
+
+  /* ---- Okullar (il il lise listesi) ---- */
+  const PROGRAM_TURU_AD = { AnadoluLisesi: 'Anadolu Lisesi', MTAL: 'Mesleki ve Teknik Anadolu Lisesi', 'ÇPAL': 'Çok Programlı Anadolu Lisesi', MESEM: 'Mesleki Eğitim Merkezi (MESEM)' };
+  const KABUL_AD = { 'yerel-yerlestirme': 'Yerel yerleştirme', karisik: 'Sınav puanı ya da yerel yerleştirme', lgs: 'Merkezî sınav (LGS) puanı', 'yetenek-sinavi': 'Yetenek sınavı' };
+  const okulTuru = (o) => { const p = (o.programlar || [])[0] || {}; return p.liseTuruId || ({ MTAL: 'mtal', 'ÇPAL': 'cpal', MESEM: 'mesem', AnadoluLisesi: 'anadolu-lisesi' })[p.programTuru] || 'anadolu-lisesi'; };
+  const okulTuruAd = (o) => { const p = (o.programlar || [])[0] || {}; if (p.liseTuruId) return liseAdi(p.liseTuruId); return PROGRAM_TURU_AD[p.programTuru] || p.programTuru || ''; };
+  let okulVeri = null;
+  async function okullarVerisi() { if (!okulVeri) okulVeri = dizi(await MI.Veri.yukle('veri/okullar-iller.json', true), 'iller'); return okulVeri; }
+  const okulDurum = { il: 'eskisehir', ilce: '', tur: '', ara: '' };
+
+  async function okullar(kok) {
+    MI.sayfaBasligi('Okullar');
+    const iller = await okullarVerisi();
+    if (!iller.length) { MI.temizle(kok).append(el('div', { class: 'sayfa' }, el('p', null, 'Okul verisi yüklenemedi.'))); return; }
+    if (!iller.some((p) => p.ilKodu === okulDurum.il)) okulDurum.il = iller[0].ilKodu;
+    const sonuc = el('div');
+    const ilCipleri = el('div', { class: 'cipler' });
+    const ilceSec = el('select', { class: 'girdi', 'aria-label': 'İlçe' });
+    const turSec = el('select', { class: 'girdi', 'aria-label': 'Lise türü' });
+    const ara = el('input', { class: 'girdi', type: 'search', placeholder: 'Okul adı ara', 'aria-label': 'Okul adı ara', value: okulDurum.ara });
+    const il = () => iller.find((p) => p.ilKodu === okulDurum.il);
+    const suzgecleriDoldur = () => {
+      const p = il();
+      MI.temizle(ilceSec).append(el('option', { value: '' }, 'Tüm ilçeler'), ...[...new Set(p.okullar.map((o) => o.ilce))].sort((a, b) => a.localeCompare(b, 'tr')).map((x) => el('option', { value: x }, x)));
+      ilceSec.value = okulDurum.ilce;
+      const turler = [...new Map(p.okullar.map((o) => [okulTuru(o), okulTuruAd(o)])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'tr'));
+      MI.temizle(turSec).append(el('option', { value: '' }, 'Tüm lise türleri'), ...turler.map(([id, ad]) => el('option', { value: id }, ad)));
+      if (!turler.some(([id]) => id === okulDurum.tur)) okulDurum.tur = '';
+      turSec.value = okulDurum.tur;
+    };
+    const ciz = () => {
+      const p = il();
+      const q = MI.normal(okulDurum.ara);
+      const s = p.okullar.filter((o) => (!okulDurum.ilce || o.ilce === okulDurum.ilce) && (!okulDurum.tur || okulTuru(o) === okulDurum.tur) && (!q || MI.normal(o.ad).includes(q)))
+        .sort((a, b) => a.ilce.localeCompare(b.ilce, 'tr') || a.ad.localeCompare(b.ad, 'tr'));
+      MI.temizle(sonuc).append(el('p', { class: 'ipucu', role: 'status' }, p.il + ': ' + s.length + ' okul gösteriliyor (il genelinde ' + p.okulSayisi + ' okul).'),
+        s.length ? el('div', { class: 'okul-izgara' }, s.map((o) => el('a', { class: 'kart okul-kart', href: '#/okullar/' + p.ilKodu + '/' + o.kurumKodu },
+          el('p', { class: 'kucuk-etiket' }, o.ilce + ' · ' + okulTuruAd(o)),
+          el('h3', { class: 'kucuk-baslik' }, o.ad),
+          el('span', { class: 'meslek-kart-link' }, 'Okulu incele', ikon('ok-sag'))))) : el('p', { class: 'ipucu' }, 'Bu süzgeçlere uyan okul yok.'));
+    };
+    const ilCiz = () => { MI.temizle(ilCipleri).append(...iller.map((p) => el('button', { class: 'cip' + (okulDurum.il === p.ilKodu ? ' aktif' : ''), type: 'button', 'aria-pressed': String(okulDurum.il === p.ilKodu), onclick: () => { okulDurum.il = p.ilKodu; okulDurum.ilce = ''; okulDurum.tur = ''; ilCiz(); suzgecleriDoldur(); ciz(); } }, p.il + ' (' + p.okulSayisi + ')'))); };
+    ilceSec.addEventListener('change', () => { okulDurum.ilce = ilceSec.value; ciz(); });
+    turSec.addEventListener('change', () => { okulDurum.tur = turSec.value; ciz(); });
+    ara.addEventListener('input', () => { okulDurum.ara = ara.value; ciz(); });
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      el('header', { class: 'liste-ust' }, MI.ustEtiket('Liseleri tanı'),
+        el('h1', { class: 'sayfa-baslik' }, 'Okul', el('span', { class: 'vurgu' }, 'lar')),
+        el('p', { class: 'aciklama' }, 'İlini seç; ilçe, lise türü ve okul adına göre süz. Okul bilgileri MEB okul dizininden derlendi.')),
+      el('p', null, el('a', { class: 'pill pill-ikincil', href: '#/okullar/yurt-disi' }, 'Yurt dışında lise seçenekleri →')),
+      ilCipleri,
+      el('div', { class: 'okul-suzgec' }, ara, ilceSec, turSec),
+      sonuc,
+      el('p', { class: 'ipucu' }, 'Okul listesi ve kabul bilgileri zamanla değişebilir; güncel ve kesin bilgi için MEB’in lise yerleştirme duyurularına ve okulun kendi sitesine bak, seçeneklerini rehber öğretmeninle konuş.')));
+    ilCiz(); suzgecleriDoldur(); ciz();
+    MI.Baykus.sayfa('Liseleri ilçe ve türüne göre inceleyebilirsin. Şimdiden karar vermen gerekmiyor.', 'sunum');
+  }
+
+  async function okulDetay(kok, ilKodu, kurumKodu) {
+    const iller = await okullarVerisi();
+    const p = iller.find((x) => x.ilKodu === ilKodu);
+    const o = p && p.okullar.find((x) => String(x.kurumKodu) === String(kurumKodu));
+    if (!o) return MI.uygulama.bulunamadi(kok);
+    MI.sayfaBasligi(o.ad);
+    const mtalAlan = new Map(dizi(await MI.Veri.yukle('veri/mtal-ve-diger-alanlar.json', true), 'alanlar').map((a) => [a.id, a.ad]));
+    const bilgi = (bas, deger) => deger ? el('div', { class: 'cam-kart' }, el('span', { class: 'cam-etiket' }, bas), el('strong', null, deger)) : null;
+    const kabulKutu = (kb) => {
+      if (!kb) return el('p', { class: 'ipucu' }, 'Bu program için kabul bilgisi kayıtlı değil.');
+      return el('div', null,
+        el('p', null, el('strong', null, KABUL_AD[kb.tur] || kb.tur || '')),
+        kb.aciklama ? el('p', null, kb.aciklama) : null,
+        Array.isArray(kb.kirilimlar) && kb.kirilimlar.length ? el('ul', { class: 'tik-liste' }, kb.kirilimlar.map((k) => el('li', null, ikon('tik'), el('span', null, k.baglam + ': ', el('strong', null, KABUL_AD[k.tur] || k.tur))))) : null,
+        el('p', { class: 'ipucu' }, kb.kaynakTuru === 'resmi' ? 'Kaynak: MEB (resmî).' : 'Kaynak: ikincil kaynak; resmî olarak doğrulanmadı.', kb.ogretimYili ? ' Öğretim yılı: ' + kb.ogretimYili + '.' : ''));
+    };
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      kirinti(el('a', { href: '#/okullar' }, 'Okullar'), el('span', null, o.ad)),
+      el('header', { class: 'liste-ust' }, MI.ustEtiket(p.il + ' · ' + o.ilce),
+        el('h1', { class: 'sayfa-baslik' }, o.ad),
+        el('div', { class: 'rozetler' }, el('span', { class: 'rozet' }, okulTuruAd(o)))),
+      el('div', { class: 'cam-izgara okul-bilgi' }, bilgi('İlçe', o.ilce), bilgi('Adres', o.adres), bilgi('Telefon', o.telefon)),
+      o.web ? el('p', null, disLink(o.web, 'Okulun resmî sitesi ↗')) : null,
+      ...(o.programlar || []).map((pr) => MI.bolum('Program: ' + (pr.liseTuruId ? liseAdi(pr.liseTuruId) : PROGRAM_TURU_AD[pr.programTuru] || pr.programTuru),
+        el('div', { class: 'kart' },
+          el('h3', { class: 'kucuk-baslik' }, 'Kabul yöntemi'), kabulKutu(pr.kabulBilgisi),
+          (pr.sunulanAlanlar || []).length ? [el('h3', { class: 'kucuk-baslik' }, 'Sunulan alanlar'),
+            el('ul', { class: 'tik-liste' }, pr.sunulanAlanlar.map((a) => el('li', null, ikon('tik'), el('span', null, (mtalAlan.get(a.alanId) || a.alanId) + (a.dalId ? ' — ' + a.dalId : '')))))] : null,
+          pr.liseTuruId || ['MTAL', 'ÇPAL', 'MESEM'].includes(pr.programTuru) ? el('p', null, el('a', { href: '#/lise-turleri/' + okulTuru(o) }, 'Bu lise türü hakkında bilgi al')) : el('p', null, el('a', { href: '#/lise-turleri/anadolu-lisesi' }, 'Anadolu liseleri hakkında bilgi al'))))),
+      el('p', { class: 'ipucu' }, 'Bilgiler MEB okul dizini ve okulun kendi sitesinden derlendi (il verisi güncellemesi: ' + p.guncellemeTarihi + '). Kesin bilgi için okulun kendi sitesine bak.'),
+      MI.pill('Okul listesine dön', '#/okullar', 'ikincil')));
+    MI.Baykus.sayfa('Bu okulun türünü, kabul yöntemini ve sunduğu alanları inceleyebilirsin.', 'sunum');
+  }
+
+  /* ---- İş dünyası 2032 ---- */
+  const BECERI_KADEME = (net) => net >= 50 ? { ad: 'Çok hızlı yükseliyor', s: 4 } : net >= 30 ? { ad: 'Yükseliyor', s: 3 } : net >= 10 ? { ad: 'Biraz yükseliyor', s: 2 } : { ad: 'Yerini koruyor', s: 1 };
+  function oneCikanBeceriler(veri, profil, adet = 3) {
+    const bul = (id) => veri.beceriler.find((b) => b.id === id);
+    const n = [];
+    for (const k of veri.beceriKurallari || []) {
+      const r = profil ? profil[k.boyut] : undefined;
+      if (typeof r !== 'number') continue;
+      const g = k.yon === 'yuksek' ? r - 60 : 40 - r;
+      if (g < 0) continue;
+      n.push({ beceri: bul(k.beceriId), neden: k.neden, guc: g });
+    }
+    const sec = n.sort((a, b) => b.guc - a.guc || b.beceri.net - a.beceri.net).filter((e, i, arr) => arr.findIndex((t) => t.beceri.id === e.beceri.id) === i).slice(0, adet).map(({ beceri, neden }) => ({ beceri, neden }));
+    sec.push({ beceri: bul('yz-okuryazarligi'), neden: 'İşverenler bu becerinin neredeyse her işte daha çok kullanılmasını bekliyor.' });
+    return sec.filter((x) => x.beceri);
+  }
+  const kademeNokta = (s) => el('span', { class: 'kademe-nokta', 'aria-hidden': 'true' }, [1, 2, 3, 4].map((i) => el('span', { class: i <= s ? 'dolu' : '' })));
+
+  async function isDunyasiBolumu(m) {
+    const veri = await MI.Veri.yukle('veri/is-dunyasi-2032.json', true);
+    if (!veri || !veri.beceriler) return null;
+    const gelecek = m.gelecegin_meslegi_id ? true : false;
+    const bek = gelecek ? null : (veri.meslekBeklentileri || {})[m.id];
+    const beceriler = oneCikanBeceriler(veri, m.boyutProfili);
+    const TUR = { talep: 'Talebi artması beklenen', donusen: 'Teknolojiyle dönüşen', gelisen: 'Gelişen uzmanlık' };
+    return el('section', { class: 'bolum', id: 'is-dunyasi' },
+      el('h2', { class: 'bolum-baslik' }, 'İş dünyası 2032’ye doğru'),
+      bek ? el('div', { class: 'kart is-bek' },
+        el('h3', { class: 'kucuk-baslik' }, 'İşverenler ne bekliyor?'),
+        el('span', { class: 'rozet rozet-bek bek-' + bek.tur }, TUR[bek.tur] || bek.tur),
+        el('p', null, bek.neden),
+        el('p', { class: 'ipucu' }, 'Raporda geçen iş: “', bek.rol, '”. Bu mesleğin adıyla birebir aynı olmayabilir; tek bir kaynağa dayanır.')) : null,
+      beceriler.length ? el('div', { class: 'kart' },
+        el('h3', { class: 'kucuk-baslik' }, '2032’de bu meslekte öne çıkan beceriler'),
+        el('ul', { class: 'beceri-liste' }, beceriler.map(({ beceri, neden }) => { const k = BECERI_KADEME(beceri.net); return el('li', null,
+          el('div', { class: 'beceri-ust' }, el('strong', null, beceri.ad), el('span', { class: 'beceri-kademe' }, kademeNokta(k.s), k.ad)),
+          el('p', { class: 'ipucu' }, neden)); })),
+        el('p', { class: 'ipucu' }, 'Kademe: işverenlerin bu becerinin kullanımında bekledikleri artış (dünya geneli, ', veri.kaynak.donem, '). Mesleğin profiliyle eşleştirmeyi ' + (window.ATA_AYAR ? window.ATA_AYAR.ad : 'Ata İzi') + ' yaptı.'),
+        el('p', { class: 'ipucu' }, 'Kaynak: ', veri.kaynak.kurum, ' · İşlerin Geleceği 2027 · işveren beklentisi, ', veri.kaynak.donem)) : null,
+      el('p', null, el('a', { href: '#/gelecegin-meslekleri/is-dunyasi-2032' }, 'İş dünyası 2032’ye nasıl değişiyor? →')));
+  }
+
+  async function isDunyasi(kok, ortaokul) {
+    MI.sayfaBasligi('İş dünyası 2032');
+    const v = await MI.Veri.yukle('veri/is-dunyasi-2032.json', true);
+    if (!v) { MI.temizle(kok).append(el('div', { class: 'sayfa' }, el('p', null, 'Veri yüklenemedi.'))); return; }
+    const idx = d().meslekById;
+    const isSatiri = (x, isaret) => { const mm = x.meslekId && idx.get(x.meslekId); return el('li', null,
+      el('span', { class: 'is-ad' }, mm ? el('a', { href: '#/meslekler/' + mm.id }, x.ad) : x.ad),
+      x.deger != null ? el('strong', { class: 'is-deger' + (x.deger < 0 ? ' eksi' : '') }, (x.deger > 0 && isaret !== false ? '+' : '') + '%' + String(x.deger).replace('-', '−')) : null); };
+    const K = v.kaynak;
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      kirinti(el('a', { href: '#/gelecegin-meslekleri' }, 'Geleceğin meslekleri'), el('span', null, 'İş dünyası 2032')),
+      el('header', { class: 'liste-ust' }, MI.ustEtiket('Dünya Ekonomik Forumu · ' + K.ad),
+        el('h1', { class: 'sayfa-baslik' }, 'İş dünyası ', el('span', { class: 'vurgu' }, '2032’ye'), ' nasıl değişiyor?'),
+        el('p', { class: 'aciklama' }, ortaokul ? 'Robotlar her işi yapacak mı? Hangi işlere daha çok ihtiyaç olacak? Geleceğin işleri ve becerileri, ortaokul öğrencileri için sade bir anlatımla.' : 'Büyüyen işler, dönüşen işler ve öne çıkan beceriler; sade bir dille.')),
+      el('div', { class: 'cipler' },
+        el('a', { class: 'cip' + (!ortaokul ? ' aktif' : ''), href: '#/gelecegin-meslekleri/is-dunyasi-2032' }, 'Genel anlatım'),
+        el('a', { class: 'cip' + (ortaokul ? ' aktif' : ''), href: '#/gelecegin-meslekleri/is-dunyasi-2032/ortaokul' }, 'Ortaokul için sade anlatım')),
+      el('div', { class: 'kart bilgi-kart' },
+        el('p', null, K.kurum, ', ', K.yayin, ' ayında yayımladığı raporda ', String(K.ekonomi), ' ekonomide ', String(K.sektor), ' sektörden ', K.isveren, ' işverene sordu (', K.anket, '). Rapor ', K.donem, ' dönemine bakıyor.'),
+        el('p', { class: 'ipucu' }, 'Rakamlar işverenlerin beklentisidir; ölçülmüş istihdam ya da kesin bir tahmin değildir.')),
+      MI.bolum('Büyük resim', el('div', { class: 'rakam-izgara' },
+        [['' + v.isler.yeniIs + ' milyon', 'yeni iş doğması bekleniyor'], ['' + v.isler.kaybolanIs + ' milyon', 'işin ortadan kalkması bekleniyor'], ['+' + v.isler.netArtis + ' milyon', 'net iş artışı'], ['%' + v.isler.degisimYuzde, 'işlerin değişmesi bekleniyor']].map(([a, b]) => el('div', { class: 'kart rakam-kart' }, el('strong', null, a), el('span', null, b))))),
+      MI.bolum('Değişimi yönlendiren güçler', el('div', { class: 'kaynak-izgara' }, v.gucler.map((g) => el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, g.ad), el('p', null, el('strong', null, g.rakam), ' ', g.rakamAciklamasi), el('p', { class: 'ipucu' }, g.metin))))),
+      MI.bolum('En hızlı büyümesi beklenen işler', el('div', { class: 'kart' }, el('p', { class: 'ipucu' }, 'Yüzde olarak büyüme beklentisi (dünya geneli).'), el('ul', { class: 'is-liste' }, v.hizliBuyuyen.map((x) => isSatiri(x))))),
+      MI.bolum('En çok kişiye yeni iş açması beklenen işler', el('div', { class: 'kart' }, el('p', { class: 'ipucu' }, 'Milyon kişi olarak beklenen artış (dünya geneli).'), el('ul', { class: 'is-liste' }, v.enCokKisiyeIs.map((x) => el('li', null, el('span', { class: 'is-ad' }, x.meslekId && idx.get(x.meslekId) ? el('a', { href: '#/meslekler/' + x.meslekId }, x.ad) : x.ad), x.deger != null ? el('strong', { class: 'is-deger' }, '+' + String(x.deger).replace('.', ',') + ' milyon') : null))))),
+      MI.bolum('Azalması beklenen işler', el('div', { class: 'kart' }, el('ul', { class: 'is-liste' }, (v.azalanIsler || []).map((x) => isSatiri(x))))),
+      MI.bolum('Öne çıkan beceriler', el('div', { class: 'kart' },
+        el('p', { class: 'ipucu' }, 'İşverenlerin bu becerinin kullanımında bekledikleri artışa göre sıralandı.'),
+        el('ul', { class: 'beceri-liste' }, [...v.beceriler].sort((a, b) => b.net - a.net).slice(0, ortaokul ? 10 : 15).map((b) => { const k = BECERI_KADEME(b.net); return el('li', null, el('div', { class: 'beceri-ust' }, el('strong', null, b.ad), el('span', { class: 'beceri-kademe' }, kademeNokta(k.s), k.ad))); })))),
+      v.turkiye ? MI.bolum('Türkiye', el('div', { class: 'kart' },
+        el('h3', { class: 'kucuk-baslik' }, 'Türkiye’de işverenleri en çok etkilemesi beklenen eğilimler'),
+        el('ol', { class: 'hamle-liste' }, v.turkiye.egilimSirasi.map((t) => el('li', null, t))),
+        el('h3', { class: 'kucuk-baslik' }, 'Bazı işlerde Türkiye ve dünya beklentisi'),
+        el('ul', { class: 'is-liste' }, v.turkiye.roller.map((r) => el('li', null, el('span', { class: 'is-ad' }, r.meslekId && idx.get(r.meslekId) ? el('a', { href: '#/meslekler/' + r.meslekId }, r.ad) : r.ad), el('strong', { class: 'is-deger' + (r.tr < 0 ? ' eksi' : '') }, 'Türkiye ' + (r.tr > 0 ? '+' : r.tr < 0 ? '−' : '') + '%' + Math.abs(r.tr) + ' · Dünya ' + (r.dunya > 0 ? '+' : r.dunya < 0 ? '−' : '') + '%' + Math.abs(r.dunya))))))) : null,
+      el('p', { class: 'ipucu' }, 'Kaynak: ', K.kurum, ' · ', K.ad, ' (', K.ozgunAd, '). ', disLink(K.url, 'Raporu aç ↗')),
+      el('p', { class: 'ipucu' }, 'Bu bir tahmindir; iş garantisi değildir.')));
+    MI.Baykus.sayfa('İş dünyasının nasıl değişebileceğini ve hangi becerilerin öne çıktığını keşfedebilirsin.', 'sunum');
+  }
+
+  /* ---- Haber ayrıntısı ---- */
+  async function haberDetay(kok, id) {
+    const hab = dizi(await MI.Veri.yukle('veri/gelecegin-meslekleri-haberler.json', true), 'haberler');
+    const h = hab.find((x) => x.id === id);
+    if (!h) return MI.uygulama.bulunamadi(kok);
+    MI.sayfaBasligi(h.baslik);
+    const meslekler = (h.meslekIds || []).map((x) => d().meslekById.get(x)).filter(Boolean);
+    const gorseller = (h.gorseller || []).map((g) => varlikYolu(g.src)).filter(Boolean);
+    MI.temizle(kok).append(el('div', { class: 'sayfa haber-detay' },
+      kirinti(el('a', { href: '#/gelecegin-meslekleri' }, 'Geleceğin meslekleri'), el('span', null, 'Haber')),
+      el('header', { class: 'liste-ust' }, MI.ustEtiket([h.kaynakAdi, h.kapsam].filter(Boolean).join(' · ')),
+        el('h1', { class: 'sayfa-baslik' }, h.baslik),
+        el('p', { class: 'ipucu' }, [h.yayinTarihi || h.tarih, h.sonBasvuru ? 'Son başvuru: ' + h.sonBasvuru : null].filter(Boolean).join(' · '))),
+      gorseller.length ? el('div', { class: 'haber-gorseller' }, gorseller.map((g, i) => MI.resim(g, h.baslik + ' — görsel ' + (i + 1), 'kapla'))) : null,
+      el('p', { class: 'aciklama' }, h.ozet || h.kisa),
+      (h.onemli || []).length ? el('ul', { class: 'tik-liste' }, h.onemli.map((x) => el('li', null, ikon('tik'), el('span', null, x.metin)))) : null,
+      (h.rakamlar || []).length ? el('div', { class: 'rakam-izgara' }, h.rakamlar.map((r) => el('div', { class: 'kart rakam-kart' }, el('strong', null, r.deger), el('span', null, r.etiket)))) : null,
+      ...(h.govde || []).map((b) => MI.bolum(b.baslik, el('div', { class: 'kart' }, (b.paragraflar || []).map((p) => el('p', null, p)),
+        (b.maddeler || []).length ? el('ul', { class: 'tik-liste' }, b.maddeler.map((p) => el('li', null, ikon('tik'), el('span', null, typeof p === 'string' ? p : metinOf(p))))) : null))),
+      h.baglanti ? el('p', { class: 'ipucu' }, h.baglanti) : null,
+      h.uyari || h.neden ? el('p', { class: 'not' }, h.uyari || h.neden) : null,
+      (h.sss || []).length ? MI.bolum('Sık sorulan sorular', h.sss.map((s) => el('details', { class: 'acilir' }, el('summary', null, s.soru), el('p', null, s.cevap)))) : null,
+      h.ilgiliSayfa && h.ilgiliSayfa.yol ? el('div', { class: 'kart bilgi-kart' }, el('h3', { class: 'kucuk-baslik' }, h.ilgiliSayfa.ad), el('p', null, h.ilgiliSayfa.aciklama), el('a', { href: '#' + h.ilgiliSayfa.yol }, h.ilgiliSayfa.ad + ' sayfasına git →')) : null,
+      meslekler.length ? MI.bolum('İlgili meslekler', el('div', { class: 'meslek-izgara sik' }, meslekler.map((m) => MI.meslekKarti(m)))) : null,
+      el('p', { class: 'ipucu' }, 'Kaynak: ', h.kaynakAdi || '', ' ', disLink(h.url, '· Kaynağı aç ↗')),
+      MI.pill('Geleceğin mesleklerine dön', '#/gelecegin-meslekleri', 'ikincil')));
+    MI.Baykus.sayfa('Bu haberde mesleklerle ilgili güncel bir gelişmeyi okuyabilirsin.', 'sunum');
+  }
+
+
+  /* ---- Yurt dışında lise (24 Aralık 2026 güncellemesi) ---- */
+  let ydVeri = null;
+  async function ydYukle() { if (!ydVeri) ydVeri = await MI.Veri.yukle('veri/yurt-disi-liseler.json', true); return ydVeri; }
+  const YD_SIMGE = { ca: '🇨🇦', uk: '🇬🇧', us: '🇺🇸', ie: '🇮🇪', de: '🇩🇪', eu_global: '🇪🇺' };
+  const ydDurum = { ulke: '', yol: '', butce: '' };
+  function ydProgramKarti(p, v) {
+    const durum = v.basvuruDurumlari[p.cycleStatus] || '';
+    return el('details', { class: 'kart yd-kart' },
+      el('summary', null,
+        el('span', { class: 'kucuk-etiket' }, (YD_SIMGE[p.countryId] || '') + ' ' + p.country + ' · ' + (v.yolTurleri[p.pathwayType] || '')),
+        el('h3', { class: 'kucuk-baslik' }, p.name),
+        el('div', { class: 'rozetler' },
+          v.butceTurleri[p.budgetTier] ? el('span', { class: 'rozet' }, v.butceTurleri[p.budgetTier]) : null,
+          durum ? el('span', { class: 'rozet' + (p.cycleStatus === 'open' ? ' rozet-dogru' : '') }, durum) : null,
+          p.duration ? el('span', { class: 'rozet' }, p.duration) : null)),
+      el('div', { class: 'yd-icerik' },
+        p.tuitionSummary ? el('p', null, el('strong', null, 'Ücret: '), p.tuitionSummary) : null,
+        p.scholarshipNote && p.scholarshipNote !== p.tuitionSummary ? el('p', null, el('strong', null, 'Burs: '), p.scholarshipNote) : null,
+        p.additionalCostsNote ? el('p', { class: 'ipucu' }, p.additionalCostsNote) : null,
+        p.eligibleGrades ? el('p', null, el('strong', null, 'Kimler için: '), p.eligibleGrades) : null,
+        p.applicationCycleText ? el('p', null, el('strong', null, 'Başvuru dönemi: '), p.applicationCycleText) : null,
+        p.nextKnownDeadline ? el('p', null, el('strong', null, 'Bilinen sonraki son tarih: '), p.nextKnownDeadline) : null,
+        (p.middleSchoolPrepSteps || []).length ? [el('h4', { class: 'kucuk-baslik' }, 'Şimdiden neler yapabilirsin?'),
+          el('ul', { class: 'tik-liste' }, p.middleSchoolPrepSteps.map((s) => el('li', null, ikon('tik'), el('span', null, s))))] : null,
+        p.legalNotes ? el('div', { class: 'not' },
+          p.legalNotes.visaType ? el('p', null, el('strong', null, 'Vize: '), p.legalNotes.visaType) : null,
+          p.legalNotes.guardianshipNote ? el('p', null, el('strong', null, 'Vasi ve izin: '), p.legalNotes.guardianshipNote) : null,
+          p.legalNotes.equivalencyNote ? el('p', null, el('strong', null, 'Denklik: '), p.legalNotes.equivalencyNote) : null) : null,
+        (p.officialLinks || []).length ? el('p', { class: 'ipucu' }, 'Resmî sayfalar: ', ...p.officialLinks.flatMap((l, i) => [i ? ' · ' : null, disLink(l.url, l.label + ' ↗')]).filter(Boolean)) : null,
+        p.lastVerifiedAt ? el('p', { class: 'ipucu' }, 'Son kontrol: ' + p.lastVerifiedAt) : null));
+  }
+
+  async function yurtDisi(kok) {
+    MI.sayfaBasligi('Yurt dışında lise');
+    const v = await ydYukle();
+    if (!v) { MI.temizle(kok).append(el('div', { class: 'sayfa' }, el('p', null, 'Veri yüklenemedi.'))); return; }
+    const sonuc = el('div', { class: 'yd-liste' });
+    const sayac = el('p', { class: 'ipucu', role: 'status' });
+    const secim = (etiket, anahtar, secenekler) => {
+      const s = el('select', { class: 'girdi', 'aria-label': etiket }, el('option', { value: '' }, etiket + ': tümü'), ...Object.entries(secenekler).map(([k, ad]) => el('option', { value: k }, ad)));
+      s.value = ydDurum[anahtar];
+      s.addEventListener('change', () => { ydDurum[anahtar] = s.value; ciz(); });
+      return s;
+    };
+    const ciz = () => {
+      const l = v.programlar.filter((p) => (!ydDurum.ulke || p.countryId === ydDurum.ulke) && (!ydDurum.yol || p.pathwayType === ydDurum.yol)
+        && (!ydDurum.butce || (p.pathwayType !== 'tr_international_diploma' && p.budgetTier === ydDurum.butce)));
+      sayac.textContent = l.length + ' seçenek gösteriliyor (toplam ' + v.programlar.length + ').';
+      MI.temizle(sonuc);
+      if (!l.length) sonuc.append(el('p', { class: 'ipucu' }, 'Bu süzgeçlere uyan seçenek yok. “Türkiye’de uluslararası diploma” seçeneği bütçe süzgeciyle birlikte gösterilmez.'));
+      l.forEach((p) => sonuc.append(ydProgramKarti(p, v)));
+    };
+    const ulkeAd = Object.fromEntries(v.ulkeler.map((u) => [u.id, (YD_SIMGE[u.id] || '') + ' ' + u.name]));
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      kirinti(el('a', { href: '#/okullar' }, 'Okullar'), el('span', null, 'Yurt dışında lise')),
+      el('header', { class: 'liste-ust' }, MI.ustEtiket(v.durumEtiketi || 'Yurt dışında lise'),
+        el('h1', { class: 'sayfa-baslik' }, 'Yurt dışında ', el('span', { class: 'vurgu' }, 'lise')),
+        el('p', { class: 'aciklama' }, 'Değişim programları, burslar ve yurt dışındaki liseler: hangi yollar var, kimler başvurabilir, nelere dikkat etmeli? Şimdiden karar vermen gerekmiyor; merak ettiğin için bakabilirsin.')),
+      MI.bolum('Bir ülke seç', el('div', { class: 'kaynak-izgara' }, v.ulkeler.map((u) => el('a', { class: 'kart okul-kart', href: '#/okullar/yurt-disi/' + v.ulkeSlug[u.id] },
+        el('p', { class: 'kucuk-etiket' }, (YD_SIMGE[u.id] || '') + ' ' + u.name),
+        el('h3', { class: 'kucuk-baslik' }, u.studentHook),
+        el('span', { class: 'meslek-kart-link' }, 'Ülkeyi incele', ikon('ok-sag')))))),
+      MI.bolum('Hangi yollar var?', el('div', { class: 'kaynak-izgara' }, v.yolAciklamalari.map((y) => el('div', { class: 'kart' },
+        el('h3', { class: 'kucuk-baslik' }, v.yolTurleri[y.yol] || y.yol), el('p', null, y.metin))))),
+      MI.bolum('Okul ve program seçenekleri',
+        el('div', { class: 'okul-suzgec' }, secim('Ülke', 'ulke', ulkeAd), secim('Yol', 'yol', v.yolTurleri), secim('Bütçe', 'butce', v.butceTurleri)),
+        sayac, sonuc),
+      MI.bolum('Bilmen gerekenler', el('div', { class: 'kaynak-izgara' }, v.denklik.map((d) => el('div', { class: 'kart' },
+        el('h3', { class: 'kucuk-baslik' }, d.baslik), el('p', null, d.metin),
+        d.baglanti ? el('p', { class: 'ipucu' }, disLink(d.baglanti.url, d.baglanti.etiket + ' ↗')) : null)))),
+      el('p', { class: 'ipucu' }, 'Bilgiler ' + (v.dogrulamaTarihi || '') + ' tarihinde kontrol edildi; başvuru tarihleri ve koşullar değişebilir. Güncel bilgi için programın resmî sayfasına bak, ailenle ve rehber öğretmeninle konuş.')));
+    ciz();
+    MI.Baykus.sayfa('Yurt dışında lise seçeneklerini merak ediyorsan buradan inceleyebilirsin.', 'sunum');
+  }
+
+  async function yurtDisiUlke(kok, slug) {
+    const v = await ydYukle();
+    const ulkeId = v && Object.keys(v.ulkeSlug).find((k) => v.ulkeSlug[k] === slug);
+    const u = ulkeId && v.ulkeler.find((x) => x.id === ulkeId);
+    if (!u) return MI.uygulama.bulunamadi(kok);
+    MI.sayfaBasligi(u.name + ': yurt dışında lise');
+    const programlar = v.programlar.filter((p) => p.countryId === ulkeId);
+    const bilgi = (bas, deger) => deger ? el('div', { class: 'kart' }, el('h3', { class: 'kucuk-baslik' }, bas), el('p', null, deger)) : null;
+    MI.temizle(kok).append(el('div', { class: 'sayfa' },
+      kirinti(el('a', { href: '#/okullar' }, 'Okullar'), el('a', { href: '#/okullar/yurt-disi' }, 'Yurt dışında lise'), el('span', null, u.name)),
+      el('header', { class: 'liste-ust' }, MI.ustEtiket((YD_SIMGE[u.id] || '') + ' Yurt dışında lise'),
+        el('h1', { class: 'sayfa-baslik' }, u.name),
+        el('p', { class: 'aciklama' }, u.studentHook)),
+      el('div', { class: 'kaynak-izgara' },
+        bilgi('Sınıf karşılığı', u.gradeMapping), bilgi('Bütçe', u.budgetSummary), bilgi('Okul günleri', u.typicalDay),
+        bilgi('Diploma ve sonraki yollar', u.diplomaAndPaths), bilgi('Kimlere uygun?', u.interestHint)),
+      u.parentLegalSummary ? MI.bolum('Veliler için yasal notlar', el('div', { class: 'kart not' }, el('p', null, u.parentLegalSummary))) : null,
+      programlar.length ? MI.bolum('Seçenekler (' + programlar.length + ')', el('div', { class: 'yd-liste' }, programlar.map((p) => ydProgramKarti(p, v)))) : null,
+      el('p', { class: 'ipucu' }, 'Bilgiler ' + (v.dogrulamaTarihi || '') + ' tarihinde kontrol edildi; koşullar değişebilir.'),
+      MI.pill('Yurt dışı lise seçeneklerine dön', '#/okullar/yurt-disi', 'ikincil')));
+    MI.Baykus.sayfa('Bu ülkedeki lise seçeneklerini ve koşullarını inceleyebilirsin.', 'sunum');
+  }
+
+  MI.Sayfalar = { meslekler, meslekDetay, gelecek, liseTurleri, alanlar, alanDetay, genelIcerik, kaynaklar, okullar, okulDetay, isDunyasi, haberDetay, isDunyasiBolumu, yurtDisi, yurtDisiUlke };
 })();

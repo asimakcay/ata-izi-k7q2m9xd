@@ -1,9 +1,12 @@
 {
  "id": "arabulucu",
  "ad": "Arabulucu",
- "katalogDurumu": "okul-eki",
+ "katalogDurumu": "arastirildi",
  "esAnlamlilar": [
-  "arabuluculuk"
+  "arabulucu",
+  "arabuluculuk",
+  "uzlastirmaci",
+  "arabulucu avukat"
  ],
  "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
@@ -11,27 +14,31 @@
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "akademik-yuk": 80,
-  "analiz-sayisal": 65,
-  "detay-hassasiyet": 65,
-  "insanla-temas": 60,
-  "iletisim-ikna": 65,
-  "risk-sorumluluk": 65
+  "akademik-yuk": 70,
+  "analiz-sayisal": 50,
+  "detay-hassasiyet": 70,
+  "insanla-temas": 85,
+  "iletisim-ikna": 90,
+  "risk-sorumluluk": 55
  },
- "kisaTanim": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
+ "kisaTanim": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder.",
  "gunlukIsler": [
-  "Tarafları dinler",
-  "Çözüm yolları önerir",
-  "Uzlaşmayı yazılı hale getirir"
+  "Tarafların görüşlerini tarafsızca dinlemek",
+  "Anlaşma seçeneklerini ortaya koymak",
+  "Varılan anlaşmayı yazılı hâle getirmek"
  ],
  "calismaKosullari": [
-  "Taraflarla ayrı ayrı ve birlikte görüşmeler yapılır",
-  "Tarafsız kalmak gerekir"
+  "Arabuluculuk bürolarında ve serbest çalışma",
+  "Gergin durumlarda sakin kalmak gerekir",
+  "Tarafsız ve güven veren biri olmak önemlidir"
  ],
  "rotaIdleri": [
-  "arabulucu-rota-1"
+  "arabulucu-bolum-1"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
@@ -43,25 +50,61 @@
   "id": "hukuk-adalet",
   "ad": "Hukuk ve adalet"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "arabulucu",
+  "competition_level": "orta",
+  "competition_label": "Branşa Bağlı Rekabet",
+  "competition_note": "Anlaşmazlıkları mahkemeye gitmeden çözmeye yardımcı olan arabuluculuk için sertifika eğitimi gerekir; iş alanı kişinin ağına ve uzmanlığına bağlıdır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Dijital görüşme araçları yaygınlaşıyor; tarafları dinlemek ve uzlaştırmak insana özgü bir beceri olarak kalıyor.",
+  "future_outlook_short": "Anlaşmazlıkların hızlı çözümüne verilen önem arttıkça arabuluculuğa ilgi büyüyor.",
+  "standout_actions": [
+   "Hukuk, psikoloji ya da ilgili bir alanda temel eğitim al; arabuluculuk eğitimine bunun üzerine katıl.",
+   "Dinleme ve soru sorma becerini rol oynama ve atölyelerle geliştir.",
+   "Tarafsız ve sakin bir iletişim biçimi edin; her iki tarafın güvenini kazanmak işin özüdür."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Taraf görüşmeleri",
+    "share": "%40",
+    "detail": "Tarafları ayrı ayrı ve birlikte dinler."
+   },
+   {
+    "label": "Uzlaştırma oturumları",
+    "share": "%30",
+    "detail": "Çözüm seçeneklerini taraflarla birlikte geliştirir."
+   },
+   {
+    "label": "Hazırlık ve belgeleme",
+    "share": "%20",
+    "detail": "Dosyayı inceler, anlaşma metnini hazırlar."
+   },
+   {
+    "label": "İletişim ve planlama",
+    "share": "%10",
+    "detail": "Randevu ve süreç yönetimini yürütür."
+   }
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "arabulucu-rota-1",
+   "id": "arabulucu-bolum-1",
    "meslekId": "arabulucu",
-   "ad": "Lise → Hukuk → Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir)",
+   "ad": "Lise → Hukuk",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "programAdi": "Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "sosyal-bilimler-lisesi",
-      "imam-hatip-lisesi"
+      "anadolu-lisesi"
      ]
     },
     {
@@ -70,159 +113,112 @@
      "programAdi": "Hukuk (lisans)",
      "sureYil": 4,
      "girisKosulu": "YKS (eşit ağırlık puan türü)",
-     "kazanilanUnvanBelge": "Lisans diploması"
-    },
-    {
-     "sira": 3,
-     "seviye": "sertifika",
-     "programAdi": "Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir)",
-     "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "kazanilanUnvanBelge": "Hukuk mezunu"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "Arabulucu mesleğine en doğrudan Hukuk programından ulaşılır.",
-   "uyarilar": [],
-   "kaynakIds": [],
+   "nedenOnerildi": "Arabuluculuk için hukuk eğitimi temeldir.",
+   "uyarilar": [
+    "Arabulucu olmak için hukuk fakültesinden sonra arabuluculuk eğitimi ve sınavı gibi ek aşamalar gerekir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/arabulucu.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Dinleme",
-  "Tarafsızlık",
-  "İletişim",
-  "Empati",
-  "Müzakere"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/arabulucu",
   "seo": {
-   "title": "Arabulucu: Ne İş Yapar?",
-   "description": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
-   "og:title": "Arabulucu: Ne İş Yapar?",
-   "og:description": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
-   "og:image": null,
-   "canonical": null
+   "title": "Arabulucu: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder.",
+   "og:title": "Arabulucu: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/arabulucu.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/arabulucu"
   },
-  "bolumler": [
-   {
-    "baslik": "Arabulucu nedir?",
-    "satirlar": [
-     "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
-     "Alan",
-     "Hukuk ve adalet",
-     "Eğitim yolu",
-     "Lise → Hukuk → Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir)",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Tarafları dinler",
-     "Çözüm yolları önerir",
-     "Uzlaşmayı yazılı hale getirir",
-     "Çalışma koşulları",
-     "Taraflarla ayrı ayrı ve birlikte görüşmeler yapılır",
-     "Tarafsız kalmak gerekir",
-     "Gereken beceriler",
-     "Dinleme, Tarafsızlık, İletişim, Empati, Müzakere"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Hukuk → Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir)"
-    ]
-   },
-   {
-    "baslik": "Arabulucu hakkında sık sorulan sorular",
-    "satirlar": [
-     "Arabulucu ne iş yapar?",
-     "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder. Başlıca işleri: tarafları dinler; çözüm yolları önerir; uzlaşmayı yazılı hale getirir.",
-     "Arabulucu nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk (lisans) (4 yıl) → Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir).",
-     "Arabulucu olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
-     "Arabulucu için hangi beceriler gerekir?",
-     "Dinleme, Tarafsızlık, İletişim, Empati, Müzakere."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
     "soru": "Arabulucu ne iş yapar?",
-    "cevap": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder. Başlıca işleri: tarafları dinler; çözüm yolları önerir; uzlaşmayı yazılı hale getirir."
+    "cevap": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder. Başlıca işleri: tarafların görüşlerini tarafsızca dinlemek; anlaşma seçeneklerini ortaya koymak; varılan anlaşmayı yazılı hâle getirmek."
    },
    {
     "soru": "Arabulucu nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk (lisans) (4 yıl) → Arabuluculuk eğitimi (alanda eğitim, psikoloji, sosyoloji de olabilir)."
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → Hukuk (4 yıl)."
    },
    {
-    "soru": "Arabulucu olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+    "soru": "Arabulucu olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi yer alır."
    },
    {
-    "soru": "Arabulucu için hangi beceriler gerekir?",
-    "cevap": "Dinleme, Tarafsızlık, İletişim, Empati, Müzakere."
+    "soru": "Arabulucu olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Hukuk 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "Arabulucu mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/arabulucu#meslek",
    "name": "Arabulucu",
-   "description": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
-   "responsibilities": "Tarafları dinler; Çözüm yolları önerir; Uzlaşmayı yazılı hale getirir",
-   "skills": "Dinleme, Tarafsızlık, İletişim, Empati, Müzakere"
+   "description": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder.",
+   "responsibilities": "Tarafların görüşlerini tarafsızca dinlemek; Anlaşma seçeneklerini ortaya koymak; Varılan anlaşmayı yazılı hâle getirmek",
+   "url": "https://www.meslekizi.com/meslekler/arabulucu"
   },
   "ilgili_meslekler": {
    "Hukuk ve adalet alanındaki diğer meslekler": [
+    "adliye-kalem-gorevlisi",
+    "avukat",
     "hakim",
-    "savci",
-    "uluslararasi-iliskiler-uzmani",
-    "siyaset-bilimci",
     "kamu-yoneticisi",
-    "adliye-kalem-gorevlisi"
+    "kisisel-veri-koruma-uzmani",
+    "noter"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
-    "avukat"
+    "psikolog",
+    "sosyal-hizmet-uzmani",
+    "insan-kaynaklari-uzmani",
+    "rehber-ogretmen",
+    "sosyolog",
+    "halkla-iliskiler-uzmani"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Arabuluculuk büroları",
-   "Adliyelerdeki arabuluculuk büroları"
+   "Hukuk bürosu",
+   "Adliye",
+   "Kurum hukuk birimi"
   ],
-  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
+  "gozlem_aciklamasi": "Dosya hazırlığından duruşmaya, hukukçuların bir gününü yakından görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Tarafları dinler"
+    "ne": "Tarafların görüşlerini tarafsızca dinlemek"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Çözüm yolları önerir"
+    "ne": "Anlaşma seçeneklerini ortaya koymak"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Uzlaşmayı yazılı hale getirir"
+    "ne": "Varılan anlaşmayı yazılı hâle getirmek"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
+  "rozetler": [],
   "kategori": "Hukuk ve adalet",
   "ad": "Arabulucu",
-  "kisa": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder."
+  "kisa": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder."
  }
 }

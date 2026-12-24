@@ -1,10 +1,13 @@
 {
  "id": "illustrator",
- "ad": "İllüstratör (Çizer)",
- "katalogDurumu": "okul-eki",
+ "ad": "İllüstratör",
+ "katalogDurumu": "arastirildi",
  "esAnlamlilar": [
+  "illustrator",
+  "illustrasyon sanatcisi",
   "cizer",
-  "illustrasyon sanatcisi"
+  "kitap cizeri",
+  "cocuk kitabi cizeri"
  ],
  "soruKategoriId": "tasarim-gorsel",
  "ilgiKategoriIds": [
@@ -12,28 +15,32 @@
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "yaraticilik": 85,
-  "detay-hassasiyet": 55,
-  "el-becerisi": 50,
+  "yaraticilik": 95,
+  "detay-hassasiyet": 70,
+  "el-becerisi": 80,
   "insanla-temas": 30,
-  "iletisim-ikna": 30,
-  "akademik-yuk": 25
+  "iletisim-ikna": 45,
+  "akademik-yuk": 35,
+  "analiz-sayisal": 20
  },
- "kisaTanim": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
+ "kisaTanim": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür.",
  "gunlukIsler": [
-  "Metne ve fikre uygun çizim yapar",
-  "Dijital ya da elle çizim hazırlar",
-  "Yayınevi veya müşteriyle çalışır"
+  "Çizim fikirlerini taslak olarak hazırlamak",
+  "Çizimi kâğıtta ya da tablette tamamlamak",
+  "Müşteri ya da yayıncı geri bildirimine göre düzeltmek"
  ],
  "calismaKosullari": [
-  "Masa başında kâğıt ya da dijital tabletle çizim yapılır",
-  "Serbest çalışmada gelir düzensiz olabilir"
+  "Serbest ya da ajans ve yayınevlerinde çalışma",
+  "Teslim tarihlerine göre çalışılır",
+  "Kendi çizim tarzını geliştirmek önemlidir"
  ],
  "rotaIdleri": [
-  "illustrator-rota-1",
-  "illustrator-rota-2"
+  "illustrator-bolum-1"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
@@ -45,217 +52,176 @@
   "id": "tasarim-gorsel",
   "ad": "Tasarım ve görsel sanatlar"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "illustrator",
+  "competition_level": "yuksek",
+  "competition_label": "Yüksek Rekabet",
+  "competition_note": "Kitap, oyun, reklam ve dijital platformlarda çalışan çizerler çok; kendine özgü bir çizim dili ve güçlü portföy öne çıkarır.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "yuksek",
+  "ai_shift_summary": "Yapay zekâ ile görsel üretimi yaygınlaşıyor; kendine özgü anlatım, fikir ve müşteriyle birlikte çalışma çizerde kalıyor.",
+  "future_outlook_short": "Görsel anlatım her mecrada kullanıldığı için çizerlere ihtiyaç sürüyor; alan hızla değişiyor.",
+  "standout_actions": [
+   "Her gün çizim yapma alışkanlığı kazan ve çalışmalarını düzenli paylaş.",
+   "Çizim tabletleri ve dijital çizim programlarını öğren; hikâye anlatan işlerden portföy oluştur.",
+   "Müşteri ve yayıncılarla net iletişim kurmayı ve geri bildirimi işlemeyi çalış."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Eskiz ve fikir",
+    "share": "%25",
+    "detail": "Konuya göre fikir ve ilk çizimleri hazırlar."
+   },
+   {
+    "label": "Çizim ve boyama",
+    "share": "%45",
+    "detail": "Eskizleri son hâline getirir, renklendirir."
+   },
+   {
+    "label": "Müşteri ve yayıncı görüşmesi",
+    "share": "%15",
+    "detail": "Geri bildirimleri alır, düzeltmeleri yapar."
+   },
+   {
+    "label": "Portföy ve paylaşım",
+    "share": "%15",
+    "detail": "Çalışmalarını paylaşır, yeni iş fırsatlarını takip eder."
+   }
+  ],
+  "route_tags": [
+   "global_uzaktan"
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "illustrator-rota-1",
+   "id": "illustrator-bolum-1",
    "meslekId": "illustrator",
-   "ad": "Lise → Lisans",
+   "ad": "Lise → Grafik Tasarımı",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Güzel Sanatlar Lisesi",
+     "programAdi": "Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "guzel-sanatlar-lisesi"
+      "anadolu-lisesi"
      ]
     },
     {
      "sira": 2,
      "seviye": "lisans",
-     "programAdi": "Grafik Tasarım ya da İllüstrasyon ya da Resim (lisans)",
+     "programAdi": "Grafik Tasarımı (lisans)",
      "sureYil": 4,
-     "girisKosulu": "YKS (puan türü programa göre değişir)",
-     "kazanilanUnvanBelge": "Lisans diploması"
+     "girisKosulu": "YKS (eşit ağırlık puan türü)",
+     "kazanilanUnvanBelge": "Grafik tasarımcı"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "İllüstratör (Çizer) olarak çalışanların çoğu bu lisans programlarından gelir.",
-   "uyarilar": [
-    "Listelenen programlardan biri yeterlidir; programların puan türleri farklı olabilir."
-   ],
-   "kaynakIds": [],
-   "dogrulamaDurumu": "dogrulanmadi"
-  },
-  {
-   "id": "illustrator-rota-2",
-   "meslekId": "illustrator",
-   "ad": "Lise → Ön lisans (Grafik Tasarım)",
-   "asamalar": [
-    {
-     "sira": 1,
-     "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Güzel Sanatlar Lisesi",
-     "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Güzel sanatlar liseleri: özel yetenek sınavıyla",
-     "kazanilanUnvanBelge": "Lise diploması",
-     "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "guzel-sanatlar-lisesi"
-     ]
-    },
-    {
-     "sira": 2,
-     "seviye": "onlisans",
-     "programAdi": "Grafik Tasarım (ön lisans)",
-     "sureYil": 2,
-     "girisKosulu": "YKS (TYT puanıyla)",
-     "kazanilanUnvanBelge": "Ön lisans diploması (tekniker)"
-    }
-   ],
-   "oneriDurumu": "alternatif",
-   "nedenOnerildi": "İki yıllık ön lisans programıyla daha kısa sürede mesleğe başlanabilir.",
+   "nedenOnerildi": "İllüstratör mesleğine en doğrudan Grafik Tasarımı lisans programından ulaşılır; programa eşit ağırlık puanla öğrenci alınır.",
    "uyarilar": [],
-   "kaynakIds": [],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/illustrator.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Çizim becerisi",
-  "Yaratıcılık",
-  "Hikâye anlatma",
-  "Zaman yönetimi",
-  "Dijital araçlar"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/illustrator",
   "seo": {
-   "title": "İllüstratör (Çizer): Ne İş Yapar?",
-   "description": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
-   "og:title": "İllüstratör (Çizer): Ne İş Yapar?",
-   "og:description": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
-   "og:image": null,
-   "canonical": null
+   "title": "İllüstratör: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "İllüstratör: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/illustrator.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/illustrator"
   },
-  "bolumler": [
-   {
-    "baslik": "İllüstratör (Çizer) nedir?",
-    "satirlar": [
-     "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
-     "Alan",
-     "Tasarım ve görsel sanatlar",
-     "Eğitim yolu",
-     "Lise → Lisans",
-     "Toplam",
-     "8",
-     "yıllık eğitim",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Güzel Sanatlar Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Metne ve fikre uygun çizim yapar",
-     "Dijital ya da elle çizim hazırlar",
-     "Yayınevi veya müşteriyle çalışır",
-     "Çalışma koşulları",
-     "Masa başında kâğıt ya da dijital tabletle çizim yapılır",
-     "Serbest çalışmada gelir düzensiz olabilir",
-     "Gereken beceriler",
-     "Çizim becerisi, Yaratıcılık, Hikâye anlatma, Zaman yönetimi, Dijital araçlar"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Lisans",
-     "Lise → Ön lisans (Grafik Tasarım)"
-    ]
-   },
-   {
-    "baslik": "İllüstratör (Çizer) hakkında sık sorulan sorular",
-    "satirlar": [
-     "İllüstratör (Çizer) ne iş yapar?",
-     "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır. Başlıca işleri: metne ve fikre uygun çizim yapar; dijital ya da elle çizim hazırlar; yayınevi veya müşteriyle çalışır.",
-     "İllüstratör (Çizer) nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Grafik Tasarım ya da İllüstrasyon ya da Resim (lisans) (4 yıl).",
-     "İllüstratör (Çizer) olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Güzel Sanatlar Lisesi.",
-     "İllüstratör (Çizer) için hangi beceriler gerekir?",
-     "Çizim becerisi, Yaratıcılık, Hikâye anlatma, Zaman yönetimi, Dijital araçlar."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
-    "soru": "İllüstratör (Çizer) ne iş yapar?",
-    "cevap": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır. Başlıca işleri: metne ve fikre uygun çizim yapar; dijital ya da elle çizim hazırlar; yayınevi veya müşteriyle çalışır."
+    "soru": "İllüstratör ne iş yapar?",
+    "cevap": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür. Başlıca işleri: çizim fikirlerini taslak olarak hazırlamak; çizimi kâğıtta ya da tablette tamamlamak; müşteri ya da yayıncı geri bildirimine göre düzeltmek."
    },
    {
-    "soru": "İllüstratör (Çizer) nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Güzel Sanatlar Lisesi (4 yıl) → Grafik Tasarım ya da İllüstrasyon ya da Resim (lisans) (4 yıl)."
+    "soru": "İllüstratör nasıl olunur?",
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → Grafik Tasarımı (4 yıl)."
    },
    {
-    "soru": "İllüstratör (Çizer) olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Güzel Sanatlar Lisesi."
+    "soru": "İllüstratör olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi yer alır."
    },
    {
-    "soru": "İllüstratör (Çizer) için hangi beceriler gerekir?",
-    "cevap": "Çizim becerisi, Yaratıcılık, Hikâye anlatma, Zaman yönetimi, Dijital araçlar."
+    "soru": "İllüstratör olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Grafik Tasarımı 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "İllüstratör mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
-   "name": "İllüstratör (Çizer)",
-   "description": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
-   "responsibilities": "Metne ve fikre uygun çizim yapar; Dijital ya da elle çizim hazırlar; Yayınevi veya müşteriyle çalışır",
-   "skills": "Çizim becerisi, Yaratıcılık, Hikâye anlatma, Zaman yönetimi, Dijital araçlar"
+   "@id": "https://www.meslekizi.com/meslekler/illustrator#meslek",
+   "name": "İllüstratör",
+   "description": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür.",
+   "responsibilities": "Çizim fikirlerini taslak olarak hazırlamak; Çizimi kâğıtta ya da tablette tamamlamak; Müşteri ya da yayıncı geri bildirimine göre düzeltmek",
+   "url": "https://www.meslekizi.com/meslekler/illustrator"
   },
   "ilgili_meslekler": {
    "Tasarım ve görsel sanatlar alanındaki diğer meslekler": [
-    "moda-tasarimcisi",
-    "oyun-tasarimcisi",
     "animasyon-sanatcisi",
-    "heykeltiras",
     "fotografci",
-    "taki-tasarimcisi"
+    "geleneksel-sanatlar-ustasi",
+    "grafik-tasarimci",
+    "heykeltiras",
+    "ux-ui-tasarimcisi"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
-    "grafik-tasarimci",
-    "ressam"
+    "yazar",
+    "icerik-ureticisi",
+    "video-editoru",
+    "kameraman",
+    "sanat-tarihcisi",
+    "resim-ogretmeni"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Yayınevleri",
-   "Reklam ajansları",
-   "Serbest çalışma"
+   "Tasarım stüdyosu",
+   "Ajans",
+   "Atölye"
   ],
   "gozlem_aciklamasi": "Bir fikrin çizimden bitmiş işe nasıl dönüştüğünü stüdyoda izlersin.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Metne ve fikre uygun çizim yapar"
+    "ne": "Çizim fikirlerini taslak olarak hazırlamak"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Dijital ya da elle çizim hazırlar"
+    "ne": "Çizimi kâğıtta ya da tablette tamamlamak"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Yayınevi veya müşteriyle çalışır"
+    "ne": "Müşteri ya da yayıncı geri bildirimine göre düzeltmek"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
+  "rozetler": [],
   "kategori": "Tasarım ve görsel sanatlar",
-  "ad": "İllüstratör (Çizer)",
-  "kisa": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır."
+  "ad": "İllüstratör",
+  "kisa": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür."
  }
 }

@@ -1,0 +1,228 @@
+{
+ "id": "ic-hastaliklari-uzmani",
+ "ad": "İç hastalıkları uzmanı",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "ic hastaliklari uzmani",
+  "dahiliye",
+  "dahiliye uzmani",
+  "ic hastaliklari",
+  "dahiliyeci"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 82,
+  "risk-sorumluluk": 75,
+  "akademik-yuk": 96,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 35,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 30,
+  "analiz-sayisal": 88
+ },
+ "kisaTanim": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder.",
+ "gunlukIsler": [
+  "Hastanın şikâyetlerini dinleyip birden çok sistemi değerlendirmek",
+  "Tahlil ve görüntüleri yorumlamak",
+  "Uzun süreli hastalıkların tedavisini yönetmek"
+ ],
+ "calismaKosullari": [
+  "Hastane servisleri ve polikliniklerde çalışma",
+  "Zor ve karışık vakalarda \"dedektif gibi\" düşünmek gerekir",
+  "Yoğun nöbet olabilir"
+ ],
+ "rotaIdleri": [
+  "ic-hastaliklari-uzmani-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "ic-hastaliklari-uzmani",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Erişkin hastalıklarına genel bakan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; alt dallara geçiş de mümkündür.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Tanıyı destekleyen yazılımlar artıyor; hastayı bütün olarak değerlendirmek ve karar vermek hekime ait.",
+  "future_outlook_short": "Yaşlanan toplumda kronik hastalıklar arttığı için bu alanda uzmanlara ihtiyaç sürüyor.",
+  "standout_actions": [
+   "Fizyoloji ve patoloji derslerini bağlantılı çalış; hastalıkları bütün olarak görmek önemlidir.",
+   "Servis stajında hasta öyküsünü düzenli ve eksiksiz alma alışkanlığı kazan.",
+   "İleride hangi alt dalı seçeceğini görmek için farklı polikliniklerde gözlem yap."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Servis ve poliklinik",
+    "share": "%50",
+    "detail": "Erişkin hastaları muayene eder ve tedavilerini planlar."
+   },
+   {
+    "label": "Tetkik değerlendirme",
+    "share": "%25",
+    "detail": "Laboratuvar ve görüntüleme sonuçlarını yorumlar."
+   },
+   {
+    "label": "Nöbet ve konsültasyon",
+    "share": "%15",
+    "detail": "Diğer bölümlerden gelen hasta sorularına yanıt verir."
+   },
+   {
+    "label": "Kayıt ve eğitim",
+    "share": "%10",
+    "detail": "Dosyaları tutar, hastaya yaşam tarzı önerileri anlatır."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "ic-hastaliklari-uzmani-bolum-1",
+   "meslekId": "ic-hastaliklari-uzmani",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "İç hastalıkları uzmanı olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "İç hastalıkları uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/ic-hastaliklari-uzmani.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/ic-hastaliklari-uzmani",
+  "seo": {
+   "title": "İç hastalıkları uzmanı: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "İç hastalıkları uzmanı: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/ic-hastaliklari-uzmani.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/ic-hastaliklari-uzmani"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "İç hastalıkları uzmanı ne iş yapar?",
+    "cevap": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder. Başlıca işleri: hastanın şikâyetlerini dinleyip birden çok sistemi değerlendirmek; tahlil ve görüntüleri yorumlamak; uzun süreli hastalıkların tedavisini yönetmek."
+   },
+   {
+    "soru": "İç hastalıkları uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "İç hastalıkları uzmanı olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "İç hastalıkları uzmanı olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "İç hastalıkları uzmanı mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/ic-hastaliklari-uzmani#meslek",
+   "name": "İç hastalıkları uzmanı",
+   "description": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder.",
+   "responsibilities": "Hastanın şikâyetlerini dinleyip birden çok sistemi değerlendirmek; Tahlil ve görüntüleri yorumlamak; Uzun süreli hastalıkların tedavisini yönetmek",
+   "url": "https://www.meslekizi.com/meslekler/ic-hastaliklari-uzmani"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyokimyager",
+    "biyoteknolog",
+    "saglik-yoneticisi",
+    "istatistikci",
+    "sosyal-hizmet-uzmani",
+    "gerontolog"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Hastanın şikâyetlerini dinleyip birden çok sistemi değerlendirmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Tahlil ve görüntüleri yorumlamak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Uzun süreli hastalıkların tedavisini yönetmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "İç hastalıkları uzmanı",
+  "kisa": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder."
+ }
+}

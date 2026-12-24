@@ -89,7 +89,7 @@
     const k = Oturum.kullanici();
     if (k && !k.misafir) return girisYapildi(kok, k);
     const hata = el('p', { class: 'form-hata', role: 'alert', id: 'giris-hata' });
-    const no = el('input', { class: 'girdi', id: 'giris-no', name: 'no', autocomplete: 'username', inputmode: 'numeric', placeholder: 'Örn. 1001', required: true, 'aria-describedby': 'giris-hata' });
+    const no = el('input', { class: 'girdi', id: 'giris-no', name: 'no', autocomplete: 'username', inputmode: 'numeric', placeholder: 'Örn. 1024', required: true, 'aria-describedby': 'giris-hata' });
     const pin = el('input', { class: 'girdi', id: 'giris-pin', name: 'pin', type: 'password', autocomplete: 'current-password', inputmode: 'numeric', maxlength: '6', placeholder: '••••', 'aria-describedby': 'giris-hata' });
     const goster = el('input', { type: 'checkbox', id: 'pin-goster', onchange: (e) => { pin.type = e.target.checked ? 'text' : 'password'; } });
     const pinKutu = el('div', { class: 'alan-grup' }, el('label', { for: 'giris-pin' }, "PIN'in"), pin,
@@ -458,12 +458,12 @@
       el('label', { class: 'gorunmez', for: 'f-hedef' }, 'Olmak istediğin meslek'), inp, oneriler,
       el('div', { class: 'form-dugmeler' },
         el('button', { class: 'pill pill-birincil', type: 'submit' }, 'Devam et', ikon('ok-sag', 'pill-ok')),
-        el('button', { class: 'pill pill-ikincil', type: 'button', onclick: () => { inp.value = ''; genel(); } }, 'Henüz karar vermedim, teste devam et'))),
+        el('button', { class: 'pill pill-ikincil', type: 'button', onclick: () => { inp.value = ''; genel(); } }, 'Aklımda bir meslek yok'))),
       sonucKutu);
     inp.focus();
     if (inp.value) canliOneri();
     MI.Baykus.sayfa('Aklında bir meslek varsa yaz; onunla ilgili kısa sorularla başlayalım. Karar vermediysen ilgi alanlarını birlikte keşfedebiliriz.', 'merak',
-      ['Karar vermediysen ‘Henüz karar vermedim, teste devam et’ düğmesiyle ilgi keşfine geçebilirsin.']);
+      ['Karar vermediysen ‘Aklımda bir meslek yok’ düğmesiyle ilgi keşfine geçebilirsin. Sorun değil; seni tanıyıp sana yakın meslekleri birlikte keşfedelim.']);
   }
   const soruBaslik = (t) => el('h1', { class: 'form-soru' }, t);
 
@@ -479,13 +479,15 @@
       el('div', { class: 'ab-izgara', role: 'group', 'aria-label': metin.soru },
         ['a', 'b'].map((h) => el('button', { type: 'button', class: 'ab-kart' + (secili === h ? ' secili' : ''), 'aria-pressed': String(secili === h), onclick: () => sec(h) },
           el('span', { class: 'ab-harf', 'aria-hidden': 'true' }, h.toLocaleUpperCase('tr')), el('span', null, metin[h])))),
+      el('button', { type: 'button', class: 'ab-ikisi' + (secili === 'ab' ? ' secili' : ''), 'aria-pressed': String(secili === 'ab'), onclick: () => sec('ab') },
+        el('span', { class: 'ab-ikisi-im', 'aria-hidden': 'true' }, secili === 'ab' ? '✓' : '+'), el('span', null, 'Her ikisi de')),
       el('div', { class: 'form-dugmeler' }, el('button', { class: 'metin-dugme', type: 'button', onclick: () => {
         delete o.tanima[kid];
         o.tanimaGecilen = [...new Set([...(o.tanimaGecilen || []), kid])];
         MI.Baykus.atlamaOnayi();
         sonraki();
       } }, 'Soruyu geç')));
-    MI.Baykus.sayfa(sira === 1 ? 'İki seçenekten sana daha yakın olanı seç. Doğru ya da yanlış cevap yok.' : sira === 10 ? 'Son soru! Kısa sorular: içinden ilk geleni seçmen yeterli.' : null, 'merak',
+    MI.Baykus.sayfa(sira === 1 ? 'İki seçenekten sana yakın olanı seç; ikisi de uyuyorsa “Her ikisi de”yi seç. Doğru ya da yanlış cevap yok.' : sira === 10 ? 'Son soru! Kısa sorular: içinden ilk geleni seçmen yeterli.' : null, 'merak',
       ['Kısa sorular: içinden ilk geleni seçmen yeterli.', 'Bu cevaplar sana uygun alanı değil, seni daha iyi tanımamızı sağlar.']);
     const tus = (e) => { if (!document.body.contains(govde)) return document.removeEventListener('keydown', tus); if (e.key === 'a' || e.key === 'A') sec('a'); if (e.key === 'b' || e.key === 'B') sec('b'); };
     document.addEventListener('keydown', tus);
@@ -530,7 +532,7 @@
     const h = I()[hAdi];
     const L = h.olcek_sorulari.length;
     const kalan = toplam - n + 1;
-    const ilerlemeMetni = n === toplam ? 'Soru ' + n + ' / ' + toplam + ' · son soru' : 'Soru ' + n + ' / ' + toplam + ' · yaklaşık ' + Math.max(1, Math.ceil(kalan * 0.6)) + ' dk kaldı';
+    const ilerlemeMetni = n === toplam ? 'Soru ' + n + ' / ' + toplam + ' · son soru' : 'Soru ' + n + ' / ' + toplam;   // 15 Aralık 2026: süre tahmini kaldırıldı
     const bar = el('div', { class: 'ilerleme', role: 'progressbar', 'aria-label': 'Test ilerlemesi', 'aria-valuemin': '0', 'aria-valuemax': String(toplam), 'aria-valuenow': String(n - 1) },
       el('span', { style: { width: Math.round(((n - 1) / toplam) * 100) + '%' } }));
     const ust = el('div', { class: 'test-ust' }, el('p', { class: 'test-sayac' }, ilerlemeMetni), bar);
@@ -982,9 +984,11 @@
       MI.temizle(yuzdeKutu);
       MI.temizle(notlar);
       if (h && h.yuzde != null) {
-        yuzdeKutu.append(el('div', { class: 'yuzde-halka', css: { '--y': String(h.yuzde) } }, el('strong', null, '%' + h.yuzde), el('span', null, 'keşif puanı')),
+        const onPuan = h.cevapSayisi !== undefined;   // 15 Aralık 2026: dört sorunun bir kısmı yanıtlandıysa "ön puan"
+        yuzdeKutu.append(el('div', { class: 'yuzde-halka', css: { '--y': String(h.yuzde) } }, el('strong', null, '%' + h.yuzde), el('span', null, onPuan ? 'ön puan' : 'keşif puanı')),
           el('div', { class: 'yuzde-detay' },
-            el('p', null, metin.sonucAciklamasi),
+            el('p', null, onPuan ? 'Yanıtladığın ' + h.cevapSayisi + ' sorudaki tercihlerine göre hazırlanan ön puan.' : metin.sonucAciklamasi),
+            onPuan ? MI.pill('Soruları tamamla', '#/kesif/' + m.id + '/' + (kat.sorular.findIndex((q) => { const c = cevapAl(ks.cevaplar, q.id); return c === undefined || c === UNDECIDED; }) + 1), 'ikincil') : null,
             el('ul', { class: 'yuzde-kirilim' },
               el('li', null, 'Görev tercihlerin: %', String(h.testYuzdesi)),
               h.tanimaUyumu != null ? el('li', null, 'Seni tanıyalım cevapların: %', String(h.tanimaUyumu)) : null,
@@ -1018,8 +1022,8 @@
       const c = cevapAl(ks.cevaplar, q.id);
       const sec = q.secenekler.find((x) => x.id === c);
       const p = sec && satir ? satir.puanlar[q.id] && satir.puanlar[q.id][sec.id] : null;
-      const kad = p != null ? P().puanKademesi(p) : null;
-      const etiket = kad === 'uyumlu' ? 'Uyumlu' : kad === 'orta' ? 'Kısmen uyumlu' : kad ? 'Uyumsuz' : null;
+      const kad = p != null ? P().puanKademesi(p, !!sec.iliskili) : null;   // 15 Aralık 2026: alanla ilgili seçenekte 3 puan da "uyumlu"
+      const etiket = kad === 'uyumlu' ? 'Uyumlu' : kad === 'orta' ? 'Kısmen uyumlu' : kad ? 'Az uyumlu' : null;
       return el('li', null, el('span', { class: 'dayanak-soru' }, q.prompt),
         sec ? el('span', { class: 'dayanak-cevap' }, '“', sec.text, '”') : el('span', { class: 'dayanak-cevap bos' }, c === UNDECIDED ? 'Henüz karar veremedim' : 'Yanıtlanmadı'),
         etiket ? el('span', { class: 'rozet rozet-' + kad }, etiket) : null);

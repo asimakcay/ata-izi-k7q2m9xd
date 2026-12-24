@@ -1,0 +1,228 @@
+{
+ "id": "dermatolog",
+ "ad": "Dermatolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "dermatolog",
+  "dermatoloji",
+  "cildiye uzmani",
+  "cilt doktoru",
+  "cilt hastaliklari uzmani",
+  "deri hastaliklari uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 80,
+  "risk-sorumluluk": 55,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 25,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 65,
+  "analiz-sayisal": 70
+ },
+ "kisaTanim": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder.",
+ "gunlukIsler": [
+  "Cildi muayene edip hastalığı teşhis etmek",
+  "Cilt lezyonlarından küçük örnek alıp incelettirmek",
+  "İlaç, krem ve lazer gibi tedavileri planlamak"
+ ],
+ "calismaKosullari": [
+  "Hastane, poliklinik ve özel kliniklerde çalışma",
+  "Nöbet yükü diğer uzmanlıklara göre azdır",
+  "Çok sayıda hastayı kısa muayenelerle değerlendirmek gerekir"
+ ],
+ "rotaIdleri": [
+  "dermatolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "dermatolog",
+  "competition_level": "yuksek",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Tıp fakültesinden sonra uzmanlık sınavıyla girilen bu dal çok tercih ediliyor; tercih yoğunluğu her dönem değişiyor.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Görüntü analizi yapan yazılımlar tanıya yardım ediyor; hastayı muayene etmek ve tedaviyi planlamak ise hekimde kalıyor.",
+  "future_outlook_short": "Cilt sağlığı ve bakımı her yaşta ilgi gördüğü için bu alana duyulan ihtiyaç sürüyor.",
+  "standout_actions": [
+   "Tıp fakültesinde dahiliye ve patoloji derslerine özellikle önem ver; cilt hastalıkları çoğu zaman vücudun genel durumuyla bağlantılıdır.",
+   "Araştırma ve vaka sunumlarına katıl; uzmanlık tercihinde seni tanıtan çalışmalar fark yaratır.",
+   "Dikkatli gözlem ve not tutma alışkanlığı kazan; ciltteki küçük farkları görmek işin temelidir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Hasta muayenesi",
+    "share": "%45",
+    "detail": "Cilt, saç ve tırnak sorunlarını muayene eder, gerekirse dermatoskopla inceler."
+   },
+   {
+    "label": "Tanı ve tedavi planı",
+    "share": "%25",
+    "detail": "Test sonuçlarını değerlendirir, ilaç ve girişimsel tedaviyi planlar."
+   },
+   {
+    "label": "Küçük işlemler",
+    "share": "%20",
+    "detail": "Biyopsi ve lazer gibi işlemleri uygular."
+   },
+   {
+    "label": "Kayıt ve takip",
+    "share": "%10",
+    "detail": "Hasta dosyalarını günceller, kontrol randevularını planlar."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "dermatolog-bolum-1",
+   "meslekId": "dermatolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Dermatolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Dermatoloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/dermatolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/dermatolog",
+  "seo": {
+   "title": "Dermatolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder. Ne iş yapar, nasıl olunur, hangi lise ve kaç yıl okunur: {{AD}}’nde.",
+   "og:title": "Dermatolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder. Ne iş yapar, nasıl olunur, hangi lise ve kaç yıl okunur: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/dermatolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/dermatolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Dermatolog ne iş yapar?",
+    "cevap": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder. Başlıca işleri: cildi muayene edip hastalığı teşhis etmek; cilt lezyonlarından küçük örnek alıp incelettirmek; ilaç, krem ve lazer gibi tedavileri planlamak."
+   },
+   {
+    "soru": "Dermatolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Dermatolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Dermatolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Dermatolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/dermatolog#meslek",
+   "name": "Dermatolog",
+   "description": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder.",
+   "responsibilities": "Cildi muayene edip hastalığı teşhis etmek; Cilt lezyonlarından küçük örnek alıp incelettirmek; İlaç, krem ve lazer gibi tedavileri planlamak",
+   "url": "https://www.meslekizi.com/meslekler/dermatolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "guzellik-uzmani",
+    "biyokimyager",
+    "kimyager",
+    "biyoteknolog",
+    "adli-bilimci"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Cildi muayene edip hastalığı teşhis etmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Cilt lezyonlarından küçük örnek alıp incelettirmek"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "İlaç, krem ve lazer gibi tedavileri planlamak"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Dermatolog",
+  "kisa": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder."
+ }
+}

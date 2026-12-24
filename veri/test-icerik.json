@@ -4395,7 +4395,7 @@
  "ilgi_yonu_durum_etiketleri": {
   "one-cikan": "Öne çıkan",
   "kesfetmeye-acik": "Keşfetmeye açık",
-  "daha-az": "Bu yanıtlarda daha az seçtin",
+  "daha-az": "Henüz denemediğin bir yön",
   "veri-yok": "Henüz yeterli yanıt yok"
  },
  "tanisma_sorulari": {
@@ -6046,37 +6046,6 @@
       }
      },
      {
-      "meslekId": "pratisyen-hekim",
-      "ad": "Pratisyen Hekim (Aile Hekimi)",
-      "puanlar": {
-       "saglik-q1": {
-        "A": 4,
-        "B": 2,
-        "C": 4,
-        "D": 1
-       },
-       "saglik-q2": {
-        "A": 4,
-        "B": 5,
-        "C": 1,
-        "D": 2
-       },
-       "saglik-q3": {
-        "A": 2,
-        "B": 1,
-        "C": 3,
-        "D": 5
-       },
-       "saglik-q4": {
-        "A": 1,
-        "B": 4,
-        "C": 4,
-        "D": 3
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "cerrah",
       "ad": "Cerrah",
       "puanlar": {
@@ -6134,37 +6103,6 @@
         "B": 5,
         "C": 3,
         "D": 3
-       }
-      },
-      "okulEki": true
-     },
-     {
-      "meslekId": "psikiyatrist",
-      "ad": "Psikiyatrist",
-      "puanlar": {
-       "saglik-q1": {
-        "A": 4,
-        "B": 3,
-        "C": 3,
-        "D": 1
-       },
-       "saglik-q2": {
-        "A": 4,
-        "B": 4,
-        "C": 1,
-        "D": 3
-       },
-       "saglik-q3": {
-        "A": 3,
-        "B": 1,
-        "C": 3,
-        "D": 4
-       },
-       "saglik-q4": {
-        "A": 1,
-        "B": 3,
-        "C": 4,
-        "D": 4
        }
       },
       "okulEki": true
@@ -6292,6 +6230,688 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "dermatolog",
+      "bankaMeslekId": "saglik-dermatolog",
+      "ad": "Dermatolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "kardiyolog",
+      "bankaMeslekId": "saglik-kardiyolog",
+      "ad": "Kardiyolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "norolog",
+      "bankaMeslekId": "saglik-norolog",
+      "ad": "Nörolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "goz-doktoru",
+      "bankaMeslekId": "saglik-goz-doktoru",
+      "ad": "Göz doktoru",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "ortopedist",
+      "bankaMeslekId": "saglik-ortopedist",
+      "ad": "Ortopedist",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "radyolog",
+      "bankaMeslekId": "saglik-radyolog",
+      "ad": "Radyolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "plastik-cerrah",
+      "bankaMeslekId": "saglik-plastik-cerrah",
+      "ad": "Plastik cerrah",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "kadin-dogum-uzmani",
+      "bankaMeslekId": "saglik-kadin-dogum-uzmani",
+      "ad": "Kadın hastalıkları ve doğum uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "urolog",
+      "bankaMeslekId": "saglik-urolog",
+      "ad": "Ürolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "kbb-uzmani",
+      "bankaMeslekId": "saglik-kbb-uzmani",
+      "ad": "Kulak burun boğaz uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "beyin-cerrahi",
+      "bankaMeslekId": "saglik-beyin-cerrahi",
+      "ad": "Beyin ve sinir cerrahı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "ic-hastaliklari-uzmani",
+      "bankaMeslekId": "saglik-ic-hastaliklari-uzmani",
+      "ad": "İç hastalıkları uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "endokrinolog",
+      "bankaMeslekId": "saglik-endokrinolog",
+      "ad": "Endokrinolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "onkolog",
+      "bankaMeslekId": "saglik-onkolog",
+      "ad": "Onkolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "aile-hekimi",
+      "bankaMeslekId": "saglik-aile-hekimi",
+      "ad": "Aile hekimi",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "patolog",
+      "bankaMeslekId": "saglik-patolog",
+      "ad": "Patolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "halk-sagligi-uzmani",
+      "bankaMeslekId": "saglik-halk-sagligi-uzmani",
+      "ad": "Halk sağlığı uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "anestezi-uzmani",
+      "bankaMeslekId": "saglik-anestezi-uzmani",
+      "ad": "Anestezi uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "acil-tip-uzmani",
+      "bankaMeslekId": "saglik-acil-tip-uzmani",
+      "ad": "Acil tıp uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "fizik-tedavi-uzmani",
+      "bankaMeslekId": "saglik-fizik-tedavi-uzmani",
+      "ad": "Fiziksel tıp ve rehabilitasyon uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
+     },
+     {
+      "meslekId": "gastroenterolog",
+      "bankaMeslekId": "saglik-gastroenterolog",
+      "ad": "Gastroenterolog",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "gogus-hastaliklari-uzmani",
+      "bankaMeslekId": "saglik-gogus-hastaliklari-uzmani",
+      "ad": "Göğüs hastalıkları uzmanı",
+      "puanlar": {
+       "saglik-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "saglik-q2": {
+        "A": 5,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "saglik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "saglik-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+       }
+      }
      }
     ]
    },
@@ -6632,37 +7252,6 @@
       }
      },
      {
-      "meslekId": "aile-danismani",
-      "ad": "Aile Danışmanı",
-      "puanlar": {
-       "psikoloji-destek-q1": {
-        "A": 4,
-        "B": 4,
-        "C": 2,
-        "D": 1
-       },
-       "psikoloji-destek-q2": {
-        "A": 1,
-        "B": 4,
-        "C": 2,
-        "D": 4
-       },
-       "psikoloji-destek-q3": {
-        "A": 2,
-        "B": 4,
-        "C": 1,
-        "D": 4
-       },
-       "psikoloji-destek-q4": {
-        "A": 4,
-        "B": 1,
-        "C": 2,
-        "D": 4
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "engelli-yasam-destek-uzmani",
       "ad": "Engelli Yaşam Destek Uzmanı",
       "puanlar": {
@@ -6847,6 +7436,68 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "psikiyatrist",
+      "bankaMeslekId": "psikoloji-destek-psikiyatrist",
+      "ad": "Psikiyatrist",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "psikoloji-destek-q4": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       }
+      }
+     },
+     {
+      "meslekId": "aile-danismani",
+      "bankaMeslekId": "psikoloji-destek-aile-danismani",
+      "ad": "Aile danışmanı",
+      "puanlar": {
+       "psikoloji-destek-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       },
+       "psikoloji-destek-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "psikoloji-destek-q3": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       },
+       "psikoloji-destek-q4": {
+        "A": 3,
+        "B": 1,
+        "C": 1,
+        "D": 5
+       }
+      }
      }
     ]
    },
@@ -8114,37 +8765,6 @@
       }
      },
      {
-      "meslekId": "noter",
-      "ad": "Noter",
-      "puanlar": {
-       "hukuk-adalet-q1": {
-        "A": 5,
-        "B": 1,
-        "C": 3,
-        "D": 2
-       },
-       "hukuk-adalet-q2": {
-        "A": 2,
-        "B": 3,
-        "C": 1,
-        "D": 5
-       },
-       "hukuk-adalet-q3": {
-        "A": 2,
-        "B": 3,
-        "C": 5,
-        "D": 1
-       },
-       "hukuk-adalet-q4": {
-        "A": 1,
-        "B": 5,
-        "C": 3,
-        "D": 2
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "adliye-zabit-katibi",
       "ad": "Adliye Zabıt Katibi (Yazı İşleri Görevlisi)",
       "puanlar": {
@@ -8202,37 +8822,6 @@
         "B": 2,
         "C": 3,
         "D": 4
-       }
-      },
-      "okulEki": true
-     },
-     {
-      "meslekId": "arabulucu",
-      "ad": "Arabulucu",
-      "puanlar": {
-       "hukuk-adalet-q1": {
-        "A": 4,
-        "B": 1,
-        "C": 4,
-        "D": 2
-       },
-       "hukuk-adalet-q2": {
-        "A": 2,
-        "B": 4,
-        "C": 1,
-        "D": 4
-       },
-       "hukuk-adalet-q3": {
-        "A": 2,
-        "B": 4,
-        "C": 4,
-        "D": 1
-       },
-       "hukuk-adalet-q4": {
-        "A": 1,
-        "B": 4,
-        "C": 4,
-        "D": 2
        }
       },
       "okulEki": true
@@ -8360,6 +8949,99 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "noter",
+      "bankaMeslekId": "hukuk-adalet-noter",
+      "ad": "Noter",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      }
+     },
+     {
+      "meslekId": "arabulucu",
+      "bankaMeslekId": "hukuk-adalet-arabulucu",
+      "ad": "Arabulucu",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       },
+       "hukuk-adalet-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "hukuk-adalet-q3": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       }
+      }
+     },
+     {
+      "meslekId": "vergi-mufettisi",
+      "bankaMeslekId": "hukuk-adalet-vergi-mufettisi",
+      "ad": "Vergi müfettişi",
+      "puanlar": {
+       "hukuk-adalet-q1": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "hukuk-adalet-q2": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 1
+       },
+       "hukuk-adalet-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 1
+       },
+       "hukuk-adalet-q4": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       }
+      }
      }
     ]
    },
@@ -9689,37 +10371,6 @@
       "okulEki": true
      },
      {
-      "meslekId": "makine-ogrenmesi-uzmani",
-      "ad": "Makine Öğrenmesi Uzmanı",
-      "puanlar": {
-       "bilgisayar-teknoloji-q1": {
-        "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 3
-       },
-       "bilgisayar-teknoloji-q2": {
-        "A": 1,
-        "B": 5,
-        "C": 2,
-        "D": 3
-       },
-       "bilgisayar-teknoloji-q3": {
-        "A": 2,
-        "B": 1,
-        "C": 3,
-        "D": 5
-       },
-       "bilgisayar-teknoloji-q4": {
-        "A": 2,
-        "B": 3,
-        "C": 5,
-        "D": 1
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "prompt-muhendisi",
       "ad": "Prompt Mühendisi (Yapay Zekâ İletişim Uzmanı)",
       "puanlar": {
@@ -9805,37 +10456,6 @@
        },
        "bilgisayar-teknoloji-q4": {
         "A": 4,
-        "B": 4,
-        "C": 4,
-        "D": 1
-       }
-      },
-      "okulEki": true
-     },
-     {
-      "meslekId": "devops-muhendisi",
-      "ad": "DevOps Mühendisi",
-      "puanlar": {
-       "bilgisayar-teknoloji-q1": {
-        "A": 4,
-        "B": 2,
-        "C": 1,
-        "D": 5
-       },
-       "bilgisayar-teknoloji-q2": {
-        "A": 1,
-        "B": 3,
-        "C": 3,
-        "D": 5
-       },
-       "bilgisayar-teknoloji-q3": {
-        "A": 2,
-        "B": 1,
-        "C": 5,
-        "D": 4
-       },
-       "bilgisayar-teknoloji-q4": {
-        "A": 3,
         "B": 4,
         "C": 4,
         "D": 1
@@ -10055,37 +10675,6 @@
         "A": 4,
         "B": 5,
         "C": 2,
-        "D": 1
-       }
-      },
-      "okulEki": true
-     },
-     {
-      "meslekId": "yazilim-test-uzmani",
-      "ad": "Yazılım Test Uzmanı",
-      "puanlar": {
-       "bilgisayar-teknoloji-q1": {
-        "A": 4,
-        "B": 2,
-        "C": 1,
-        "D": 4
-       },
-       "bilgisayar-teknoloji-q2": {
-        "A": 1,
-        "B": 4,
-        "C": 2,
-        "D": 4
-       },
-       "bilgisayar-teknoloji-q3": {
-        "A": 2,
-        "B": 1,
-        "C": 4,
-        "D": 4
-       },
-       "bilgisayar-teknoloji-q4": {
-        "A": 2,
-        "B": 4,
-        "C": 4,
         "D": 1
        }
       },
@@ -10338,6 +10927,130 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "devops-muhendisi",
+      "bankaMeslekId": "bilgisayar-teknoloji-devops-muhendisi",
+      "ad": "DevOps mühendisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      }
+     },
+     {
+      "meslekId": "yazilim-test-muhendisi",
+      "bankaMeslekId": "bilgisayar-teknoloji-yazilim-test-muhendisi",
+      "ad": "Yazılım test mühendisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 1,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 3,
+        "C": 1,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       }
+      }
+     },
+     {
+      "meslekId": "sistem-yoneticisi",
+      "bankaMeslekId": "bilgisayar-teknoloji-sistem-yoneticisi",
+      "ad": "Sistem yöneticisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 3
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       }
+      }
+     },
+     {
+      "meslekId": "makine-ogrenmesi-muhendisi",
+      "bankaMeslekId": "bilgisayar-teknoloji-makine-ogrenmesi-muhendisi",
+      "ad": "Makine öğrenmesi mühendisi",
+      "puanlar": {
+       "bilgisayar-teknoloji-q1": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       },
+       "bilgisayar-teknoloji-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "bilgisayar-teknoloji-q4": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       }
+      }
      }
     ]
    },
@@ -11079,6 +11792,37 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "enerji-sistemleri-muhendisi",
+      "bankaMeslekId": "muhendislik-makineler-enerji-sistemleri-muhendisi",
+      "ad": "Enerji sistemleri mühendisi",
+      "puanlar": {
+       "muhendislik-makineler-q1": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 2
+       },
+       "muhendislik-makineler-q2": {
+        "A": 3,
+        "B": 1,
+        "C": 1,
+        "D": 5
+       },
+       "muhendislik-makineler-q3": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2
+       },
+       "muhendislik-makineler-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 1
+       }
+      }
      }
     ]
    },
@@ -16730,37 +17474,6 @@
       }
      },
      {
-      "meslekId": "illustrator",
-      "ad": "İllüstratör (Çizer)",
-      "puanlar": {
-       "tasarim-gorsel-sanatlar-q1": {
-        "A": 5,
-        "B": 2,
-        "C": 2,
-        "D": 4
-       },
-       "tasarim-gorsel-sanatlar-q2": {
-        "A": 2,
-        "B": 5,
-        "C": 4,
-        "D": 1
-       },
-       "tasarim-gorsel-sanatlar-q3": {
-        "A": 4,
-        "B": 2,
-        "C": 3,
-        "D": 3
-       },
-       "tasarim-gorsel-sanatlar-q4": {
-        "A": 1,
-        "B": 4,
-        "C": 3,
-        "D": 3
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "animator",
       "ad": "Animatör (2D-3D Animasyon Sanatçısı)",
       "puanlar": {
@@ -16976,6 +17689,37 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "illustrator",
+      "bankaMeslekId": "tasarim-gorsel-sanatlar-illustrator",
+      "ad": "İllüstratör",
+      "puanlar": {
+       "tasarim-gorsel-sanatlar-q1": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2
+       },
+       "tasarim-gorsel-sanatlar-q2": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 1
+       },
+       "tasarim-gorsel-sanatlar-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "tasarim-gorsel-sanatlar-q4": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       }
+      }
      }
     ]
    },
@@ -17562,6 +18306,37 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "muzik-produktoru",
+      "bankaMeslekId": "sinema-sahne-muzik-muzik-produktoru",
+      "ad": "Müzik prodüktörü",
+      "puanlar": {
+       "sinema-sahne-muzik-q1": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 3
+       },
+       "sinema-sahne-muzik-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1
+       },
+       "sinema-sahne-muzik-q3": {
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 5
+       },
+       "sinema-sahne-muzik-q4": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+       }
+      }
      }
     ]
    },
@@ -21078,6 +21853,37 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "satin-alma-uzmani",
+      "bankaMeslekId": "ticaret-isletme-girisim-satin-alma-uzmani",
+      "ad": "Satın alma uzmanı",
+      "puanlar": {
+       "ticaret-isletme-girisim-q1": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q2": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q3": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 1
+       },
+       "ticaret-isletme-girisim-q4": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      }
      }
     ]
    },
@@ -21449,37 +22255,6 @@
       }
      },
      {
-      "meslekId": "vergi-mufettisi",
-      "ad": "Vergi Müfettişi",
-      "puanlar": {
-       "finans-muhasebe-q1": {
-        "A": 1,
-        "B": 3,
-        "C": 5,
-        "D": 2
-       },
-       "finans-muhasebe-q2": {
-        "A": 5,
-        "B": 2,
-        "C": 3,
-        "D": 1
-       },
-       "finans-muhasebe-q3": {
-        "A": 2,
-        "B": 1,
-        "C": 3,
-        "D": 5
-       },
-       "finans-muhasebe-q4": {
-        "A": 2,
-        "B": 5,
-        "C": 1,
-        "D": 3
-       }
-      },
-      "okulEki": true
-     },
-     {
       "meslekId": "yatirim-danismani",
       "ad": "Yatırım Danışmanı",
       "puanlar": {
@@ -21633,6 +22408,37 @@
        }
       },
       "okulEki": true
+     },
+     {
+      "meslekId": "ic-denetci",
+      "bankaMeslekId": "finans-muhasebe-ic-denetci",
+      "ad": "İç denetçi",
+      "puanlar": {
+       "finans-muhasebe-q1": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 1
+       },
+       "finans-muhasebe-q2": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 1
+       },
+       "finans-muhasebe-q3": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5
+       },
+       "finans-muhasebe-q4": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+       }
+      }
      }
     ]
    },

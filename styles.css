@@ -702,10 +702,63 @@ label.pill { margin: 0; }
 .yazdir-ust .yazdir-logo { display: none; }
 @media print { .yazdir-ust { align-items: center; } .yazdir-ust .yazdir-logo { display: block; } .yazdir-ust strong { flex: 1; } }
 
-/* Demo notu (yalnız yayın-demo kopyası) */
-.demo-notu { margin: .25rem 0 .9rem; padding: .6rem .8rem; border: 1px dashed #0f766e; border-radius: .6rem; background: #ecfdf5; color: #134e4a; font-size: .92rem; line-height: 1.45; }
-
 /* Mobil: Atabot balonu alt bilgi (footer) yazılarının üstüne binmesin — alt bilgiye balon+maskot yüksekliği kadar alt boşluk */
 @media (max-width: 640px) {
   .alt-bilgi { padding-bottom: 15rem; }
 }
+
+/* 24 Aralık 2026: tanışma sorularında "Her ikisi de" seçeneği */
+.ab-ikisi { display: flex; align-items: center; justify-content: center; gap: .6rem; width: 100%; min-height: 3.5rem; margin: -.3rem 0 1rem; padding: .75rem 1.25rem; border: 2px solid var(--slate-200); border-radius: 1.1rem; background: #fff; cursor: pointer; font-size: 1rem; font-weight: 700; color: var(--navy); transition: all .15s; }
+.ab-ikisi:hover { border-color: var(--teal); }
+.ab-ikisi.secili { border-color: var(--teal); background: var(--teal-bg); }
+.ab-ikisi-im { display: flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--teal-bg); color: var(--teal); font-weight: 800; }
+.ab-ikisi.secili .ab-ikisi-im { background: var(--teal); color: #fff; }
+.rozet-az { background: #fee2e2; color: #991b1b; }
+
+/* ---- 24 Aralık 2026 güncellemesi: Kaynaklar, Okullar, İş dünyası 2032, haber ayrıntısı ---- */
+.kaynak-izgara, .okul-izgara { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 12px 0 20px; }
+.kaynak-kart, .okul-kart { display: flex; flex-direction: column; gap: 6px; }
+.okul-kart { text-decoration: none; color: inherit; transition: transform .15s ease, box-shadow .15s ease; }
+.okul-kart:hover { transform: translateY(-2px); }
+.okul-suzgec { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; margin: 12px 0; }
+.okul-suzgec .girdi { width: 100%; min-width: 0; }
+.okul-bilgi { margin: 14px 0; }
+.rakam-izgara { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.rakam-kart { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+.rakam-kart strong { font-size: 1.6rem; color: var(--vurgu, #e07a3f); }
+.is-liste, .beceri-liste { list-style: none; padding: 0; margin: 8px 0 0; }
+.is-liste li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,.07); }
+.is-liste li:last-child { border-bottom: 0; }
+.is-ad { flex: 1; }
+.is-deger { white-space: nowrap; color: #2e7d4f; }
+.is-deger.eksi { color: #b0413e; }
+.beceri-liste li { padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,.07); }
+.beceri-liste li:last-child { border-bottom: 0; }
+.beceri-liste p { margin: 4px 0 0; }
+.beceri-ust { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.beceri-kademe { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; white-space: nowrap; }
+.kademe-nokta { display: inline-flex; gap: 3px; }
+.kademe-nokta span { width: 9px; height: 9px; border-radius: 50%; background: rgba(0,0,0,.13); display: inline-block; }
+.kademe-nokta span.dolu { background: var(--vurgu, #e07a3f); }
+.is-bek .rozet { margin: 4px 0 8px; display: inline-block; }
+.is-dunyasi-giris { display: block; text-decoration: none; color: inherit; margin: 16px 0; border-left: 4px solid var(--vurgu, #e07a3f); }
+.haber-kapak { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; margin: -4px -4px 10px; background: rgba(0,0,0,.05); }
+.haber-kapak img, .haber-gorseller img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.haber-gorseller { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+.haber-gorseller figure { margin: 0; }
+.haber-gorseller img { height: auto; border-radius: 12px; }
+.haber-gorseller figcaption { font-size: .85rem; opacity: .75; margin-top: 4px; }
+@media (max-width: 640px) { .okul-suzgec { grid-template-columns: 1fr; } }
+
+.kaynak-kart .rozetler { flex-wrap: wrap; }
+.kaynak-kart .rozet { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+.kaynak-kart, .okul-kart { min-width: 0; }
+
+.yd-liste { display: grid; gap: 12px; margin: 10px 0 18px; }
+.yd-kart summary { cursor: pointer; display: grid; gap: 6px; }
+.yd-kart summary h3 { margin: 0; }
+.yd-kart .rozetler { flex-wrap: wrap; }
+.yd-kart .rozet { white-space: normal; }
+.yd-icerik { display: grid; gap: 6px; margin-top: 10px; }
+.yd-icerik h4 { margin: 8px 0 0; }
+.demo-notu { margin: .25rem 0 .9rem; padding: .6rem .8rem; border: 1px dashed #0f766e; border-radius: .6rem; background: #ecfdf5; color: #134e4a; font-size: .92rem; line-height: 1.45; }

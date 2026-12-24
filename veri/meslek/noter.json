@@ -1,35 +1,45 @@
 {
  "id": "noter",
  "ad": "Noter",
- "katalogDurumu": "okul-eki",
- "esAnlamlilar": null,
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "noter",
+  "noterlik",
+  "noter yardimcisi",
+  "noter adayi"
+ ],
  "soruKategoriId": "hukuk-adalet",
  "ilgiKategoriIds": [
   "hukuk-guvenlik-toplum"
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "akademik-yuk": 60,
+  "akademik-yuk": 80,
   "analiz-sayisal": 55,
-  "detay-hassasiyet": 70,
-  "insanla-temas": 75,
-  "iletisim-ikna": 85,
-  "risk-sorumluluk": 55
+  "detay-hassasiyet": 92,
+  "insanla-temas": 60,
+  "iletisim-ikna": 55,
+  "risk-sorumluluk": 65,
+  "duzen-belirsizlik": 20
  },
- "kisaTanim": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
+ "kisaTanim": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır.",
  "gunlukIsler": [
-  "Belgeleri kontrol eder",
-  "Kimlikleri doğrular",
-  "Belgeyi onaylayıp saklar"
+  "Belgelerin hukuka uygunluğunu denetlemek",
+  "Taraflara işlemin sonuçlarını açıklamak",
+  "İşlemleri düzenleyip onaylamak"
  ],
  "calismaKosullari": [
-  "Ofiste belgeler üzerinde titizlikle çalışılır",
-  "Hukuki sorumluluğu yüksek bir iştir"
+  "Noterlik bürosunda düzenli mesai ile çalışma",
+  "Dikkatli ve ayrıntıcı olmak şarttır",
+  "Hata yapma payı çok azdır"
  ],
  "rotaIdleri": [
-  "noter-rota-1"
+  "noter-bolum-1"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
@@ -41,185 +51,174 @@
   "id": "hukuk-adalet",
   "ad": "Hukuk ve adalet"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "noter",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Noterlik için hukuk eğitimi ve noterlik sınavı gerekir; atama sayısı sınırlı olduğundan sürece uzun hazırlanmak gerekir.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Dijital işlem ve elektronik imza yaygınlaşıyor; belgenin hukuka uygunluğunu denetleme ve resmî onay noterde kalıyor.",
+  "future_outlook_short": "Resmî belge ve sözleşme düzeni sürdükçe noterlik hizmetlerine ihtiyaç var.",
+  "standout_actions": [
+   "Hukuk fakültesinde medeni hukuk ve borçlar hukuku derslerine özellikle önem ver.",
+   "Avukatlık stajı ve noterlik stajı sürecinde ayrıntı ve düzen alışkanlığı kazan.",
+   "Dikkatli, tarafsız ve güven veren bir çalışma tarzı geliştir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Belge inceleme",
+    "share": "%35",
+    "detail": "Sözleşme ve vekâletnameleri hukuka uygunluk açısından inceler."
+   },
+   {
+    "label": "Onay ve imza işlemleri",
+    "share": "%30",
+    "detail": "Tarafların kimliğini doğrular, belgeleri onaylar."
+   },
+   {
+    "label": "Bilgilendirme",
+    "share": "%20",
+    "detail": "Vatandaşa işlemin sonuçlarını anlatır."
+   },
+   {
+    "label": "Kayıt ve yönetim",
+    "share": "%15",
+    "detail": "Ofisi yönetir, kayıtları düzenli tutar."
+   }
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "noter-rota-1",
+   "id": "noter-bolum-1",
    "meslekId": "noter",
-   "ad": "Lise → Hukuk Fakültesi → Noterlik sınavı ve stajı",
+   "ad": "Lise → Hukuk",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi",
+     "programAdi": "Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Sosyal bilimler liseleri: merkezî sınav puanıyla; Anadolu imam hatip liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "sosyal-bilimler-lisesi",
-      "imam-hatip-lisesi"
+      "anadolu-lisesi"
      ]
     },
     {
      "sira": 2,
      "seviye": "lisans",
-     "programAdi": "Hukuk Fakültesi (lisans)",
+     "programAdi": "Hukuk (lisans)",
      "sureYil": 4,
      "girisKosulu": "YKS (eşit ağırlık puan türü)",
-     "kazanilanUnvanBelge": "Lisans diploması"
-    },
-    {
-     "sira": 3,
-     "seviye": "sertifika",
-     "programAdi": "Noterlik sınavı ve stajı",
-     "sureYil": null,
-     "girisKosulu": null,
-     "kazanilanUnvanBelge": null
+     "kazanilanUnvanBelge": "Hukuk mezunu"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "Noter mesleğine en doğrudan Hukuk Fakültesi programından ulaşılır.",
-   "uyarilar": [],
-   "kaynakIds": [],
+   "nedenOnerildi": "Noterlik hukuk eğitimi gerektirir.",
+   "uyarilar": [
+    "Noter olmak için hukuk fakültesinden sonra staj ve sınav aşamalarından geçmek gerekir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/noter.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Dikkat",
-  "Düzenli çalışma",
-  "Hukuk bilgisi",
-  "Güvenilirlik",
-  "İletişim"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/noter",
   "seo": {
-   "title": "Noter: Ne İş Yapar?",
-   "description": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
-   "og:title": "Noter: Ne İş Yapar?",
-   "og:description": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
-   "og:image": null,
-   "canonical": null
+   "title": "Noter: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Noter: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/noter.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/noter"
   },
-  "bolumler": [
-   {
-    "baslik": "Noter nedir?",
-    "satirlar": [
-     "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
-     "Alan",
-     "Hukuk ve adalet",
-     "Eğitim yolu",
-     "Lise → Hukuk Fakültesi → Noterlik sınavı ve stajı",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Belgeleri kontrol eder",
-     "Kimlikleri doğrular",
-     "Belgeyi onaylayıp saklar",
-     "Çalışma koşulları",
-     "Ofiste belgeler üzerinde titizlikle çalışılır",
-     "Hukuki sorumluluğu yüksek bir iştir",
-     "Gereken beceriler",
-     "Dikkat, Düzenli çalışma, Hukuk bilgisi, Güvenilirlik, İletişim"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Hukuk Fakültesi → Noterlik sınavı ve stajı"
-    ]
-   },
-   {
-    "baslik": "Noter hakkında sık sorulan sorular",
-    "satirlar": [
-     "Noter ne iş yapar?",
-     "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır. Başlıca işleri: belgeleri kontrol eder; kimlikleri doğrular; belgeyi onaylayıp saklar.",
-     "Noter nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk Fakültesi (lisans) (4 yıl) → Noterlik sınavı ve stajı.",
-     "Noter olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi.",
-     "Noter için hangi beceriler gerekir?",
-     "Dikkat, Düzenli çalışma, Hukuk bilgisi, Güvenilirlik, İletişim."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
     "soru": "Noter ne iş yapar?",
-    "cevap": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır. Başlıca işleri: belgeleri kontrol eder; kimlikleri doğrular; belgeyi onaylayıp saklar."
+    "cevap": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır. Başlıca işleri: belgelerin hukuka uygunluğunu denetlemek; taraflara işlemin sonuçlarını açıklamak; işlemleri düzenleyip onaylamak."
    },
    {
     "soru": "Noter nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Sosyal Bilimler Lisesi ya da Anadolu İmam Hatip Lisesi (4 yıl) → Hukuk Fakültesi (lisans) (4 yıl) → Noterlik sınavı ve stajı."
+    "cevap": "Önerilen yol: Anadolu Lisesi (4 yıl) → Hukuk (4 yıl)."
    },
    {
-    "soru": "Noter olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Sosyal Bilimler Lisesi, Anadolu İmam Hatip Lisesi."
+    "soru": "Noter olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Anadolu Lisesi yer alır."
    },
    {
-    "soru": "Noter için hangi beceriler gerekir?",
-    "cevap": "Dikkat, Düzenli çalışma, Hukuk bilgisi, Güvenilirlik, İletişim."
+    "soru": "Noter olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Hukuk 4 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 8 yıldır."
+   },
+   {
+    "soru": "Noter mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/noter#meslek",
    "name": "Noter",
-   "description": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
-   "responsibilities": "Belgeleri kontrol eder; Kimlikleri doğrular; Belgeyi onaylayıp saklar",
-   "skills": "Dikkat, Düzenli çalışma, Hukuk bilgisi, Güvenilirlik, İletişim"
+   "description": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır.",
+   "responsibilities": "Belgelerin hukuka uygunluğunu denetlemek; Taraflara işlemin sonuçlarını açıklamak; İşlemleri düzenleyip onaylamak",
+   "url": "https://www.meslekizi.com/meslekler/noter"
   },
   "ilgili_meslekler": {
    "Hukuk ve adalet alanındaki diğer meslekler": [
+    "adliye-kalem-gorevlisi",
+    "arabulucu",
+    "avukat",
     "hakim",
-    "savci",
-    "uluslararasi-iliskiler-uzmani",
-    "siyaset-bilimci",
     "kamu-yoneticisi",
-    "adliye-kalem-gorevlisi"
+    "kisisel-veri-koruma-uzmani"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
-    "avukat"
+    "tapu-kadastro-uzmani",
+    "emlak-danismani",
+    "muhasebeci",
+    "mali-musavir",
+    "sosyal-guvenlik-uzmani"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Noterlikler"
+   "Hukuk bürosu",
+   "Adliye",
+   "Kurum hukuk birimi"
   ],
-  "gozlem_aciklamasi": "Bir adliyede ya da kamu kurumunda, açık oturum ve işlemleri izin dahilinde izlersin.",
+  "gozlem_aciklamasi": "Dosya hazırlığından duruşmaya, hukukçuların bir gününü yakından görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Belgeleri kontrol eder"
+    "ne": "Belgelerin hukuka uygunluğunu denetlemek"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Kimlikleri doğrular"
+    "ne": "Taraflara işlemin sonuçlarını açıklamak"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Belgeyi onaylayıp saklar"
+    "ne": "İşlemleri düzenleyip onaylamak"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
+  "rozetler": [],
   "kategori": "Hukuk ve adalet",
   "ad": "Noter",
-  "kisa": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır."
+  "kisa": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır."
  }
 }

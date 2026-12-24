@@ -129,6 +129,8 @@
 
   /* ======================= Yönlendirici ======================= */
   const dc = (x) => { try { return decodeURIComponent(x); } catch (_) { return x; } };
+  // 24 Aralık 2026: Meslek İzi'nin yeni kataloğuyla aynı olan okul-eki kopyaları kaldırıldı; eski bağlantılar yeni kayda yönlenir.
+  const ESKI_MESLEK_KIMLIKLERI = { 'yazilim-test-uzmani': 'yazilim-test-muhendisi', 'makine-ogrenmesi-uzmani': 'makine-ogrenmesi-muhendisi', 'pratisyen-hekim': 'aile-hekimi' };
   const ROTALAR = [
     [/^\/?$/, (k) => anaSayfa(k), 0],
     [/^\/ogrenci\/giris$/, (k) => MI.Test.giris(k), 1],
@@ -138,7 +140,15 @@
     [/^\/kesif\/([^/]+)(?:\/(\d+|sonuc))?$/, (k, m) => MI.Test.kesif(k, dc(m[1]), m[2]), 2],
     [/^\/meslekler$/, (k) => MI.Sayfalar.meslekler(k), 0],
     [/^\/meslekler\/([^/]+)$/, (k, m, q) => MI.Sayfalar.meslekDetay(k, dc(m[1]), q), 0],
-    [/^\/gelecegin-meslekleri(?:\/([^/]+))?$/, (k, m) => MI.Sayfalar.gelecek(k, m[1] && dc(m[1])), 0],
+    [/^\/gelecegin-meslekleri$/, (k) => MI.Sayfalar.gelecek(k, null), 0],
+    [/^\/gelecegin-meslekleri\/is-dunyasi-2032(?:\/(ortaokul))?$/, (k, m) => MI.Sayfalar.isDunyasi(k, m[1] === 'ortaokul'), 0],
+    [/^\/gelecegin-meslekleri\/haberler(?:\/([^/]+))?$/, (k, m) => (m[1] ? MI.Sayfalar.haberDetay(k, dc(m[1])) : MI.Sayfalar.gelecek(k, null)), 0],
+    [/^\/gelecegin-meslekleri\/([^/]+)$/, (k, m) => MI.Sayfalar.gelecek(k, dc(m[1])), 0],
+    [/^\/okullar$/, (k) => MI.Sayfalar.okullar(k), 0],
+    [/^\/okullar\/yurt-disi$/, (k) => MI.Sayfalar.yurtDisi(k), 0],
+    [/^\/okullar\/yurt-disi\/([a-z-]+)$/, (k, m) => MI.Sayfalar.yurtDisiUlke(k, m[1]), 0],
+    [/^\/okullar\/([a-z]+)(?:\/([0-9]+))?$/, (k, m) => (m[2] ? MI.Sayfalar.okulDetay(k, m[1], m[2]) : MI.Sayfalar.okullar(k)), 0],
+    [/^\/kaynaklar$/, (k) => MI.Sayfalar.kaynaklar(k), 0],
     [/^\/lise-turleri(?:\/([^/]+))?$/, (k, m) => MI.Sayfalar.liseTurleri(k, m[1] && dc(m[1])), 3],
     [/^\/alanlar$/, (k) => MI.Sayfalar.alanlar(k), 0],
     [/^\/alan\/([^/]+)$/, (k, m) => MI.Sayfalar.alanDetay(k, dc(m[1])), 3],
@@ -153,6 +163,11 @@
     const sorgu = new URLSearchParams(sorguMetni || '');
     const k = kok();
     menuKapat();
+    const eskiKimlik = yol.match(/^\/(meslekler|kesif)\/([^/]+)(\/.*)?$/);
+    if (eskiKimlik && ESKI_MESLEK_KIMLIKLERI[dc(eskiKimlik[2])]) {
+      location.replace('#/' + eskiKimlik[1] + '/' + ESKI_MESLEK_KIMLIKLERI[dc(eskiKimlik[2])] + (eskiKimlik[3] || ''));
+      return;
+    }
     const rehberde = yol.startsWith('/rehber');
     MI.Baykus.gizle(rehberde);
     let bulundu = false;

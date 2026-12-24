@@ -1,0 +1,716 @@
+{
+ "durumEtiketi": "Doğrulandı · Aralık 2026",
+ "dogrulamaTarihi": "16 Aralık 2026",
+ "ulkeSlug": {
+  "ca": "kanada",
+  "uk": "birlesik-krallik",
+  "us": "abd",
+  "ie": "irlanda",
+  "de": "almanya",
+  "eu_global": "avrupa-ve-kuresel"
+ },
+ "ilgiAlanlari": {
+  "ca": [
+   "teknoloji-uretim",
+   "dijital-dunya",
+   "tasarim-sanat",
+   "doga-tarim-cevre"
+  ],
+  "uk": [
+   "bilim-arastirma"
+  ],
+  "us": [
+   "spor-hareket"
+  ],
+  "ie": [],
+  "de": [
+   "teknoloji-uretim"
+  ],
+  "eu_global": [
+   "medya-dil-iletisim",
+   "egitim-destek"
+  ]
+ },
+ "yolTurleri": {
+  "scholarship_exchange": "Burslu değişim",
+  "direct_high_school": "Lise diploması",
+  "erasmus_school": "Okul üzerinden",
+  "tr_international_diploma": "Türkiye'de uluslararası diploma"
+ },
+ "yolAciklamalari": [
+  {
+   "yol": "scholarship_exchange",
+   "metin": "Bir dönem ya da bir yıl yurt dışında okuyup Türkiye’ye dönersin. Belgelerin MEB e-Denklik ile işlenir; YKS’ye Türkiye’ye dönünce girersin. Burslu ve düşük maliyetli programlar bu grupta."
+  },
+  {
+   "yol": "direct_high_school",
+   "metin": "Liseyi yurt dışında bitirip oranın diplomasını alırsın (örneğin Kanada eyalet diploması, GCSE/A-Level, IB). ABD’de, Birleşik Krallık’ta ve İrlanda’da bunun için özel okul gerekir."
+  },
+  {
+   "yol": "erasmus_school",
+   "metin": "Tek başına başvurmazsın. Okulunun Erasmus+ projesi varsa onun üzerinden kısa ya da uzun süreliğine yurt dışına gidersin."
+  },
+  {
+   "yol": "tr_international_diploma",
+   "metin": "Türkiye’de kalıp IB, Abitur, Matura, AP ya da PASCH diploması veren bir liseye gidersin. LGS tercihinde seçersin. Yurt dışındaki üniversitelere geçişi kolaylaştırır."
+  }
+ ],
+ "butceTurleri": {
+  "scholarship_grant": "Burs / hibe",
+  "accessible_10k_25k": "Ulaşılabilir",
+  "private_boarding_35k_plus": "Özel yatılı (35k+)"
+ },
+ "basvuruDurumlari": {
+  "open": "Başvuru açık",
+  "upcoming": "Yakında",
+  "closed_for_cycle": "Bu dönem kapandı",
+  "check_official": "Dönemsel kontrol"
+ },
+ "ulkeler": [
+  {
+   "id": "ca",
+   "name": "Kanada",
+   "coordinates": [
+    56.1,
+    -106.3
+   ],
+   "studentHook": "Seçmeli derslerle kendi yolunu seçebilirsin. Robotik, tasarım ve spor dersleri yaygın.",
+   "gradeMapping": "8. sınıf, Kanada’da 9. sınıfa (Grade 9) denk gelir. Nova Scotia’daki NSISP programına 7. sınıftan başlanabilir.",
+   "budgetSummary": "Okul ücreti yılda 10.500–17.000 CAD. Aile yanında kalma, sigorta ve başvuru ücretleri ayrıca ödenir.",
+   "typicalDay": "İstediğin seçmeli dersleri seçebilirsin. Robotik, tasarım, medya ve spor dersleri yaygın. Dersler projelerle işlenir. Aile yanında (homestay) kalırsın.",
+   "diplomaAndPaths": "Eyalet lise diploması (OSSD veya BC Dogwood).",
+   "interestHint": "Teknoloji, tasarım ve doğayı sevenlere uygun.",
+   "parentLegalSummary": "Kanada’da 17 yaş altı öğrencinin yanında ebeveyni yoksa Kanadalı ya da daimi oturumlu bir vasi gerekir. İki ebeveynin noter onaylı IMM 5646 beyanı da istenir."
+  },
+  {
+   "id": "uk",
+   "name": "Birleşik Krallık",
+   "coordinates": [
+    54,
+    -2.5
+   ],
+   "studentHook": "Üniforma, ev sistemi, kulüpler ve münazara var. Derslerde derinleşmek isteyenlere uygun.",
+   "gradeMapping": "8. sınıf, Year 9–10’a denk gelir (13–14 yaş).",
+   "budgetSummary": "Yalnızca özel okullar var (yatılı ya da gündüzlü). Yıllık ücret 35.000 GBP ve üzeri.",
+   "typicalDay": "Okul üniforması giyilir. Öğrenciler “house” denen gruplara ayrılır. Kulüp ve münazara kültürü güçlüdür. Önce GCSE, sonra A-Level ya da IB okunur.",
+   "diplomaAndPaths": "GCSE, A-Level veya IB Diploma.",
+   "interestHint": "Derslerde derinleşmek ve İngiltere’de üniversite okumak isteyenlere uygun.",
+   "parentLegalSummary": "4–17 yaş arası öğrenciler yalnızca lisanslı özel okullara kayıt olabilir. Child Student vizesi 558 GBP. 29 Mayıs 2025’ten beri dönem dışı bakım ve acil durum vasisi için Letter of Undertaking istenir."
+  },
+  {
+   "id": "us",
+   "name": "ABD",
+   "coordinates": [
+    39.8,
+    -98.6
+   ],
+   "studentHook": "Okul takımları, müzik, tiyatro ve AP dersleri var. Burslu değişim programları da bulunuyor.",
+   "gradeMapping": "8. sınıf, ABD’de Grade 9’a denk gelir (lise 9–12. sınıf).",
+   "budgetSummary": "Devlet lisesinde F-1 vizesiyle en fazla 12 ay okunur; toplam maliyet genelde 3.000–10.000 USD. Burslu değişim programları (ASSIST, YES/FLEX, AFS/YFU) ayrıdır.",
+   "typicalDay": "Okul takımları, müzik ve tiyatro etkinlikleri var. AP dersleri alabilirsin. Kampüs ve kulüp hayatı canlıdır. Devlet lisesinde en fazla 12 ay kalınır; liseyi bitirmek için özel okul gerekir.",
+   "diplomaAndPaths": "ABD lise diploması (US High School Diploma) ve AP.",
+   "interestHint": "Liderlik ve sporu sevenlere uygun. Burslu değişim yolları güçlü.",
+   "parentLegalSummary": "F-1 vizeli öğrenci devlet lisesinde en fazla 12 ay okuyabilir ve tüm masrafı öder. Liseyi bitirmek için I-20 veren özel okul gerekir. Kültürel değişim J-1 vizesiyle yapılır."
+  },
+  {
+   "id": "ie",
+   "name": "İrlanda",
+   "coordinates": [
+    53.2,
+    -9.5
+   ],
+   "studentHook": "İngilizce eğitim, sıcak aile yanı kültürü ve lise ortasında proje ile staj yaptığın Transition Year yılı var.",
+   "gradeMapping": "8. sınıf, İrlanda’da 3rd Year ya da Transition Year’a denk gelir.",
+   "budgetSummary": "AB dışından gelen öğrenciler yalnızca ücretli özel liselere girebilir.",
+   "typicalDay": "Dersler İngilizce işlenir. Aile yanında kalma kültürü sıcaktır. Lise ortasındaki Transition Year yılında proje ve staj yaparsın.",
+   "diplomaAndPaths": "Leaving Certificate (AB’deki üniversitelere geçiş için).",
+   "interestHint": "Proje ve staj yapmak isteyenlere uygun.",
+   "parentLegalSummary": "AB dışından gelen ve vize gereken 18 yaş altı öğrenciler ücretsiz devlet liselerine giremez; yalnızca ücretli özel okullara kayıt olabilir. İki ebeveynden noter onaylı muvafakatname ve kalınacak yer için Garda Síochána güvenlik onayı istenir."
+  },
+  {
+   "id": "de",
+   "name": "Almanya",
+   "coordinates": [
+    51.2,
+    10.4
+   ],
+   "studentHook": "Düzenli ve disiplinli bir ders temposu var. PASCH ve değişim programlarıyla Almanya’ya açılan kapı.",
+   "gradeMapping": "Lise düzeyi (değişim ya da PASCH).",
+   "budgetSummary": "YFU Türkiye programı kâr amacı gütmez. PASCH okulları için Almanya PASCH Bursu var.",
+   "typicalDay": "Ders temposu düzenli ve disiplinlidir. Teknik alanlara erken yönelinebilir. Kültür ve dil değişimi geleneği güçlüdür.",
+   "diplomaAndPaths": "YFU, PASCH bursu ve AFS değişimiyle gidilir. Türkiye’deki Abitur/PASCH liseleri, ücretsiz Alman üniversitelerine geçişe köprü olur.",
+   "interestHint": "Teknik alanları ve dil öğrenmeyi sevenlere uygun.",
+   "parentLegalSummary": "Yurt dışı değişim ve eş değerlik: Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+  },
+  {
+   "id": "eu_global",
+   "name": "Avrupa ve Küresel",
+   "coordinates": [
+    45.5,
+    3
+   ],
+   "studentHook": "Farklı kültürlerden arkadaşlarla aynı sınıftasın. Erasmus+ ve UWC ile okul projelerine katılırsın.",
+   "gradeMapping": "Lise 9–11. sınıf (şimdiden hazırlanabilirsin).",
+   "budgetSummary": "Burs ve hibe arayanlar için ana hedef.",
+   "typicalDay": "Sınıfta farklı kültürlerden öğrenciler olur. Sosyal sorumluluk projeleri yapılır. Okullar arası ortaklıklarla kısa ya da uzun süreli yurt dışı deneyimi kazanılır.",
+   "diplomaAndPaths": "IB Diploma (UWC) ya da Erasmus+ sertifikası.",
+   "interestHint": "Topluma katkıyı ve dil öğrenmeyi sevenlere uygun.",
+   "parentLegalSummary": "Erasmus+ okul eğitiminde öğrenci bireysel başvurmaz; akredite ya da proje sahibi okul üzerinden gider. Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+  }
+ ],
+ "programlar": [
+  {
+   "id": "afs-turkiye",
+   "countryId": "eu_global",
+   "name": "AFS Türkiye (Türk Kültür Vakfı)",
+   "country": "Çok ülke (değişim)",
+   "pathwayType": "scholarship_exchange",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "Ücretli program. Yıllık programlarda asil adaylar burs için değerlendirilir.",
+   "additionalCostsNote": "Program ücretinin ve ek giderlerin (konaklama, sigorta, vize) güncel dökümü için resmî sayfaya bak. Yalnızca program ücretine bakıp karar verme.",
+   "scholarshipNote": "Burs değerlendirmesi yıllık programlarda asil adaylar için yapılır.",
+   "eligibleGrades": "Lise Hazırlık ve 9–12. sınıflar",
+   "minApplyGrade": 9,
+   "duration": "3 ay, 1 dönem veya 1 yıl",
+   "cycleStatus": "open",
+   "applicationCycleText": "2027–2028 dönemi için 2. mülakatın son tarihi 20 Ocak 2027 (23:59).",
+   "nextKnownDeadline": "20 Ocak 2027 (23:59)",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Resmî sayfada program süresini (3 ay, 1 dönem, 1 yıl) ve başvuru takvimini velinle birlikte oku.",
+    "Yıllık programlarda burs değerlendirmesinin asil adaylara yapıldığını ve ücretin ayrıca ödendiğini öğren.",
+    "Gitmeden önce okul müdürlüğüyle ders eşleşmesini ve MEB e-Denklik sürecini konuş."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Türk Kültür Vakfı (AFS Türkiye)",
+     "url": "https://turkkulturvakfi.org.tr"
+    }
+   ]
+  },
+  {
+   "id": "yfu-pasch",
+   "countryId": "de",
+   "name": "YFU Türkiye ve PASCH Bursu",
+   "country": "Almanya",
+   "pathwayType": "scholarship_exchange",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "Program ücreti kâr amacı gütmez. PASCH okulları için Almanya PASCH Bursu var.",
+   "additionalCostsNote": "Program ücretinin dışındaki giderleri (konaklama, sigorta, vize) resmî sayfadan ayrı kalemler olarak kontrol et.",
+   "scholarshipNote": "PASCH okulları için Almanya PASCH Bursu vardır; başvuru dönemi genellikle Şubat–Mart arasındadır.",
+   "eligibleGrades": "Lise düzeyi",
+   "minApplyGrade": 9,
+   "duration": "1 dönem veya 1 akademik yıl",
+   "cycleStatus": "open",
+   "applicationCycleText": "2027–2028 başvuruları Ağustos 2026’da açıldı. PASCH bursu için başvuru genellikle Şubat–Mart arasında.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Resmî sayfada 2027–2028 başvuru koşullarını ve PASCH Bursu'nun hangi okullar için geçerli olduğunu oku.",
+    "Burs döneminin genellikle Şubat–Mart arası olduğunu takvimine not al.",
+    "Gitmeden önce okul müdürlüğüyle ders eşleşmesini ve MEB e-Denklik sürecini konuş."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "YFU Türkiye (PASCH Bursu bilgisiyle)",
+     "url": "https://yfu-turkey.org"
+    }
+   ]
+  },
+  {
+   "id": "rotary-genclik-degisimi",
+   "countryId": "eu_global",
+   "name": "Rotary Gençlik Değişimi",
+   "country": "Çok ülke (değişim)",
+   "pathwayType": "scholarship_exchange",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "Karşılıklı kültür değişimi. Maliyeti düşüktür.",
+   "additionalCostsNote": "Düşük maliyetli model olsa da giderlerin güncel dökümünü bölgenin resmî sayfasından kontrol et.",
+   "eligibleGrades": "15–19 yaş",
+   "minApplyGrade": 9,
+   "duration": "1 akademik yıl (uzun dönem)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Türkiye’de 2420, 2430 ve 2440 numaralı üç Rotary bölgesi var. 2430. Bölge’nin 2027–2028 son başvuru tarihi 15 Aralık 2026’da geçti. Diğer bölgelerin tarihlerini ayrıca takip et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Bulunduğun ilin hangi Rotary bölgesine bağlı olduğunu (2420, 2430 ya da 2440) resmî sayfadan öğren.",
+    "Bölgenin kendi başvuru son tarihini ayrıca takip et; bölgeler farklı tarihler kullanır.",
+    "Gitmeden önce okul müdürlüğüyle ders eşleşmesini ve MEB e-Denklik sürecini konuş."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Rotary Türkiye",
+     "url": "https://rotary.org.tr"
+    }
+   ]
+  },
+  {
+   "id": "uwc-turkiye",
+   "countryId": "eu_global",
+   "name": "UWC Türkiye",
+   "country": "Çok ülke (UWC okulları)",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "Aile mali durumuna göre kısmi veya tam burs.",
+   "additionalCostsNote": "Burs oranı ailenin mali durumuna göre belirlenir; kalan giderleri başvuru sırasında resmî sayfadan netleştir.",
+   "scholarshipNote": "Aile mali durumuna göre kısmi veya tam burs verilir.",
+   "eligibleGrades": "10. ve 11. sınıfta başvuru",
+   "minApplyGrade": 10,
+   "duration": "2 yıllık IB Diploma",
+   "cycleStatus": "closed_for_cycle",
+   "applicationCycleText": "2027–2029 başvurusu 5 Aralık 2026’da bitti. Ortaokul öğrencisi için uzun vadeli bir hedef.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "UWC başvurusunun 10. ve 11. sınıfta yapıldığını bil; şimdi uzun vadeli bir hedef olarak düşün.",
+    "Resmî sayfadaki seçim ölçütlerini velinle birlikte oku.",
+    "Bir sonraki başvuru döneminin takvimini resmî sayfadan takip et."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "UWC Türkiye",
+     "url": "https://tr.uwc.org"
+    }
+   ]
+  },
+  {
+   "id": "assist-scholars",
+   "countryId": "us",
+   "name": "ASSIST Scholars",
+   "country": "ABD",
+   "pathwayType": "scholarship_exchange",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "İhtiyaca göre %80’e kadar indirim. Tam burs çok az verilir.",
+   "additionalCostsNote": "İndirimden sonra kalan okul ve yaşam giderlerini resmî sayfadan ayrı kalemler olarak kontrol et.",
+   "scholarshipNote": "İhtiyaca göre %80'e kadar indirim; tam burs çok sınırlıdır.",
+   "eligibleGrades": "9–11. sınıf",
+   "minApplyGrade": 9,
+   "duration": "10 ay (1 akademik yıl), ABD’deki seçkin özel liseler",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Her yıl Temmuz’da açılır. Son başvuru 1 Aralık (Duolingo testi için 15 Aralık). Türkiye’ye dönüş taahhüdü gerekir.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Programın her yıl Temmuz ayında açıldığını ve son tarihin 1 Aralık (Duolingo 15 Aralık) olduğunu takvimine yaz.",
+    "İndirimin ihtiyaca göre %80’e kadar olduğunu ve tam bursun çok sınırlı olduğunu velinle konuş.",
+    "Programın dönüş taahhüdü gerektirdiğini öğren."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "ASSIST Scholars",
+     "url": "https://assistscholars.org"
+    }
+   ]
+  },
+  {
+   "id": "yes-flex-global",
+   "countryId": "us",
+   "name": "Kennedy-Lugar YES / FLEX Global",
+   "country": "ABD",
+   "pathwayType": "scholarship_exchange",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "ABD Dışişleri destekli tam burs (uçuş, aile yanı, sigorta, harçlık).",
+   "additionalCostsNote": "Tam burs kapsamını (uçuş, aile yanı, sigorta, harçlık) resmî program sayfasından kontrol et.",
+   "scholarshipNote": "ABD Dışişleri destekli tam burs.",
+   "eligibleGrades": "ABD devlet lisesi (J-1)",
+   "minApplyGrade": 9,
+   "duration": "1 akademik yıl",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Ülke uygunluğu ve takvim yıldan yıla değişir; resmî sayfada dönemsel kontrol yap.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Türkiye için programın o yıl açık olup olmadığını resmî sayfada dönemsel olarak kontrol et.",
+    "Programın ABD devlet lisesinde 1 akademik yıl (J-1) olduğunu velinle birlikte oku.",
+    "Gitmeden önce okul müdürlüğüyle ders eşleşmesini ve MEB e-Denklik sürecini konuş."
+   ],
+   "legalNotes": {
+    "visaType": "Kültürel değişim J-1 vizesiyle yürütülür.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "J-1 vizesi (ABD Dışişleri)",
+     "url": "https://j1visa.state.gov"
+    }
+   ]
+  },
+  {
+   "id": "kanada-nova-scotia-nsisp",
+   "countryId": "ca",
+   "name": "Nova Scotia (NSISP) devlet liseleri",
+   "country": "Kanada",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "Yıllık eğitim 10.500 CAD.",
+   "additionalCostsNote": "Ayrıca: aile yanı 1.050 CAD/ay, sigorta 800 CAD, başvuru 475 CAD.",
+   "eligibleGrades": "Grade 7–12 (12–18 yaş)",
+   "minApplyGrade": 7,
+   "duration": "Yıllık eğitim (Grade 7–12)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Ortaokuldan sonra geçişe açık, en kolay ulaşılan seçenek. Başvuru takvimi için resmî sayfayı kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "NSISP'nin Grade 7'den itibaren başvuruya açık olduğunu bil; kalemleri (eğitim, aile yanı, sigorta, başvuru) ayrı ayrı topla.",
+    "Kanada devlet liseleri için çatı rehber olan CAPS-I sayfasındaki okul listesine bak.",
+    "17 yaş altı için vasi ve IMM 5646 beyanı gerektiğini velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "17 yaş altı ebeveynsiz öğrenciler için Kanada vatandaşı/daimi ikametli vasi ve iki taraflı noter onaylı IMM 5646 beyanı zorunludur.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "CAPS-I (NSISP)",
+     "url": "https://caps-i.ca"
+    }
+   ]
+  },
+  {
+   "id": "kanada-toronto-tdsb",
+   "countryId": "ca",
+   "name": "Toronto (TDSB) devlet liseleri",
+   "country": "Kanada",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "2026–2027 ve 2027–2028 yıllık eğitim 17.000 CAD.",
+   "additionalCostsNote": "Ayrıca: başvuru 400 CAD, sigorta 500 CAD; konaklama bu tutara dahil değildir.",
+   "eligibleGrades": "Grade 9–12",
+   "minApplyGrade": 9,
+   "duration": "Yıllık eğitim (Grade 9–12)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Eylül 2027 girişi için son başvuru 16 Mayıs 2027.",
+   "nextKnownDeadline": "16 Mayıs 2027",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Eylül 2027 girişi için son başvuru tarihinin 16 Mayıs 2027 olduğunu takvimine yaz.",
+    "Eğitim, başvuru, sigorta ve konaklamanın ayrı kalemler olduğunu hesapla.",
+    "Kanada devlet liseleri için çatı rehber olan CAPS-I sayfasına da bak."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "17 yaş altı ebeveynsiz öğrenciler için Kanada vatandaşı/daimi ikametli vasi ve iki taraflı noter onaylı IMM 5646 beyanı zorunludur.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Toronto District School Board",
+     "url": "https://tdsb.on.ca"
+    },
+    {
+     "label": "CAPS-I",
+     "url": "https://caps-i.ca"
+    }
+   ]
+  },
+  {
+   "id": "kanada-vancouver-vsb",
+   "countryId": "ca",
+   "name": "Vancouver (VSB) devlet liseleri",
+   "country": "Kanada",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "Yıllık eğitim 17.000 CAD.",
+   "additionalCostsNote": "Ayrıca: başvuru 400 CAD, değerlendirme 100 CAD, sigorta 1.400 CAD; konaklama bu tutara dahil değildir.",
+   "eligibleGrades": "Grade 8–12",
+   "minApplyGrade": 8,
+   "duration": "Yıllık eğitim (Grade 8–12)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Başvuru takvimi için resmî sayfayı kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "VSB'nin Grade 8'den itibaren öğrenci kabul ettiğini bil.",
+    "Eğitim, başvuru, değerlendirme, sigorta ve konaklamanın ayrı kalemler olduğunu hesapla.",
+    "Kanada devlet liseleri için çatı rehber olan CAPS-I sayfasına da bak."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "17 yaş altı ebeveynsiz öğrenciler için Kanada vatandaşı/daimi ikametli vasi ve iki taraflı noter onaylı IMM 5646 beyanı zorunludur.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Vancouver School Board",
+     "url": "https://vsb.bc.ca"
+    },
+    {
+     "label": "CAPS-I",
+     "url": "https://caps-i.ca"
+    }
+   ]
+  },
+  {
+   "id": "abd-devlet-ozel-f1-j1",
+   "countryId": "us",
+   "name": "ABD devlet ve özel liseleri (F-1 / J-1)",
+   "country": "ABD",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "Devlet lisesinde en fazla 12 ay okunur. Maliyeti sen ödersin (genellikle 3.000–10.000 USD).",
+   "additionalCostsNote": "Tam lise mezuniyeti için SEVP onaylı (I-20 veren) özel okullar gerekir; maliyetleri okula göre resmî kaynaktan ayrıca kontrol et.",
+   "eligibleGrades": "9–12. sınıf",
+   "minApplyGrade": 9,
+   "duration": "Devlet lisesinde en fazla 12 ay; liseyi bitirmek için özel okul",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Takvim okula ve programa göre değişir; resmî kaynakları kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "F-1 ile devlet lisesinde en fazla 12 ay okunabildiğini; tam mezuniyet için SEVP onaylı özel okul gerektiğini öğren.",
+    "Kültürel değişimin J-1 vizesiyle yürütüldüğünü, burslu yolların (ASSIST, YES/FLEX, AFS/YFU) ayrı olduğunu bil.",
+    "Resmî kaynaklardaki vize koşullarını velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "INA 214(m): F-1 ile ABD devlet lisesinde en fazla 12 ay; kültürel değişim J-1 vizesiyle yürütülür.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "ABD Dışişleri · vize bilgisi",
+     "url": "https://travel.state.gov"
+    },
+    {
+     "label": "J-1 vizesi",
+     "url": "https://j1visa.state.gov"
+    }
+   ]
+  },
+  {
+   "id": "uk-ozel-yatili-child-student",
+   "countryId": "uk",
+   "name": "Birleşik Krallık özel / yatılı liseleri (Child Student)",
+   "country": "Birleşik Krallık",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "private_boarding_35k_plus",
+   "tuitionSummary": "Yalnızca lisanslı özel okullar var. Vize ücreti 558 GBP.",
+   "additionalCostsNote": "Okul ücreti, yatılı ya da gündüzlü fark ve vize ücreti ayrı kalemlerdir.",
+   "eligibleGrades": "4–17 yaş arası öğrenciler",
+   "minApplyGrade": 8,
+   "duration": "Okula göre (önce GCSE, sonra A-Level ya da IB)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Takvim okula göre değişir; okulun ve gov.uk sayfasındaki güncel kuralları kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "4–17 yaş arası öğrencilerin yalnızca lisanslı özel okullara kayıt olabildiğini bil.",
+    "Okul ücreti ile vize ücretinin (558 GBP) ayrı olduğunu hesapla.",
+    "Dönem dışı bakım için vasinin Letter of Undertaking gerektirdiğini velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "Child Student vizesi; vize ücreti 558 GBP.",
+    "guardianshipNote": "29 Mayıs 2025 itibarıyla dönem dışı bakım ve acil durum vasisi için Letter of Undertaking istenir.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "gov.uk · Child Student",
+     "url": "https://gov.uk"
+    }
+   ]
+  },
+  {
+   "id": "uk-tasis-england",
+   "countryId": "uk",
+   "name": "TASIS England",
+   "country": "Birleşik Krallık",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "private_boarding_35k_plus",
+   "tuitionSummary": "2026–2027 yıllık: 69.650 GBP (yatılı), 37.170 GBP (gündüzlü).",
+   "additionalCostsNote": "Okul ücretine vize ve vasi giderleri dahil değildir; ayrı kalemler olarak hesapla.",
+   "eligibleGrades": "Grade 9 (~14 yaş)",
+   "minApplyGrade": 9,
+   "duration": "Lise (Grade 9 ve sonrası)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Güncel başvuru tarihleri için okulun kendi sayfasını kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Okulun yatılı ve gündüzlü ücretini ayrı ayrı hesaplamaya başla.",
+    "Özel okulların Child Student vizesi altında kayıt aldığını bil.",
+    "Dönem dışı bakım için vasinin Letter of Undertaking gerektirdiğini velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "Child Student vizesi; vize ücreti 558 GBP.",
+    "guardianshipNote": "29 Mayıs 2025 itibarıyla dönem dışı bakım ve acil durum vasisi için Letter of Undertaking istenir.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "gov.uk · Child Student",
+     "url": "https://gov.uk"
+    }
+   ]
+  },
+  {
+   "id": "uk-sevenoaks-school",
+   "countryId": "uk",
+   "name": "Sevenoaks School",
+   "country": "Birleşik Krallık",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "private_boarding_35k_plus",
+   "tuitionSummary": "Özel yatılı okul (35.000 GBP ve üzeri). Güncel ücret için okulun resmî sayfasına bak.",
+   "additionalCostsNote": "Okul ücreti, vize ve vasi giderleri ayrı kalemlerdir.",
+   "eligibleGrades": "Year 9 (~13 yaş)",
+   "minApplyGrade": 8,
+   "duration": "Lise (Year 9 ve sonrası)",
+   "cycleStatus": "upcoming",
+   "applicationCycleText": "Eylül 2029 girişi için Later Decision son tarihi 1 Kasım 2027.",
+   "nextKnownDeadline": "1 Kasım 2027",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Eylül 2029 girişi için Later Decision son tarihinin 1 Kasım 2027 olduğunu takvimine yaz.",
+    "Year 9 girişinin yaklaşık 13 yaşa karşılık geldiğini ve Türkiye’de 8. sınıfla eşleştiğini bil.",
+    "Dönem dışı bakım için vasinin Letter of Undertaking gerektirdiğini velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "Child Student vizesi; vize ücreti 558 GBP.",
+    "guardianshipNote": "29 Mayıs 2025 itibarıyla dönem dışı bakım ve acil durum vasisi için Letter of Undertaking istenir.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "gov.uk · Child Student",
+     "url": "https://gov.uk"
+    }
+   ]
+  },
+  {
+   "id": "irlanda-ozel-liseler",
+   "countryId": "ie",
+   "name": "İrlanda özel liseleri",
+   "country": "İrlanda",
+   "pathwayType": "direct_high_school",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "AB dışından gelen, vize gereken 18 yaş altı öğrenciler yalnızca ücretli özel okullara girebilir; ücretsiz devlet liselerine giremez.",
+   "additionalCostsNote": "Okul ücreti, kalacak yer ve belge giderleri ayrı kalemlerdir.",
+   "eligibleGrades": "3rd Year ya da Transition Year (8. sınıfa denk)",
+   "minApplyGrade": 9,
+   "duration": "Okula göre (Leaving Certificate)",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Takvim okula göre değişir; resmî kaynakları kontrol et.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "AB/AEA dışı öğrencilerin ücretsiz devlet liselerine kabul edilmediğini bil.",
+    "Her iki ebeveynden noter onaylı muvafakatname gerektiğini velinle birlikte oku.",
+    "Kalacak yer için Garda Síochána güvenlik onayı arandığını öğren."
+   ],
+   "legalNotes": {
+    "visaType": "AB/AEA dışı, vize gerektiren öğrenciler için geçerlidir; güncel koşullar için resmî kaynağı kontrol et.",
+    "guardianshipNote": "Her iki ebeveynden noter onaylı muvafakatname ve kalacak yer için Garda Síochána güvenlik onayı aranır.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Irish Immigration Service",
+     "url": "https://irishimmigration.ie"
+    }
+   ]
+  },
+  {
+   "id": "erasmus-okul-egitimi",
+   "countryId": "eu_global",
+   "name": "Erasmus+ Okul Eğitimi (KA120 / KA122)",
+   "country": "Avrupa",
+   "pathwayType": "erasmus_school",
+   "budgetTier": "scholarship_grant",
+   "tuitionSummary": "Tek başına başvurmazsın. Erasmus+ akreditasyonu ya da projesi olan okul üzerinden gidilir.",
+   "additionalCostsNote": "Giderlerin nasıl karşılandığını okulun Erasmus+ koordinatöründen ve resmî kaynaktan öğren.",
+   "eligibleGrades": "Okulun akreditasyonuna bağlı",
+   "minApplyGrade": 9,
+   "duration": "Kısa ya da uzun süreli",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Başvuru okul üzerinden yapılır; takvimi okulundan öğren.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Türkiye'de seçeceğin lisenin Erasmus+ Akreditasyonu olup olmadığını sor.",
+    "Öğrencinin bireysel başvuru yapamadığını, okul üzerinden gidildiğini bil.",
+    "Ulusal Ajans'ın KA122 okul eğitimi sayfasındaki koşulları velinle birlikte oku."
+   ],
+   "legalNotes": {
+    "visaType": "Güncel vize ve izin koşulları için resmî kaynağı kontrol et.",
+    "guardianshipNote": "18 yaş altındaysan vasi ve veli izni (muvafakat) koşullarını resmî kaynakta ve programın sayfasında kontrol et.",
+    "equivalencyNote": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş."
+   },
+   "officialLinks": [
+    {
+     "label": "Ulusal Ajans · Okul Eğitimi (KA122)",
+     "url": "https://ua.gov.tr"
+    }
+   ]
+  },
+  {
+   "id": "tr-uluslararasi-diploma-liseleri",
+   "countryId": "eu_global",
+   "name": "Türkiye'de uluslararası diploma veren liseler (IB, Abitur, Matura, AP, PASCH)",
+   "country": "Türkiye",
+   "pathwayType": "tr_international_diploma",
+   "budgetTier": "accessible_10k_25k",
+   "tuitionSummary": "Yurt dışına gitmeden uluslararası üniversitelere geçişe yardım eder. Ücret okula göre değişir.",
+   "additionalCostsNote": "Okulun kendi ücret ve kabul koşullarını okulun resmî sayfasından öğren (bu seçenek bütçe filtresine girmez).",
+   "eligibleGrades": "LGS tercih dönemi (8. sınıf)",
+   "minApplyGrade": 8,
+   "duration": "Lise süresi boyunca",
+   "cycleStatus": "check_official",
+   "applicationCycleText": "Türkiye’deki lise tercih ve kabul takvimini izle; yurt dışı hedefini mevcut lise tercih ekranına bağlar.",
+   "lastVerifiedAt": "2026-12-16",
+   "middleSchoolPrepSteps": [
+    "Hedefindeki uluslararası diplomanın (IB, Abitur, Matura, AP ya da PASCH) hangi liselerde verildiğini lise tercih ekranından incele.",
+    "Bu liselerin Erasmus+ Akreditasyonu olup olmadığını sor.",
+    "Yurt dışı hedefini LGS lise tercihlerinle birlikte değerlendir."
+   ],
+   "legalNotes": {
+    "visaType": "Yurt dışına çıkış gerekmediği için vize gerekmez; sonraki üniversite aşamasında hedef ülkenin koşullarına bak.",
+    "guardianshipNote": "Okulun kendi kayıt koşullarına bak.",
+    "equivalencyNote": "Türkiye’de okunan bir lise olduğu için MEB denklik işlemi gerekmez; yurt dışı üniversite başvurusunda diploma koşullarını kontrol et."
+   },
+   "officialLinks": []
+  }
+ ],
+ "denklik": [
+  {
+   "baslik": "MEB e-Denklik",
+   "metin": "Yurt dışında 1 yıl değişim yapan ya da liseyi bitiren öğrencilerin belgeleri edenklik.meb.gov.tr üzerinden işleme alınır. Belgelerin aslı il ya da ilçe denklik merkezinde onaylanır. Sınıf kaybetmemek için gitmeden önce okul müdürlüğüyle ders eşleşmesini konuş.",
+   "baglanti": {
+    "etiket": "edenklik.meb.gov.tr",
+    "url": "https://edenklik.meb.gov.tr"
+   }
+  },
+  {
+   "baslik": "YKS mi, yurt dışı kontenjanı mı?",
+   "metin": "Liseyi baştan sona yabancı bir ülkede (KKTC hariç) okursan, YKS’ye girmeden yurt dışı kontenjanıyla Türkiye’de üniversiteye başvurabilirsin (YÖK esasları). 1 yıllık değişimden dönenler Türkiye’ye dönüp YKS’ye girer."
+  },
+  {
+   "baslik": "18 yaş altı için vasi şartı",
+   "metin": "Kanada: 17 yaş altı öğrencinin yanında ebeveyni yoksa Kanadalı ya da daimi oturumlu bir vasi gerekir; iki ebeveynin noter onaylı IMM 5646 beyanı da istenir. Birleşik Krallık: 29 Mayıs 2025’ten beri dönem dışı bakım ve acil durum vasisi için Letter of Undertaking istenir. İrlanda: iki ebeveynden noter onaylı muvafakatname ve kalınacak yer için Garda Síochána güvenlik onayı aranır.",
+   "baglanti": {
+    "etiket": "canada.ca",
+    "url": "https://canada.ca"
+   }
+  },
+  {
+   "baslik": "Görünmeyen masraflar",
+   "metin": "Okul ücretinin yanında şunlar da ayrı masraf kalemidir: aile yanı ya da yurt konaklaması, zorunlu sağlık sigortası, vasi ücreti ve vize. Bunları program penceresindeki “Gider kırılımı” bölümünde ayrı görürsün."
+  }
+ ]
+}

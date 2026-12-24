@@ -1,40 +1,48 @@
 {
  "id": "psikiyatrist",
  "ad": "Psikiyatrist",
- "katalogDurumu": "okul-eki",
+ "katalogDurumu": "arastirildi",
  "esAnlamlilar": [
-  "psikiyatri doktoru",
-  "ruh sagligi uzmani"
+  "psikiyatrist",
+  "psikiyatri",
+  "psikiyatri uzmani",
+  "ruh sagligi doktoru",
+  "ruh hastaliklari uzmani"
  ],
- "soruKategoriId": "canliya-mudahale",
+ "soruKategoriId": "psikoloji-destek",
  "ilgiKategoriIds": [
   "saglik-bakim"
  ],
  "ilgiliAlanIds": [],
  "boyutProfili": {
-  "insanla-temas": 90,
-  "risk-sorumluluk": 80,
-  "akademik-yuk": 85,
-  "detay-hassasiyet": 75,
-  "fiziksel-kosullar": 80,
-  "duzen-belirsizlik": 50,
-  "el-becerisi": 45,
-  "analiz-sayisal": 65
+  "insanla-temas": 96,
+  "iletisim-ikna": 85,
+  "akademik-yuk": 92,
+  "duzen-belirsizlik": 65,
+  "risk-sorumluluk": 72,
+  "detay-hassasiyet": 85,
+  "analiz-sayisal": 65,
+  "el-becerisi": 10,
+  "fiziksel-kosullar": 15
  },
- "kisaTanim": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
+ "kisaTanim": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder.",
  "gunlukIsler": [
-  "Kişiyle konuşarak sorunu anlamaya çalışır",
-  "Gerekirse ilaç tedavisi planlar",
-  "Terapi ve takip süreçlerini yürütür"
+  "Hastayı uzun uzun dinleyip değerlendirmek",
+  "Tanı koyup ilaç tedavisini planlamak",
+  "Psikolog ve ailelerle birlikte tedavi sürecini yürütmek"
  ],
  "calismaKosullari": [
-  "Hastalarla uzun ve gizlilik gerektiren görüşmeler yapılır",
-  "Duygusal olarak yorucu olabilen bir iştir"
+  "Hastane, poliklinik ve özel kliniklerde çalışma",
+  "Duygusal olarak yoğun bir iştir",
+  "Hekim olduğu için ilaç yazabilir"
  ],
  "rotaIdleri": [
-  "psikiyatrist-rota-1"
+  "psikiyatrist-bolum-1"
  ],
- "kaynakIds": [],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
  "dogrulamaDurumu": "dogrulanmadi",
  "alanlar": [
   {
@@ -43,193 +51,179 @@
   }
  ],
  "soru_kategorisi": {
-  "id": "canliya-mudahale",
-  "ad": "Sağlık"
+  "id": "psikoloji-destek",
+  "ad": "Psikoloji ve insanlara destek"
  },
- "piyasa_gercegi": null,
+ "piyasa_gercegi": {
+  "profession_key": "psikiyatrist",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Ruh sağlığı hastalıklarına bakan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; muayene ve ilaç tedavisini içerir.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Dijital destek uygulamaları artıyor; hastayla kurulan güven ve klinik karar insana dayanıyor.",
+  "future_outlook_short": "Ruh sağlığına verilen önem arttığı için bu alandaki uzmanlara ihtiyaç büyüyor.",
+  "standout_actions": [
+   "Psikoloji ve davranış bilimleri derslerine ek olarak sinir sistemi bilgisini de iyi çalış.",
+   "Dinleme ve görüşme becerini rol oynama ve gözlemlerle geliştir.",
+   "Kendi iyi oluşuna da dikkat et; bu alan duygusal olarak yoğun olabilir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Hasta görüşmeleri",
+    "share": "%50",
+    "detail": "Hastayı dinler, değerlendirir ve tanı koyar."
+   },
+   {
+    "label": "Tedavi planı",
+    "share": "%20",
+    "detail": "İlaç ve terapi planını hastayla birlikte belirler."
+   },
+   {
+    "label": "Takip ve konsültasyon",
+    "share": "%20",
+    "detail": "Hastayı izler, diğer hekimlerden gelen istekleri yanıtlar."
+   },
+   {
+    "label": "Kayıt ve eğitim",
+    "share": "%10",
+    "detail": "Dosyaları tutar, hasta yakınlarını bilgilendirir."
+   }
+  ]
+ },
  "tuik": null,
  "egitim_rotalari": [
   {
-   "id": "psikiyatrist-rota-1",
+   "id": "psikiyatrist-bolum-1",
    "meslekId": "psikiyatrist",
-   "ad": "Lise → Tıp Fakültesi → Psikiyatri uzmanlık eğitimi",
+   "ad": "Lise → Tıp",
    "asamalar": [
     {
      "sira": 1,
      "seviye": "lise",
-     "programAdi": "Anadolu Lisesi ya da Fen Lisesi",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
      "sureYil": 4,
-     "girisKosulu": "Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle; Fen liseleri: merkezî sınav puanıyla",
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
      "kazanilanUnvanBelge": "Lise diploması",
      "liseTuruIdleri": [
-      "anadolu-lisesi",
-      "fen-lisesi"
+      "fen-lisesi",
+      "anadolu-lisesi"
      ]
     },
     {
      "sira": 2,
      "seviye": "lisans",
-     "programAdi": "Tıp Fakültesi",
+     "programAdi": "Tıp (lisans)",
      "sureYil": 6,
      "girisKosulu": "YKS (sayısal puan türü)",
      "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
-    },
-    {
-     "sira": 3,
-     "seviye": "uzmanlik",
-     "programAdi": "Psikiyatri uzmanlık eğitimi",
-     "sureYil": 4,
-     "girisKosulu": "Tıpta Uzmanlık Sınavı (TUS)",
-     "kazanilanUnvanBelge": "Uzman hekim"
     }
    ],
    "oneriDurumu": "birincil",
-   "nedenOnerildi": "Psikiyatrist mesleğine en doğrudan Tıp Fakültesi programından ulaşılır.",
-   "uyarilar": [],
-   "kaynakIds": [],
+   "nedenOnerildi": "Psikiyatrist olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Psikiyatri uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
    "dogrulamaDurumu": "dogrulanmadi"
   }
  ],
- "fotograf": null,
+ "fotograf": "/meslek-fotograflari/psikiyatrist.jpg",
  "video": null,
  "gelecegin_meslegi_id": null,
- "beceriler": [
-  "Dinleme",
-  "Empati",
-  "Analiz",
-  "Sabır",
-  "Etik duyarlılık"
- ],
- "okulEki": true,
+ "beceriler": null,
  "sayfa": {
-  "url": null,
+  "url": "https://www.meslekizi.com/meslekler/psikiyatrist",
   "seo": {
-   "title": "Psikiyatrist: Ne İş Yapar?",
-   "description": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
-   "og:title": "Psikiyatrist: Ne İş Yapar?",
-   "og:description": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
-   "og:image": null,
-   "canonical": null
+   "title": "Psikiyatrist: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Psikiyatrist: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/psikiyatrist.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/psikiyatrist"
   },
-  "bolumler": [
-   {
-    "baslik": "Psikiyatrist nedir?",
-    "satirlar": [
-     "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
-     "Alan",
-     "Sağlık",
-     "Eğitim yolu",
-     "Lise → Tıp Fakültesi → Psikiyatri uzmanlık eğitimi",
-     "Toplam",
-     "14",
-     "yıllık eğitim",
-     "Mesleğe giden lise türleri",
-     "Anadolu Lisesi, Fen Lisesi"
-    ]
-   },
-   {
-    "baslik": "Mesleği tanı",
-    "satirlar": [
-     "Neler yapar?",
-     "Kişiyle konuşarak sorunu anlamaya çalışır",
-     "Gerekirse ilaç tedavisi planlar",
-     "Terapi ve takip süreçlerini yürütür",
-     "Çalışma koşulları",
-     "Hastalarla uzun ve gizlilik gerektiren görüşmeler yapılır",
-     "Duygusal olarak yorucu olabilen bir iştir",
-     "Gereken beceriler",
-     "Dinleme, Empati, Analiz, Sabır, Etik duyarlılık"
-    ]
-   },
-   {
-    "baslik": "Eğitim yolları",
-    "satirlar": [
-     "Lise → Tıp Fakültesi → Psikiyatri uzmanlık eğitimi"
-    ]
-   },
-   {
-    "baslik": "Psikiyatrist hakkında sık sorulan sorular",
-    "satirlar": [
-     "Psikiyatrist ne iş yapar?",
-     "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur. Başlıca işleri: kişiyle konuşarak sorunu anlamaya çalışır; gerekirse ilaç tedavisi planlar; terapi ve takip süreçlerini yürütür.",
-     "Psikiyatrist nasıl olunur?",
-     "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Tıp Fakültesi (6 yıl) → Psikiyatri uzmanlık eğitimi (4 yıl).",
-     "Psikiyatrist olmak için hangi liseye gitmeliyim?",
-     "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi.",
-     "Psikiyatrist için hangi beceriler gerekir?",
-     "Dinleme, Empati, Analiz, Sabır, Etik duyarlılık."
-    ]
-   }
-  ],
+  "bolumler": [],
   "sss": [
    {
     "soru": "Psikiyatrist ne iş yapar?",
-    "cevap": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur. Başlıca işleri: kişiyle konuşarak sorunu anlamaya çalışır; gerekirse ilaç tedavisi planlar; terapi ve takip süreçlerini yürütür."
+    "cevap": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder. Başlıca işleri: hastayı uzun uzun dinleyip değerlendirmek; tanı koyup ilaç tedavisini planlamak; psikolog ve ailelerle birlikte tedavi sürecini yürütmek."
    },
    {
     "soru": "Psikiyatrist nasıl olunur?",
-    "cevap": "Önerilen yol: Anadolu Lisesi ya da Fen Lisesi (4 yıl) → Tıp Fakültesi (6 yıl) → Psikiyatri uzmanlık eğitimi (4 yıl)."
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
    },
    {
-    "soru": "Psikiyatrist olmak için hangi liseye gitmeliyim?",
-    "cevap": "Bu mesleğe giden lise türleri: Anadolu Lisesi, Fen Lisesi."
+    "soru": "Psikiyatrist olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
    },
    {
-    "soru": "Psikiyatrist için hangi beceriler gerekir?",
-    "cevap": "Dinleme, Empati, Analiz, Sabır, Etik duyarlılık."
+    "soru": "Psikiyatrist olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Psikiyatrist mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
    }
   ],
   "jsonld_occupation": {
    "@context": "https://schema.org",
    "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/psikiyatrist#meslek",
    "name": "Psikiyatrist",
-   "description": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
-   "responsibilities": "Kişiyle konuşarak sorunu anlamaya çalışır; Gerekirse ilaç tedavisi planlar; Terapi ve takip süreçlerini yürütür",
-   "skills": "Dinleme, Empati, Analiz, Sabır, Etik duyarlılık"
+   "description": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder.",
+   "responsibilities": "Hastayı uzun uzun dinleyip değerlendirmek; Tanı koyup ilaç tedavisini planlamak; Psikolog ve ailelerle birlikte tedavi sürecini yürütmek",
+   "url": "https://www.meslekizi.com/meslekler/psikiyatrist"
   },
   "ilgili_meslekler": {
-   "Sağlık alanındaki diğer meslekler": [
-    "eczaci",
-    "hemsire",
-    "dis-hekimi",
-    "diyetisyen",
-    "fizyoterapist",
-    "ebe"
+   "Psikoloji ve insanlara destek alanındaki diğer meslekler": [
+    "aile-danismani",
+    "cocuk-bakim-uzmani",
+    "cocuk-gelisimi-uzmani",
+    "gerontolog",
+    "golge-ogretici",
+    "psikolog"
    ],
    "Başka alanlardaki bağlantılı meslekler": [
     "doktor",
-    "psikolog"
+    "biyokimyager",
+    "biyoteknolog",
+    "ozel-egitim-ogretmeni",
+    "adli-bilimci",
+    "istatistikci"
    ]
   }
  },
  "meslekte_1_gun": {
   "nerede": [
-   "Hastanelerin psikiyatri klinikleri",
-   "Toplum ruh sağlığı merkezleri",
-   "Muayenehaneler"
+   "Danışmanlık merkezi",
+   "Okul rehberlik servisi",
+   "Sosyal hizmet kurumu"
   ],
-  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "gozlem_aciklamasi": "Danışan bilgileri gizli kalır; işin hazırlık sürecini, ekip toplantılarını ve günün akışını görürsün.",
   "o_gun_neler": [
    {
     "zaman": "Sabah",
-    "ne": "Kişiyle konuşarak sorunu anlamaya çalışır"
+    "ne": "Hastayı uzun uzun dinleyip değerlendirmek"
    },
    {
     "zaman": "Öğlen",
-    "ne": "Gerekirse ilaç tedavisi planlar"
+    "ne": "Tanı koyup ilaç tedavisini planlamak"
    },
    {
     "zaman": "Öğleden sonra",
-    "ne": "Terapi ve takip süreçlerini yürütür"
+    "ne": "Psikolog ve ailelerle birlikte tedavi sürecini yürütmek"
    }
   ]
  },
  "liste_karti": {
-  "rozetler": [
-   "Okul eki"
-  ],
-  "kategori": "Sağlık",
+  "rozetler": [],
+  "kategori": "Psikoloji ve insanlara destek",
   "ad": "Psikiyatrist",
-  "kisa": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur."
+  "kisa": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder."
  }
 }

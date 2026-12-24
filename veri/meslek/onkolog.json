@@ -1,0 +1,228 @@
+{
+ "id": "onkolog",
+ "ad": "Onkolog",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "onkolog",
+  "onkoloji",
+  "kanser doktoru",
+  "kanser uzmani",
+  "tibbi onkoloji uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 92,
+  "risk-sorumluluk": 88,
+  "akademik-yuk": 96,
+  "detay-hassasiyet": 90,
+  "fiziksel-kosullar": 30,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 25,
+  "analiz-sayisal": 88
+ },
+ "kisaTanim": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur.",
+ "gunlukIsler": [
+  "Kanser tanısı ve evre bilgisini hastaya açıklamak",
+  "Kemoterapi ve ilaç tedavisini planlamak",
+  "Diğer uzmanlarla ortak tedavi kararı almak"
+ ],
+ "calismaKosullari": [
+  "Hastane ve onkoloji merkezlerinde çalışma",
+  "Duygusal olarak zorlayıcı bir alandır",
+  "Ekip çalışması ve güçlü iletişim gerekir"
+ ],
+ "rotaIdleri": [
+  "onkolog-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "onkolog",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Kanser tedavisiyle ilgilenen uzmanlık dalları vardır; çoğu tıp fakültesinden sonra uzmanlık sınavı ve yan dal eğitimiyle yapılır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Tedavi seçimini destekleyen genetik analiz ve yazılım araçları gelişiyor; hasta ile ilişki ve karar hekimde kalıyor.",
+  "future_outlook_short": "Tedavi yöntemlerinin hızla geliştiği bu alanda araştırma yapan hekimlere ihtiyaç sürüyor.",
+  "standout_actions": [
+   "Biyoloji ve patoloji derslerinde hücre ve hastalık mekanizmalarını iyi öğren.",
+   "Araştırma ve vaka toplantılarına katılarak tedavideki yenilikleri takip et.",
+   "Zor süreçteki hasta ve yakınlarıyla şefkatli ve açık iletişim kurmayı çalış."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik ve servis",
+    "share": "%40",
+    "detail": "Hastaları değerlendirir, tedavi sürecini yönetir."
+   },
+   {
+    "label": "Tedavi planlama",
+    "share": "%25",
+    "detail": "Ekip toplantılarında hasta için en uygun tedaviyi belirler."
+   },
+   {
+    "label": "Tetkik değerlendirme",
+    "share": "%20",
+    "detail": "Patoloji ve görüntüleme sonuçlarını inceler."
+   },
+   {
+    "label": "Hasta ve yakın görüşmesi",
+    "share": "%15",
+    "detail": "Süreç hakkında bilgi verir ve destek olur."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "onkolog-bolum-1",
+   "meslekId": "onkolog",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Onkolog olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Tıbbi onkoloji uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/onkolog.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/onkolog",
+  "seo": {
+   "title": "Onkolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:title": "Onkolog: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur. Ne iş yapar, nasıl olunur ve hangi lise: {{AD}}’nde.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/onkolog.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/onkolog"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Onkolog ne iş yapar?",
+    "cevap": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur. Başlıca işleri: kanser tanısı ve evre bilgisini hastaya açıklamak; kemoterapi ve ilaç tedavisini planlamak; diğer uzmanlarla ortak tedavi kararı almak."
+   },
+   {
+    "soru": "Onkolog nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Onkolog olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Onkolog olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Onkolog mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/onkolog#meslek",
+   "name": "Onkolog",
+   "description": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur.",
+   "responsibilities": "Kanser tanısı ve evre bilgisini hastaya açıklamak; Kemoterapi ve ilaç tedavisini planlamak; Diğer uzmanlarla ortak tedavi kararı almak",
+   "url": "https://www.meslekizi.com/meslekler/onkolog"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyoteknolog",
+    "biyokimyager",
+    "biyolog",
+    "psikolog",
+    "veri-bilimci",
+    "radyasyon-guvenligi-teknikeri"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kanser tanısı ve evre bilgisini hastaya açıklamak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Kemoterapi ve ilaç tedavisini planlamak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Diğer uzmanlarla ortak tedavi kararı almak"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Onkolog",
+  "kisa": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur."
+ }
+}

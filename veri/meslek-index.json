@@ -662,7 +662,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/fen-bilimleri-ogretmeni.jpg",
   "video": null,
@@ -697,7 +697,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/muzik-ogretmeni.jpg",
   "video": null,
@@ -732,7 +732,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/resim-ogretmeni.jpg",
   "video": null,
@@ -1035,7 +1035,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/sahil-guvenlik-gorevlisi.jpg",
   "video": null,
@@ -1062,7 +1062,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/arama-kurtarma-gorevlisi.jpg",
   "video": null,
@@ -1095,7 +1095,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/guvenlik-gorevlisi.jpg",
   "video": null,
@@ -1139,8 +1139,6 @@
   },
   "tuik": {
    "ilk_is_ay": 11.2,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -1206,14 +1204,12 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/bilgisayar-teknik-servis.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.1,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -1322,8 +1318,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 11.7,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -1350,7 +1344,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/muhendis.jpg",
   "video": {
@@ -1630,7 +1624,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/peyzaj-mimari.jpg",
   "video": {
@@ -1743,7 +1737,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -1843,7 +1837,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/fizikci.jpg",
   "video": null,
@@ -1876,7 +1870,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/astronom.jpg",
   "video": null,
@@ -1947,7 +1941,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/jeoloji-muhendisi.jpg",
   "video": null,
@@ -1981,7 +1975,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/meteoroloji-uzmani.jpg",
   "video": {
@@ -2058,7 +2052,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hayvan-bakicisi.jpg",
   "video": null,
@@ -2087,7 +2081,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hayvan-egitmeni.jpg",
   "video": null,
@@ -2116,7 +2110,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/ciftci.jpg",
   "video": null,
@@ -2183,14 +2177,12 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/bahcivan.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 18.4,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2218,7 +2210,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/arici.jpg",
   "video": null,
@@ -2247,14 +2239,12 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/balikci.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.8,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2282,7 +2272,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/orman-muhendisi.jpg",
   "video": null,
@@ -2362,8 +2352,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 11.7,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2422,7 +2410,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/uzay-muhendisi.jpg",
   "video": null,
@@ -2495,7 +2483,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hava-trafik-kontroloru.jpg",
   "video": null,
@@ -2522,7 +2510,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/astronot.jpg",
   "video": {
@@ -2552,7 +2540,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/gemi-kaptani.jpg",
   "video": null,
@@ -2585,14 +2573,12 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/denizci.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.2,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2618,7 +2604,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/makinist.jpg",
   "video": null,
@@ -2645,7 +2631,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/otobus-soforu.jpg",
   "video": null,
@@ -2672,7 +2658,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/taksi-soforu.jpg",
   "video": null,
@@ -2699,7 +2685,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/tir-soforu.jpg",
   "video": null,
@@ -2726,7 +2712,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kurye.jpg",
   "video": null,
@@ -2753,7 +2739,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dalgic.jpg",
   "video": null,
@@ -2786,8 +2772,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 13.3,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2820,8 +2804,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.6,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2854,8 +2836,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.3,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2882,14 +2862,12 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/motosiklet-tamircisi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.3,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2917,14 +2895,12 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/telefon-tamircisi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.2,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2951,14 +2927,12 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/klima-tamircisi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 14,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -2985,7 +2959,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/beyaz-esya-tamircisi.jpg",
   "video": null,
@@ -3013,7 +2987,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kaynakci.jpg",
   "video": {
@@ -3045,14 +3019,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/marangoz.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.7,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3080,14 +3052,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/mobilyaci.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.7,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3114,14 +3084,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/terzi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.3,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3149,14 +3117,12 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kuyumcu.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.6,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3183,14 +3149,12 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/insaat-ustasi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.3,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3215,7 +3179,7 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/boyaci.jpg",
   "video": null,
@@ -3241,7 +3205,7 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/fayans-ustasi.jpg",
   "video": null,
@@ -3267,14 +3231,12 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/cati-ustasi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.3,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3299,7 +3261,7 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/is-makinesi-operatoru.jpg",
   "video": null,
@@ -3427,7 +3389,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/animasyon-sanatcisi.jpg",
   "video": null,
@@ -3460,7 +3422,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/ressam.jpg",
   "video": null,
@@ -3493,7 +3455,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/heykeltiras.jpg",
   "video": null,
@@ -3532,8 +3494,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 18.9,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3559,7 +3519,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/taki-tasarimcisi.jpg",
   "video": null,
@@ -3602,8 +3562,6 @@
   },
   "tuik": {
    "ilk_is_ay": 12,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -3699,7 +3657,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/senarist.jpg",
   "video": null,
@@ -3732,7 +3690,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/seslendirme-sanatcisi.jpg",
   "video": null,
@@ -3765,7 +3723,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/sarkici.jpg",
   "video": null,
@@ -3831,7 +3789,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dj.jpg",
   "video": null,
@@ -3858,7 +3816,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dansci.jpg",
   "video": null,
@@ -3912,7 +3870,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/sair.jpg",
   "video": null,
@@ -3972,7 +3930,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/sunucu.jpg",
   "video": null,
@@ -4006,14 +3964,12 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kameraman.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.1,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -4040,14 +3996,12 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/video-editoru.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.1,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -4173,7 +4127,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -4201,7 +4155,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/voleybolcu.jpg",
   "video": null,
@@ -4229,7 +4183,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/tenisci.jpg",
   "video": null,
@@ -4257,7 +4211,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/yuzucu.jpg",
   "video": null,
@@ -4285,7 +4239,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/atlet.jpg",
   "video": null,
@@ -4313,7 +4267,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/jimnastikci.jpg",
   "video": null,
@@ -4341,7 +4295,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/guresci.jpg",
   "video": null,
@@ -4369,7 +4323,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/boksor.jpg",
   "video": null,
@@ -4397,7 +4351,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/tekvandocu.jpg",
   "video": null,
@@ -4425,7 +4379,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/karateci.jpg",
   "video": null,
@@ -4453,7 +4407,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/okcu.jpg",
   "video": null,
@@ -4481,7 +4435,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/bisikletci.jpg",
   "video": null,
@@ -4509,7 +4463,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kayakci.jpg",
   "video": null,
@@ -4537,7 +4491,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/otomobil-yarisci.jpg",
   "video": null,
@@ -4566,14 +4520,12 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/fitness-antrenoru.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 13.2,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -4600,7 +4552,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hakem.jpg",
   "video": null,
@@ -4629,7 +4581,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/e-spor-oyuncusu.jpg",
   "video": null,
@@ -4657,7 +4609,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/e-spor-antrenoru.jpg",
   "video": null,
@@ -4684,7 +4636,7 @@
    "spor-hareket"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/satranc-oyuncusu.jpg",
   "video": null,
@@ -4774,7 +4726,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/firinci.jpg",
   "video": null,
@@ -4801,7 +4753,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/pizzaci.jpg",
   "video": null,
@@ -4828,7 +4780,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dondurmaci.jpg",
   "video": null,
@@ -4946,14 +4898,12 @@
    "turizm-misafir-hizmetleri"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/resepsiyon-gorevlisi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.4,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -4978,7 +4928,7 @@
    "turizm-misafir-hizmetleri"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/turizm-animatoru.jpg",
   "video": null,
@@ -5072,7 +5022,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/esnaf.jpg",
   "video": null,
@@ -5100,7 +5050,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/restoran-isletmecisi.jpg",
   "video": null,
@@ -5134,7 +5084,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kafe-isletmecisi.jpg",
   "video": null,
@@ -5221,7 +5171,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/satis-danismani.jpg",
   "video": null,
@@ -5325,8 +5275,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 17.3,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5357,8 +5305,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 17.3,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5422,8 +5368,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 11.9,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5449,14 +5393,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/makyaj-sanatcisi.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 11.9,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5482,14 +5424,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/guzellik-uzmani.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 11.9,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5545,7 +5485,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/arkeolog.jpg",
   "video": {
@@ -5610,7 +5550,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kutuphaneci.jpg",
   "video": null,
@@ -5678,7 +5618,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/yenilenebilir-enerji-muhendisi.jpg",
   "video": {
@@ -5687,8 +5627,6 @@
   },
   "tuik": {
    "ilk_is_ay": 14.4,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5726,8 +5664,6 @@
   },
   "tuik": {
    "ilk_is_ay": 13.3,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5754,7 +5690,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/ruzgar-turbini-teknisyeni.jpg",
   "video": {
@@ -5791,7 +5727,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/elektrikli-arac-bakim-uzmani.jpg",
   "video": {
@@ -5834,8 +5770,6 @@
   },
   "tuik": {
    "ilk_is_ay": 14.1,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -5862,7 +5796,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/forward-deployed-engineer.jpg",
   "video": {
@@ -5900,7 +5834,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/yapay-zeka-danismani.jpg",
   "video": {
@@ -5937,7 +5871,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/veri-muhendisi.jpg",
   "video": {
@@ -5974,7 +5908,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/nesnelerin-interneti-uzmani.jpg",
   "video": {
@@ -5983,8 +5917,6 @@
   },
   "tuik": {
    "ilk_is_ay": 11.3,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -6023,8 +5955,6 @@
   },
   "tuik": {
    "ilk_is_ay": 14.1,
-   "kazanc_grubu": 5,
-   "kazanc_etiketi": "Çok yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -6052,7 +5982,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/veri-merkezi-teknisyeni.jpg",
   "video": {
@@ -6085,7 +6015,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6120,7 +6050,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6155,7 +6085,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/jeofizik-muhendisi.jpg",
   "video": null,
@@ -6189,7 +6119,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6259,7 +6189,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/malzeme-muhendisi.jpg",
   "video": null,
@@ -6321,7 +6251,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6357,7 +6287,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6391,7 +6321,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6424,7 +6354,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6458,7 +6388,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/biyomedikal-muhendisi.jpg",
   "video": null,
@@ -6493,7 +6423,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6522,7 +6452,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6556,7 +6486,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6584,7 +6514,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6618,7 +6548,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/odyolog.jpg",
   "video": null,
@@ -6654,7 +6584,7 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dil-ve-konusma-terapisti.jpg",
   "video": null,
@@ -6690,7 +6620,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/ergoterapist.jpg",
   "video": null,
@@ -6726,7 +6656,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6762,7 +6692,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6798,7 +6728,7 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/gerontolog.jpg",
   "video": null,
@@ -6832,7 +6762,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/cocuk-gelisimi-uzmani.jpg",
   "video": null,
@@ -6901,7 +6831,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6936,7 +6866,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -6971,7 +6901,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7034,7 +6964,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7068,7 +6998,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/biyoteknolog.jpg",
   "video": null,
@@ -7102,7 +7032,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/biyokimyager.jpg",
   "video": null,
@@ -7136,7 +7066,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7170,7 +7100,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/bitki-koruma-uzmani.jpg",
   "video": null,
@@ -7206,7 +7136,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/toprak-bilimci.jpg",
   "video": null,
@@ -7242,7 +7172,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/tarim-makineleri-muhendisi.jpg",
   "video": null,
@@ -7278,7 +7208,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7312,7 +7242,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7348,7 +7278,7 @@
    "gida-mutfak"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/su-urunleri-muhendisi.jpg",
   "video": null,
@@ -7384,7 +7314,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7420,14 +7350,12 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.2,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -7454,7 +7382,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/fizik-ogretmeni.jpg",
   "video": null,
@@ -7489,7 +7417,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/kimya-ogretmeni.jpg",
   "video": null,
@@ -7524,7 +7452,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/biyoloji-ogretmeni.jpg",
   "video": null,
@@ -7559,7 +7487,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/tarih-ogretmeni.jpg",
   "video": null,
@@ -7594,7 +7522,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/cografya-ogretmeni.jpg",
   "video": null,
@@ -7629,7 +7557,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7663,7 +7591,7 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7733,7 +7661,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/bilisim-teknolojileri-ogretmeni.jpg",
   "video": null,
@@ -7768,14 +7696,12 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/yabanci-dil-ogretmeni.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 10,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -7803,14 +7729,12 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
   "tuik": {
    "ilk_is_ay": 19.3,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -7836,7 +7760,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7869,7 +7793,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7902,7 +7826,7 @@
    "turizm-misafir-hizmetleri"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7929,7 +7853,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -7998,7 +7922,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8030,7 +7954,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8063,7 +7987,7 @@
    "medya-dil-iletisim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8125,7 +8049,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8159,7 +8083,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8227,7 +8151,7 @@
    "ulasim-havacilik-uzay"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8262,7 +8186,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8363,7 +8287,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8396,7 +8320,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8496,14 +8420,12 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yüksek Rekabet",
   "hedefler": [],
   "fotograf": null,
   "video": null,
   "tuik": {
    "ilk_is_ay": 17.1,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -8530,7 +8452,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8566,7 +8488,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8607,8 +8529,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 13,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -8706,7 +8626,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8741,7 +8661,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/eczane-teknikeri.jpg",
   "video": null,
@@ -8777,7 +8697,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8806,7 +8726,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -8842,7 +8762,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dis-protez-teknisyeni.jpg",
   "video": null,
@@ -8878,14 +8798,12 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hasta-ve-yasli-bakim-teknikeri.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.4,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -8920,8 +8838,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 15.8,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -8988,7 +8904,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/radyoterapi-teknikeri.jpg",
   "video": null,
@@ -9060,7 +8976,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9096,7 +9012,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9131,7 +9047,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/podolog.jpg",
   "video": null,
@@ -9160,7 +9076,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9190,7 +9106,7 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9226,7 +9142,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9255,7 +9171,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9285,7 +9201,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9322,7 +9238,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9356,7 +9272,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9390,7 +9306,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9417,7 +9333,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/biyomedikal-cihaz-teknikeri.jpg",
   "video": null,
@@ -9452,7 +9368,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9486,7 +9402,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9519,7 +9435,7 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9552,7 +9468,7 @@
    "egitim-destek"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9617,14 +9533,12 @@
    "bilim-arastirma"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
   "tuik": {
    "ilk_is_ay": 13.8,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -9652,7 +9566,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9687,7 +9601,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/dron-operatoru.jpg",
   "video": null,
@@ -9753,7 +9667,7 @@
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9780,7 +9694,7 @@
    "yapi-mekan"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9813,7 +9727,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9841,7 +9755,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9875,7 +9789,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9909,7 +9823,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -9983,8 +9897,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.6,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10016,8 +9928,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 17,
-   "kazanc_grubu": 1,
-   "kazanc_etiketi": "Çok düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10045,7 +9955,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hayvancilik-teknikeri.jpg",
   "video": null,
@@ -10080,8 +9990,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.9,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10110,7 +10018,7 @@
    "tasarim-sanat"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10145,7 +10053,7 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Dengeli Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10172,7 +10080,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10205,7 +10113,7 @@
    "is-ticaret-girisimcilik"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10238,7 +10146,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10272,7 +10180,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10304,14 +10212,12 @@
    "turizm-misafir-hizmetleri"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
   "hedefler": [],
   "fotograf": null,
   "video": null,
   "tuik": {
    "ilk_is_ay": 14.7,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "onlisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10336,7 +10242,7 @@
    "doga-tarim-cevre"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/orman-teknikeri.jpg",
   "video": null,
@@ -10371,7 +10277,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Talebi Güçlü",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10399,7 +10305,7 @@
    "hukuk-guvenlik-toplum"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
   "fotograf": null,
   "video": null,
@@ -10434,7 +10340,7 @@
    "dijital-dunya"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/cip-tasarim-muhendisi.jpg",
   "video": null,
@@ -10469,14 +10375,12 @@
    "teknoloji-uretim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Yükselen Alan",
   "hedefler": [],
   "fotograf": "/meslek-fotograflari/hassas-tarim-uzmani.jpg",
   "video": null,
   "tuik": {
    "ilk_is_ay": 16.2,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10548,8 +10452,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 12.1,
-   "kazanc_grubu": 4,
-   "kazanc_etiketi": "Yüksek",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10621,8 +10523,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 12.4,
-   "kazanc_grubu": 2,
-   "kazanc_etiketi": "Düşük",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10656,8 +10556,6 @@
   "video": null,
   "tuik": {
    "ilk_is_ay": 21.7,
-   "kazanc_grubu": 3,
-   "kazanc_etiketi": "Orta",
    "duzey": "lisans",
    "kaynak": "TÜİK, Yükseköğretim İstihdam Göstergeleri 2025"
   },
@@ -10709,37 +10607,1052 @@
   "katalogDurumu": "arastirildi"
  },
  {
-  "id": "pratisyen-hekim",
-  "ad": "Pratisyen Hekim (Aile Hekimi)",
-  "resmiAd": null,
-  "kisa": "İnsanların hastalıklarını tanır, tedavi eder ve sağlıklı yaşamları için öneriler verir. Çoğu zaman ilk başvurulan doktor odur.",
+  "id": "dermatolog",
+  "ad": "Dermatolog",
+  "resmiAd": "Dermatolog",
+  "kisa": "Cilt, saç ve tırnak hastalıklarını teşhis eder; ilaç ve küçük işlemlerle tedavi eder.",
   "kategori": "Sağlık",
   "soruKategoriId": "canliya-mudahale",
   "alanlar": [
    "saglik-bakim"
   ],
   "rozetler": [],
-  "rekabet_etiketi": null,
+  "rekabet_etiketi": "Sınavla Giriş",
   "hedefler": [],
-  "fotograf": null,
+  "fotograf": "/meslek-fotograflari/dermatolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "risk-sorumluluk": 55,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 25,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 65,
+   "analiz-sayisal": 70
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "kardiyolog",
+  "ad": "Kardiyolog",
+  "resmiAd": "Kardiyolog",
+  "kisa": "Kalp ve damar hastalıklarını inceler, teşhis koyar; ilaçla ya da girişimsel yöntemlerle tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/kardiyolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 75,
+   "risk-sorumluluk": 90,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 45,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 55,
+   "analiz-sayisal": 90
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "norolog",
+  "ad": "Nörolog",
+  "resmiAd": "Nörolog",
+  "kisa": "Beyin, omurilik ve sinir sistemi hastalıklarını (baş ağrısı, epilepsi, felç gibi) teşhis eder ve tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/norolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 70,
+   "risk-sorumluluk": 75,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 95,
+   "fiziksel-kosullar": 30,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 35,
+   "analiz-sayisal": 92
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "goz-doktoru",
+  "ad": "Göz doktoru",
+  "resmiAd": "Göz doktoru",
+  "kisa": "Göz ve görme sorunlarını inceler; gözlük ve ilaç yazar, ameliyat ve lazerle tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/goz-doktoru.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 65,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 98,
+   "fiziksel-kosullar": 25,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 90,
+   "analiz-sayisal": 65
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "ortopedist",
+  "ad": "Ortopedist",
+  "resmiAd": "Ortopedist",
+  "kisa": "Kemik, eklem, kas ve bağ yaralanmalarını ve hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/ortopedist.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 60,
+   "risk-sorumluluk": 85,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 80,
+   "fiziksel-kosullar": 88,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 92,
+   "analiz-sayisal": 60
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "radyolog",
+  "ad": "Radyolog",
+  "resmiAd": "Radyolog",
+  "kisa": "Röntgen, ultrason, tomografi ve MR gibi görüntüleri yorumlayarak hastalıkların teşhisine katkı yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/radyolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 35,
+   "risk-sorumluluk": 65,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 98,
+   "fiziksel-kosullar": 12,
+   "duzen-belirsizlik": 30,
+   "el-becerisi": 35,
+   "analiz-sayisal": 88
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "plastik-cerrah",
+  "ad": "Plastik cerrah",
+  "resmiAd": "Plastik cerrah",
+  "kisa": "Yanık, kaza ya da doğuştan bozuklukları onaran ve görünümü düzelten ameliyatlar yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/plastik-cerrah.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 70,
+   "risk-sorumluluk": 85,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 96,
+   "fiziksel-kosullar": 60,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 96,
+   "analiz-sayisal": 55,
+   "yaraticilik": 85
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "kadin-dogum-uzmani",
+  "ad": "Kadın hastalıkları ve doğum uzmanı",
+  "resmiAd": "Kadın hastalıkları ve doğum uzmanı",
+  "kisa": "Kadın sağlığını izler; hamilelik takibi, doğum ve kadın hastalıklarının tedavisiyle ilgilenir.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/kadin-dogum-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 92,
+   "risk-sorumluluk": 92,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 70,
+   "duzen-belirsizlik": 85,
+   "el-becerisi": 80,
+   "analiz-sayisal": 75
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "urolog",
+  "ad": "Ürolog",
+  "resmiAd": "Ürolog",
+  "kisa": "Böbrek, idrar yolları ve erkek üreme sistemi hastalıklarını tedavi eder; gerektiğinde ameliyat yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/urolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 65,
+   "risk-sorumluluk": 78,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 55,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 85,
+   "analiz-sayisal": 70
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "kbb-uzmani",
+  "ad": "Kulak burun boğaz uzmanı",
+  "resmiAd": "Kulak burun boğaz uzmanı",
+  "kisa": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/kbb-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 70,
+   "risk-sorumluluk": 70,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 88,
+   "fiziksel-kosullar": 40,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 88,
+   "analiz-sayisal": 60
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "beyin-cerrahi",
+  "ad": "Beyin ve sinir cerrahı",
+  "resmiAd": "Beyin ve sinir cerrahı",
+  "kisa": "Beyin, omurilik ve sinirleri ilgilendiren hastalıklarda ameliyat yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/beyin-cerrahi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 55,
+   "risk-sorumluluk": 98,
+   "akademik-yuk": 98,
+   "detay-hassasiyet": 98,
+   "fiziksel-kosullar": 80,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 96,
+   "analiz-sayisal": 80
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "ic-hastaliklari-uzmani",
+  "ad": "İç hastalıkları uzmanı",
+  "resmiAd": "İç hastalıkları uzmanı",
+  "kisa": "Yetişkinlerde birçok organı ilgilendiren hastalıkları inceler, teşhis eder ve ilaçla tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/ic-hastaliklari-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 82,
+   "risk-sorumluluk": 75,
+   "akademik-yuk": 96,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 35,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 30,
+   "analiz-sayisal": 88
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "endokrinolog",
+  "ad": "Endokrinolog",
+  "resmiAd": "Endokrinolog",
+  "kisa": "Şeker hastalığı, tiroid ve diğer hormon bozukluklarını inceler ve uzun süreli tedavisini yönetir.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/endokrinolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 80,
+   "risk-sorumluluk": 60,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 92,
+   "fiziksel-kosullar": 20,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 20,
+   "analiz-sayisal": 90
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "onkolog",
+  "ad": "Onkolog",
+  "resmiAd": "Onkolog",
+  "kisa": "Kanser hastalarının tanı, ilaç tedavisi ve takibini yürütür; hastaya ve ailesine destek olur.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/onkolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 92,
+   "risk-sorumluluk": 88,
+   "akademik-yuk": 96,
+   "detay-hassasiyet": 90,
+   "fiziksel-kosullar": 30,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 25,
+   "analiz-sayisal": 88
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "aile-hekimi",
+  "ad": "Aile hekimi",
+  "resmiAd": "Aile hekimi",
+  "kisa": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Dengeli Talep",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/aile-hekimi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 95,
+   "risk-sorumluluk": 62,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 70,
+   "fiziksel-kosullar": 30,
+   "duzen-belirsizlik": 60,
+   "el-becerisi": 40,
+   "analiz-sayisal": 75,
+   "iletisim-ikna": 75
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "patolog",
+  "ad": "Patolog",
+  "resmiAd": "Patolog",
+  "kisa": "Ameliyatta alınan doku ve hücre örneklerini mikroskopla inceleyerek hastalığın kesin tanısını koyar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/patolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 15,
+   "risk-sorumluluk": 70,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 98,
+   "fiziksel-kosullar": 10,
+   "duzen-belirsizlik": 30,
+   "el-becerisi": 40,
+   "analiz-sayisal": 85
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "halk-sagligi-uzmani",
+  "ad": "Halk sağlığı uzmanı",
+  "resmiAd": "Halk sağlığı uzmanı",
+  "kisa": "Bir hastalığın toplumda nasıl yayıldığını inceler; aşı, tarama ve koruyucu sağlık programları planlar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sektöre Bağlı Talep",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/halk-sagligi-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 50,
+   "risk-sorumluluk": 45,
+   "akademik-yuk": 85,
+   "detay-hassasiyet": 75,
+   "fiziksel-kosullar": 15,
+   "duzen-belirsizlik": 50,
+   "el-becerisi": 5,
+   "analiz-sayisal": 82,
+   "iletisim-ikna": 70
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "anestezi-uzmani",
+  "ad": "Anestezi uzmanı",
+  "resmiAd": "Anestezi uzmanı",
+  "kisa": "Ameliyat sırasında hastayı uyutur, ağrısını ve yaşamsal değerlerini izler; yoğun bakımda da görev yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/anestezi-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 55,
+   "risk-sorumluluk": 96,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 96,
+   "fiziksel-kosullar": 45,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 78,
+   "analiz-sayisal": 85
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "acil-tip-uzmani",
+  "ad": "Acil tıp uzmanı",
+  "resmiAd": "Acil tıp uzmanı",
+  "kisa": "Kaza, kalp krizi ve ani hastalıklar gibi acil durumlarda hastaya ilk müdahaleyi yapar.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/acil-tip-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 85,
+   "risk-sorumluluk": 98,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 85,
+   "fiziksel-kosullar": 82,
+   "duzen-belirsizlik": 92,
+   "el-becerisi": 68,
+   "analiz-sayisal": 75
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "fizik-tedavi-uzmani",
+  "ad": "Fiziksel tıp ve rehabilitasyon uzmanı",
+  "resmiAd": "Fiziksel tıp ve rehabilitasyon uzmanı",
+  "kisa": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/fizik-tedavi-uzmani.jpg",
   "video": null,
   "tuik": null,
   "gelecegin_meslegi_id": null,
   "boyutProfili": {
    "insanla-temas": 90,
-   "risk-sorumluluk": 90,
-   "akademik-yuk": 80,
-   "detay-hassasiyet": 80,
-   "fiziksel-kosullar": 80,
-   "duzen-belirsizlik": 55,
-   "el-becerisi": 70,
-   "analiz-sayisal": 60
+   "risk-sorumluluk": 55,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 78,
+   "fiziksel-kosullar": 58,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 68,
+   "analiz-sayisal": 65
   },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "gastroenterolog",
+  "ad": "Gastroenterolog",
+  "resmiAd": "Gastroenterolog",
+  "kisa": "Mide, bağırsak, karaciğer ve sindirim sistemi hastalıklarını teşhis eder; endoskopi gibi işlemlerle tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
    "saglik-bakim"
-  ]
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/gastroenterolog.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 72,
+   "risk-sorumluluk": 70,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 88,
+   "fiziksel-kosullar": 35,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 60,
+   "analiz-sayisal": 82
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "gogus-hastaliklari-uzmani",
+  "ad": "Göğüs hastalıkları uzmanı",
+  "resmiAd": "Göğüs hastalıkları uzmanı",
+  "kisa": "Akciğer ve solunum yolu hastalıklarını (astım, KOAH, akciğer enfeksiyonları gibi) teşhis eder ve tedavi eder.",
+  "kategori": "Sağlık",
+  "soruKategoriId": "canliya-mudahale",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/gogus-hastaliklari-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 76,
+   "risk-sorumluluk": 72,
+   "akademik-yuk": 95,
+   "detay-hassasiyet": 88,
+   "fiziksel-kosullar": 35,
+   "duzen-belirsizlik": 45,
+   "el-becerisi": 45,
+   "analiz-sayisal": 85
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "psikiyatrist",
+  "ad": "Psikiyatrist",
+  "resmiAd": "Psikiyatrist",
+  "kisa": "Ruh sağlığı sorunlarını (depresyon, kaygı gibi) teşhis eder; ilaç ve görüşme yöntemleriyle tedavi eder.",
+  "kategori": "Psikoloji ve insanlara destek",
+  "soruKategoriId": "psikoloji-destek",
+  "alanlar": [
+   "saglik-bakim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/psikiyatrist.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 96,
+   "iletisim-ikna": 85,
+   "akademik-yuk": 92,
+   "duzen-belirsizlik": 65,
+   "risk-sorumluluk": 72,
+   "detay-hassasiyet": 85,
+   "analiz-sayisal": 65,
+   "el-becerisi": 10,
+   "fiziksel-kosullar": 15
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "devops-muhendisi",
+  "ad": "DevOps mühendisi",
+  "resmiAd": "DevOps mühendisi",
+  "kisa": "Yazılımların hızlı, güvenli ve kesintisiz yayına alınması için sunucu ve otomasyon sistemlerini kurar ve yönetir.",
+  "kategori": "Bilgisayar ve teknoloji",
+  "soruKategoriId": "soyut-cozumleme",
+  "alanlar": [
+   "dijital-dunya"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Yükselen Alan",
+  "hedefler": [
+   "global_uzaktan"
+  ],
+  "fotograf": "/meslek-fotograflari/devops-muhendisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 55,
+   "detay-hassasiyet": 80,
+   "yaraticilik": 35,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 70
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "yazilim-test-muhendisi",
+  "ad": "Yazılım test mühendisi",
+  "resmiAd": "Yazılım test mühendisi",
+  "kisa": "Yazılımların hatasız ve beklendiği gibi çalıştığını denetler; hataları bulur ve geliştiricilere bildirir.",
+  "kategori": "Bilgisayar ve teknoloji",
+  "soruKategoriId": "soyut-cozumleme",
+  "alanlar": [
+   "dijital-dunya"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Dengeli Talep",
+  "hedefler": [
+   "global_uzaktan"
+  ],
+  "fotograf": "/meslek-fotograflari/yazilim-test-muhendisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "analiz-sayisal": 75,
+   "akademik-yuk": 55,
+   "detay-hassasiyet": 95,
+   "yaraticilik": 30,
+   "insanla-temas": 40,
+   "duzen-belirsizlik": 45
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "sistem-yoneticisi",
+  "ad": "Sistem yöneticisi",
+  "resmiAd": "Sistem yöneticisi",
+  "kisa": "Bir kurumun bilgisayar, sunucu ve ağ sistemlerinin sorunsuz çalışmasını sağlar; kullanıcılara teknik destek verir.",
+  "kategori": "Bilgisayar ve teknoloji",
+  "soruKategoriId": "soyut-cozumleme",
+  "alanlar": [
+   "dijital-dunya"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Dengeli Talep",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/sistem-yoneticisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "el-becerisi": 35,
+   "fiziksel-kosullar": 45,
+   "detay-hassasiyet": 80,
+   "insanla-temas": 50,
+   "risk-sorumluluk": 35,
+   "akademik-yuk": 30,
+   "analiz-sayisal": 70,
+   "duzen-belirsizlik": 65
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "makine-ogrenmesi-muhendisi",
+  "ad": "Makine öğrenmesi mühendisi",
+  "resmiAd": "Makine öğrenmesi mühendisi",
+  "kisa": "Verilerden öğrenen yapay zekâ modelleri geliştirir, eğitir ve gerçek uygulamalara dönüştürür.",
+  "kategori": "Bilgisayar ve teknoloji",
+  "soruKategoriId": "soyut-cozumleme",
+  "alanlar": [
+   "dijital-dunya",
+   "bilim-arastirma"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Yükselen Alan",
+  "hedefler": [
+   "global_uzaktan"
+  ],
+  "fotograf": "/meslek-fotograflari/makine-ogrenmesi-muhendisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "analiz-sayisal": 95,
+   "akademik-yuk": 85,
+   "detay-hassasiyet": 85,
+   "yaraticilik": 50,
+   "insanla-temas": 30,
+   "duzen-belirsizlik": 40
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "noter",
+  "ad": "Noter",
+  "resmiAd": "Noter",
+  "kisa": "Sözleşme, vekâlet ve satış gibi işlemleri hukuka uygun biçimde belgeler ve resmî nitelik kazandırır.",
+  "kategori": "Hukuk ve adalet",
+  "soruKategoriId": "hukuk-adalet",
+  "alanlar": [
+   "hukuk-guvenlik-toplum"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/noter.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "akademik-yuk": 80,
+   "analiz-sayisal": 55,
+   "detay-hassasiyet": 92,
+   "insanla-temas": 60,
+   "iletisim-ikna": 55,
+   "risk-sorumluluk": 65,
+   "duzen-belirsizlik": 20
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "arabulucu",
+  "ad": "Arabulucu",
+  "resmiAd": "Arabulucu",
+  "kisa": "Mahkemeye gitmeden anlaşmak isteyen taraflar arasında görüşmeleri yönetir; ortak bir çözüm bulmalarına yardım eder.",
+  "kategori": "Hukuk ve adalet",
+  "soruKategoriId": "hukuk-adalet",
+  "alanlar": [
+   "hukuk-guvenlik-toplum"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/arabulucu.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "akademik-yuk": 70,
+   "analiz-sayisal": 50,
+   "detay-hassasiyet": 70,
+   "insanla-temas": 85,
+   "iletisim-ikna": 90,
+   "risk-sorumluluk": 55
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "vergi-mufettisi",
+  "ad": "Vergi müfettişi",
+  "resmiAd": "Vergi müfettişi",
+  "kisa": "İşletmelerin ve kişilerin vergi ve kayıtlarını inceler; vergi kurallarına uyulup uyulmadığını denetler.",
+  "kategori": "Hukuk ve adalet",
+  "soruKategoriId": "hukuk-adalet",
+  "alanlar": [
+   "is-ticaret-girisimcilik",
+   "hukuk-guvenlik-toplum"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Sınavla Giriş",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/vergi-mufettisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "akademik-yuk": 80,
+   "analiz-sayisal": 85,
+   "detay-hassasiyet": 95,
+   "insanla-temas": 40,
+   "iletisim-ikna": 55,
+   "risk-sorumluluk": 85,
+   "duzen-belirsizlik": 40
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "ic-denetci",
+  "ad": "İç denetçi",
+  "resmiAd": "İç denetçi",
+  "kisa": "Bir kurumun işleyişini, kayıtlarını ve risklerini bağımsız biçimde inceler; eksikleri ve geliştirme önerilerini yönetime raporlar.",
+  "kategori": "Finans ve muhasebe",
+  "soruKategoriId": "finans-muhasebe",
+  "alanlar": [
+   "is-ticaret-girisimcilik"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Dengeli Talep",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/ic-denetci.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "analiz-sayisal": 82,
+   "detay-hassasiyet": 92,
+   "duzen-belirsizlik": 80,
+   "iletisim-ikna": 60,
+   "akademik-yuk": 70,
+   "insanla-temas": 45
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "illustrator",
+  "ad": "İllüstratör",
+  "resmiAd": "İllüstratör",
+  "kisa": "Kitap, dergi, oyun ve reklam gibi alanlar için çizimler yapar; fikirleri görsel bir anlatıma dönüştürür.",
+  "kategori": "Tasarım ve görsel sanatlar",
+  "soruKategoriId": "tasarim-gorsel",
+  "alanlar": [
+   "tasarim-sanat"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Yüksek Rekabet",
+  "hedefler": [
+   "global_uzaktan"
+  ],
+  "fotograf": "/meslek-fotograflari/illustrator.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "yaraticilik": 95,
+   "detay-hassasiyet": 70,
+   "el-becerisi": 80,
+   "insanla-temas": 30,
+   "iletisim-ikna": 45,
+   "akademik-yuk": 35,
+   "analiz-sayisal": 20
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "muzik-produktoru",
+  "ad": "Müzik prodüktörü",
+  "resmiAd": "Müzik prodüktörü",
+  "kisa": "Şarkıların fikrini, düzenlemesini, kaydını ve miksajını yöneterek eserin hazır hâle gelmesini sağlar.",
+  "kategori": "Sinema, sahne ve müzik",
+  "soruKategoriId": "sahne-muzik",
+  "alanlar": [
+   "tasarim-sanat",
+   "medya-dil-iletisim"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Yüksek Rekabet",
+  "hedefler": [
+   "global_uzaktan"
+  ],
+  "fotograf": "/meslek-fotograflari/muzik-produktoru.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "yaraticilik": 92,
+   "insanla-temas": 55,
+   "iletisim-ikna": 35,
+   "duzen-belirsizlik": 25,
+   "fiziksel-kosullar": 40,
+   "akademik-yuk": 30,
+   "el-becerisi": 55,
+   "detay-hassasiyet": 80,
+   "analiz-sayisal": 40
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "aile-danismani",
+  "ad": "Aile danışmanı",
+  "resmiAd": "Aile danışmanı",
+  "kisa": "Aile ve çift ilişkilerindeki sorunlarda tarafları dinler; iletişimi ve çözüm yollarını geliştirmelerine destek olur.",
+  "kategori": "Psikoloji ve insanlara destek",
+  "soruKategoriId": "psikoloji-destek",
+  "alanlar": [
+   "saglik-bakim",
+   "egitim-destek"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Branşa Bağlı Rekabet",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/aile-danismani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "insanla-temas": 96,
+   "iletisim-ikna": 85,
+   "akademik-yuk": 65,
+   "duzen-belirsizlik": 65,
+   "risk-sorumluluk": 45,
+   "detay-hassasiyet": 65,
+   "analiz-sayisal": 35,
+   "el-becerisi": 5
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "satin-alma-uzmani",
+  "ad": "Satın alma uzmanı",
+  "resmiAd": "Satın alma uzmanı",
+  "kisa": "Bir şirketin ihtiyaç duyduğu ürün ve hizmetleri doğru fiyat, kalite ve zamanda tedarikçilerden satın alır.",
+  "kategori": "Ticaret, işletme ve girişimcilik",
+  "soruKategoriId": "ticaret-girisim",
+  "alanlar": [
+   "is-ticaret-girisimcilik"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Dengeli Talep",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/satin-alma-uzmani.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "iletisim-ikna": 80,
+   "insanla-temas": 65,
+   "risk-sorumluluk": 30,
+   "duzen-belirsizlik": 55,
+   "yaraticilik": 30,
+   "detay-hassasiyet": 75,
+   "analiz-sayisal": 70
+  },
+  "katalogDurumu": "arastirildi"
+ },
+ {
+  "id": "enerji-sistemleri-muhendisi",
+  "ad": "Enerji sistemleri mühendisi",
+  "resmiAd": "Enerji sistemleri mühendisi",
+  "kisa": "Elektrik, ısı ve yakıt gibi enerjinin üretimini, dağıtımını ve verimli kullanımını planlar ve tasarlar.",
+  "kategori": "Mühendislik ve makineler",
+  "soruKategoriId": "muhendislik-makine",
+  "alanlar": [
+   "teknoloji-uretim",
+   "bilim-arastirma"
+  ],
+  "rozetler": [],
+  "rekabet_etiketi": "Yükselen Alan",
+  "hedefler": [],
+  "fotograf": "/meslek-fotograflari/enerji-sistemleri-muhendisi.jpg",
+  "video": null,
+  "tuik": null,
+  "gelecegin_meslegi_id": null,
+  "boyutProfili": {
+   "analiz-sayisal": 85,
+   "akademik-yuk": 80,
+   "detay-hassasiyet": 75,
+   "fiziksel-kosullar": 40,
+   "yaraticilik": 50,
+   "el-becerisi": 35
+  },
+  "katalogDurumu": "arastirildi"
  },
  {
   "id": "cerrah",
@@ -10807,39 +11720,6 @@
    "saglik-bakim"
   ],
   "fotografBenzer": "Doktor"
- },
- {
-  "id": "psikiyatrist",
-  "ad": "Psikiyatrist",
-  "resmiAd": null,
-  "kisa": "Ruh sağlığı sorunlarını (kaygı, depresyon gibi) tanıyan ve tedavi eden doktordur.",
-  "kategori": "Sağlık",
-  "soruKategoriId": "canliya-mudahale",
-  "alanlar": [
-   "saglik-bakim"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "insanla-temas": 90,
-   "risk-sorumluluk": 80,
-   "akademik-yuk": 85,
-   "detay-hassasiyet": 75,
-   "fiziksel-kosullar": 80,
-   "duzen-belirsizlik": 50,
-   "el-becerisi": 45,
-   "analiz-sayisal": 65
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "saglik-bakim"
-  ]
  },
  {
   "id": "genetik-danismani",
@@ -11240,37 +12120,6 @@
   ]
  },
  {
-  "id": "makine-ogrenmesi-uzmani",
-  "ad": "Makine Öğrenmesi Uzmanı",
-  "resmiAd": null,
-  "kisa": "Bilgisayara örnekler göstererek kendi kendine öğrenen ve tahmin yapabilen programlar hazırlar.",
-  "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": "soyut-cozumleme",
-  "alanlar": [
-   "dijital-dunya"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "analiz-sayisal": 90,
-   "akademik-yuk": 80,
-   "detay-hassasiyet": 75,
-   "yaraticilik": 65,
-   "insanla-temas": 35,
-   "duzen-belirsizlik": 45
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "dijital-dunya"
-  ]
- },
- {
   "id": "prompt-muhendisi",
   "ad": "Prompt Mühendisi (Yapay Zekâ İletişim Uzmanı)",
   "resmiAd": null,
@@ -11354,37 +12203,6 @@
    "detay-hassasiyet": 80,
    "yaraticilik": 55,
    "insanla-temas": 35,
-   "duzen-belirsizlik": 45
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "dijital-dunya"
-  ]
- },
- {
-  "id": "devops-muhendisi",
-  "ad": "DevOps Mühendisi",
-  "resmiAd": null,
-  "kisa": "Yazılım ekipleriyle sistem uzmanlarını buluşturarak uygulamaların hızlı ve sorunsuz yayınlanmasını sağlar.",
-  "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": "soyut-cozumleme",
-  "alanlar": [
-   "dijital-dunya"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "analiz-sayisal": 80,
-   "akademik-yuk": 65,
-   "detay-hassasiyet": 80,
-   "yaraticilik": 60,
-   "insanla-temas": 40,
    "duzen-belirsizlik": 45
   },
   "katalogDurumu": "okul-eki",
@@ -11610,37 +12428,6 @@
   "ilgiKategoriIds": [
    "dijital-dunya",
    "teknoloji-uretim"
-  ]
- },
- {
-  "id": "yazilim-test-uzmani",
-  "ad": "Yazılım Test Uzmanı",
-  "resmiAd": null,
-  "kisa": "Yazılımların hatasız çalıştığından emin olmak için uygulamaları denemek ve kusur aramak onun işidir.",
-  "kategori": "Bilgisayar ve teknoloji",
-  "soruKategoriId": "soyut-cozumleme",
-  "alanlar": [
-   "dijital-dunya"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "analiz-sayisal": 80,
-   "akademik-yuk": 65,
-   "detay-hassasiyet": 85,
-   "yaraticilik": 65,
-   "insanla-temas": 40,
-   "duzen-belirsizlik": 45
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "dijital-dunya"
   ]
  },
  {
@@ -11896,37 +12683,6 @@
   "ilgiKategoriIds": [
    "tasarim-sanat",
    "spor-hareket"
-  ]
- },
- {
-  "id": "illustrator",
-  "ad": "İllüstratör (Çizer)",
-  "resmiAd": null,
-  "kisa": "Kitap, dergi, oyun ve reklamlar için resimler çizer; hikâyeleri görselle anlatır.",
-  "kategori": "Tasarım ve görsel sanatlar",
-  "soruKategoriId": "tasarim-gorsel",
-  "alanlar": [
-   "tasarim-sanat"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "yaraticilik": 85,
-   "detay-hassasiyet": 55,
-   "el-becerisi": 50,
-   "insanla-temas": 30,
-   "iletisim-ikna": 30,
-   "akademik-yuk": 25
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "tasarim-sanat"
   ]
  },
  {
@@ -12320,37 +13076,6 @@
   ]
  },
  {
-  "id": "noter",
-  "ad": "Noter",
-  "resmiAd": null,
-  "kisa": "Satış, vekâlet, sözleşme gibi önemli belgeleri hukuka uygun şekilde onaylar ve kayıt altına alır.",
-  "kategori": "Hukuk ve adalet",
-  "soruKategoriId": "hukuk-adalet",
-  "alanlar": [
-   "hukuk-guvenlik-toplum"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "akademik-yuk": 60,
-   "analiz-sayisal": 55,
-   "detay-hassasiyet": 70,
-   "insanla-temas": 75,
-   "iletisim-ikna": 85,
-   "risk-sorumluluk": 55
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "hukuk-guvenlik-toplum"
-  ]
- },
- {
   "id": "adliye-zabit-katibi",
   "ad": "Adliye Zabıt Katibi (Yazı İşleri Görevlisi)",
   "resmiAd": null,
@@ -12405,69 +13130,6 @@
    "insanla-temas": 45,
    "iletisim-ikna": 55,
    "risk-sorumluluk": 85
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "hukuk-guvenlik-toplum"
-  ]
- },
- {
-  "id": "vergi-mufettisi",
-  "ad": "Vergi Müfettişi",
-  "resmiAd": null,
-  "kisa": "Kişi ve şirketlerin vergilerini doğru ödeyip ödemediğini inceler.",
-  "kategori": "Finans ve muhasebe",
-  "soruKategoriId": "finans-muhasebe",
-  "alanlar": [
-   "hukuk-guvenlik-toplum",
-   "is-ticaret-girisimcilik"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "analiz-sayisal": 65,
-   "detay-hassasiyet": 75,
-   "duzen-belirsizlik": 75,
-   "iletisim-ikna": 45,
-   "akademik-yuk": 55
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "hukuk-guvenlik-toplum",
-   "is-ticaret-girisimcilik"
-  ]
- },
- {
-  "id": "arabulucu",
-  "ad": "Arabulucu",
-  "resmiAd": null,
-  "kisa": "Anlaşmazlığı olan taraflar mahkemeye gitmeden, uzlaşmalarına yardım eder.",
-  "kategori": "Hukuk ve adalet",
-  "soruKategoriId": "hukuk-adalet",
-  "alanlar": [
-   "hukuk-guvenlik-toplum"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "akademik-yuk": 80,
-   "analiz-sayisal": 65,
-   "detay-hassasiyet": 65,
-   "insanla-temas": 60,
-   "iletisim-ikna": 65,
-   "risk-sorumluluk": 65
   },
   "katalogDurumu": "okul-eki",
   "okulEki": true,
@@ -13567,37 +14229,6 @@
   "okulEki": true,
   "ilgiKategoriIds": [
    "medya-dil-iletisim"
-  ]
- },
- {
-  "id": "aile-danismani",
-  "ad": "Aile Danışmanı",
-  "resmiAd": null,
-  "kisa": "Aile içi iletişim ve ilişki sorunlarında çözüm arayan ailelere rehberlik eder.",
-  "kategori": "Psikoloji ve insanlara destek",
-  "soruKategoriId": "psikoloji-destek",
-  "alanlar": [
-   "egitim-destek"
-  ],
-  "rozetler": [],
-  "rekabet_etiketi": null,
-  "hedefler": [],
-  "fotograf": null,
-  "video": null,
-  "tuik": null,
-  "gelecegin_meslegi_id": null,
-  "boyutProfili": {
-   "insanla-temas": 80,
-   "iletisim-ikna": 65,
-   "akademik-yuk": 75,
-   "duzen-belirsizlik": 60,
-   "risk-sorumluluk": 50,
-   "detay-hassasiyet": 55
-  },
-  "katalogDurumu": "okul-eki",
-  "okulEki": true,
-  "ilgiKategoriIds": [
-   "egitim-destek"
   ]
  },
  {

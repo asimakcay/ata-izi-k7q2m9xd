@@ -1,0 +1,229 @@
+{
+ "id": "aile-hekimi",
+ "ad": "Aile hekimi",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "aile hekimi",
+  "aile hekimligi",
+  "aile doktoru",
+  "aile hekimligi uzmani",
+  "birinci basamak hekimi"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 95,
+  "risk-sorumluluk": 62,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 70,
+  "fiziksel-kosullar": 30,
+  "duzen-belirsizlik": 60,
+  "el-becerisi": 40,
+  "analiz-sayisal": 75,
+  "iletisim-ikna": 75
+ },
+ "kisaTanim": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir.",
+ "gunlukIsler": [
+  "Her yaştan hastayı muayene etmek",
+  "Aşı, tarama ve gebe-çocuk takibi yapmak",
+  "Gerektiğinde hastayı uzmana yönlendirmek"
+ ],
+ "calismaKosullari": [
+  "Aile sağlığı merkezlerinde çalışma",
+  "Çok çeşitli şikâyetlerle ilgilenilir",
+  "Hastayla ve ailesiyle uzun süreli ilişki kurulur"
+ ],
+ "rotaIdleri": [
+  "aile-hekimi-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "aile-hekimi",
+  "competition_level": "orta",
+  "competition_label": "Dengeli Talep",
+  "competition_note": "Tıp fakültesinden sonra aile hekimliği uzmanlığı ya da pratisyen hekimlik yoluyla çalışılır; birinci basamakta her yaştan hastayla ilgilenilir.",
+  "first_job_timeline": "6-12 ay",
+  "ai_impact_level": "donusuyor",
+  "ai_shift_summary": "Randevu ve kayıt işleri dijitalleşiyor; muayene, yönlendirme ve güvene dayalı ilişki hekimde kalıyor.",
+  "future_outlook_short": "Toplum sağlığının ilk adımı olan aile hekimliğine her dönem ihtiyaç var.",
+  "standout_actions": [
+   "Farklı yaş gruplarının hastalıklarını bilmek için temel tıp bilgisini geniş tut.",
+   "Koruyucu sağlık ve aşılama konularında kendini güncel tut.",
+   "Hasta ile uzun süreli güven ilişkisi kurmayı ve sade bir dille anlatmayı geliştir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Muayene",
+    "share": "%50",
+    "detail": "Her yaştan hastanın şikâyetlerini dinler ve muayene eder."
+   },
+   {
+    "label": "Koruyucu hizmetler",
+    "share": "%20",
+    "detail": "Aşı, gebe ve bebek takibi gibi işleri yürütür."
+   },
+   {
+    "label": "Yönlendirme",
+    "share": "%15",
+    "detail": "Gerekirse hastayı uzman hekime gönderir."
+   },
+   {
+    "label": "Kayıt ve raporlama",
+    "share": "%15",
+    "detail": "Dosyaları tutar, rapor ve reçeteleri düzenler."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "aile-hekimi-bolum-1",
+   "meslekId": "aile-hekimi",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Aile hekimi olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Aile hekimliği uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/aile-hekimi.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/aile-hekimi",
+  "seo": {
+   "title": "Aile hekimi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "description": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir.",
+   "og:title": "Aile hekimi: Ne İş Yapar, Nasıl Olunur? | {{AD}}",
+   "og:description": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/aile-hekimi.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/aile-hekimi"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Aile hekimi ne iş yapar?",
+    "cevap": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir. Başlıca işleri: her yaştan hastayı muayene etmek; aşı, tarama ve gebe-çocuk takibi yapmak; gerektiğinde hastayı uzmana yönlendirmek."
+   },
+   {
+    "soru": "Aile hekimi nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Aile hekimi olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Aile hekimi olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Aile hekimi mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/aile-hekimi#meslek",
+   "name": "Aile hekimi",
+   "description": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir.",
+   "responsibilities": "Her yaştan hastayı muayene etmek; Aşı, tarama ve gebe-çocuk takibi yapmak; Gerektiğinde hastayı uzmana yönlendirmek",
+   "url": "https://www.meslekizi.com/meslekler/aile-hekimi"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani",
+    "beyin-cerrahi"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "psikolog",
+    "sosyal-hizmet-uzmani",
+    "saglik-yoneticisi",
+    "gerontolog",
+    "cocuk-gelisimi-uzmani",
+    "saglik-kurumlari-isletmecisi"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Her yaştan hastayı muayene etmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Aşı, tarama ve gebe-çocuk takibi yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Gerektiğinde hastayı uzmana yönlendirmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Aile hekimi",
+  "kisa": "Her yaştan insanın ilk başvurduğu hekimdir; yaygın hastalıkları tedavi eder, koruyucu sağlık hizmeti verir."
+ }
+}

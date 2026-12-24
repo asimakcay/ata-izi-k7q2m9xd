@@ -1,0 +1,228 @@
+{
+ "id": "kbb-uzmani",
+ "ad": "Kulak burun boğaz uzmanı",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "kulak burun bogaz uzmani",
+  "kbb",
+  "kbb uzmani",
+  "kulak burun bogaz",
+  "kulak burun bogaz doktoru",
+  "otolaringolog"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 70,
+  "risk-sorumluluk": 70,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 88,
+  "fiziksel-kosullar": 40,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 88,
+  "analiz-sayisal": 60
+ },
+ "kisaTanim": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir.",
+ "gunlukIsler": [
+  "Kulak, burun ve boğaz muayenesi yapmak",
+  "Amigdal, sinüs ve kulak ameliyatları yapmak",
+  "İşitme ve denge sorunlarını değerlendirmek"
+ ],
+ "calismaKosullari": [
+  "Hastane, poliklinik ve ameliyathanede çalışma",
+  "Küçük ve hassas alanlarda ince işlem gerekir",
+  "Hem çocuk hem yetişkin hastalarla ilgilenilir"
+ ],
+ "rotaIdleri": [
+  "kbb-uzmani-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "kbb-uzmani",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Kulak, burun ve boğaz hastalıklarına bakan bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir; hem muayene hem ameliyat yapılır.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Görüntüleme ve işitme testleri gelişiyor; muayene ve ameliyat insan elinde kalıyor.",
+  "future_outlook_short": "Duyma, solunum ve ses sağlığı her yaşta önemli olduğu için alan sürekli gerekli.",
+  "standout_actions": [
+   "Anatomi dersinde baş–boyun bölgesini ayrıntılı çalış.",
+   "Poliklinik stajında muayene aletlerini kullanmayı öğren.",
+   "Çocuk hastalarla sakin ve oyunlu bir iletişim kurmayı geliştir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Poliklinik",
+    "share": "%45",
+    "detail": "Kulak, burun ve boğaz muayenesi yapar, endoskopla inceler."
+   },
+   {
+    "label": "Ameliyat",
+    "share": "%30",
+    "detail": "Bademcik ve sinüs gibi ameliyatları yapar."
+   },
+   {
+    "label": "İşitme ve ses testleri",
+    "share": "%15",
+    "detail": "Test sonuçlarını yorumlar, tedaviyi planlar."
+   },
+   {
+    "label": "Kayıt ve takip",
+    "share": "%10",
+    "detail": "Dosyaları tutar, kontrol randevularını planlar."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "kbb-uzmani-bolum-1",
+   "meslekId": "kbb-uzmani",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Kulak burun boğaz uzmanı olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Kulak burun boğaz hastalıkları uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/kbb-uzmani.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/kbb-uzmani",
+  "seo": {
+   "title": "Kulak burun boğaz uzmanı: Ne İş Yapar? | {{AD}}",
+   "description": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir.",
+   "og:title": "Kulak burun boğaz uzmanı: Ne İş Yapar? | {{AD}}",
+   "og:description": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/kbb-uzmani.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/kbb-uzmani"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Kulak burun boğaz uzmanı ne iş yapar?",
+    "cevap": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir. Başlıca işleri: kulak, burun ve boğaz muayenesi yapmak; amigdal, sinüs ve kulak ameliyatları yapmak; işitme ve denge sorunlarını değerlendirmek."
+   },
+   {
+    "soru": "Kulak burun boğaz uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Kulak burun boğaz uzmanı olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Kulak burun boğaz uzmanı olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Kulak burun boğaz uzmanı mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/kbb-uzmani#meslek",
+   "name": "Kulak burun boğaz uzmanı",
+   "description": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir.",
+   "responsibilities": "Kulak, burun ve boğaz muayenesi yapmak; Amigdal, sinüs ve kulak ameliyatları yapmak; İşitme ve denge sorunlarını değerlendirmek",
+   "url": "https://www.meslekizi.com/meslekler/kbb-uzmani"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "biyomedikal-muhendisi",
+    "ozel-egitim-ogretmeni",
+    "psikolog",
+    "dilbilimci",
+    "biyokimyager"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Kulak, burun ve boğaz muayenesi yapmak"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Amigdal, sinüs ve kulak ameliyatları yapmak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "İşitme ve denge sorunlarını değerlendirmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Kulak burun boğaz uzmanı",
+  "kisa": "Kulak, burun, boğaz ve baş-boyun bölgesi hastalıklarını tedavi eder; ilaçla ya da ameliyatla çözüm üretir."
+ }
+}

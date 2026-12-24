@@ -1,0 +1,228 @@
+{
+ "id": "fizik-tedavi-uzmani",
+ "ad": "Fiziksel tıp ve rehabilitasyon uzmanı",
+ "katalogDurumu": "arastirildi",
+ "esAnlamlilar": [
+  "fiziksel tip ve rehabilitasyon uzmani",
+  "ftr uzmani",
+  "fiziksel tip ve rehabilitasyon",
+  "fizyatrist",
+  "fiziksel tip uzmani"
+ ],
+ "soruKategoriId": "canliya-mudahale",
+ "ilgiKategoriIds": [
+  "saglik-bakim"
+ ],
+ "ilgiliAlanIds": [],
+ "boyutProfili": {
+  "insanla-temas": 90,
+  "risk-sorumluluk": 55,
+  "akademik-yuk": 95,
+  "detay-hassasiyet": 78,
+  "fiziksel-kosullar": 58,
+  "duzen-belirsizlik": 45,
+  "el-becerisi": 68,
+  "analiz-sayisal": 65
+ },
+ "kisaTanim": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir.",
+ "gunlukIsler": [
+  "Hastanın hareket ve kas durumunu muayene etmek",
+  "Fizik tedavi ve rehabilitasyon programı hazırlamak",
+  "Fizyoterapistlerle birlikte tedaviyi yönetmek"
+ ],
+ "calismaKosullari": [
+  "Hastane ve rehabilitasyon merkezlerinde çalışma",
+  "Tedaviler uzun sürer, hasta ile süreç birlikte yürütülür",
+  "Ekip çalışması önemlidir"
+ ],
+ "rotaIdleri": [
+  "fizik-tedavi-uzmani-bolum-1"
+ ],
+ "kaynakIds": [
+  "yok-atlas",
+  "osym-yks"
+ ],
+ "dogrulamaDurumu": "dogrulanmadi",
+ "alanlar": [
+  {
+   "id": "saglik-bakim",
+   "ad": "Sağlık ve Bakım"
+  }
+ ],
+ "soru_kategorisi": {
+  "id": "canliya-mudahale",
+  "ad": "Sağlık"
+ },
+ "piyasa_gercegi": {
+  "profession_key": "fizik-tedavi-uzmani",
+  "competition_level": "orta",
+  "competition_label": "Sınavla Giriş",
+  "competition_note": "Hareket sistemi hastalıklarının tedavisi ve rehabilitasyonla ilgilenen bu uzmanlığa tıp fakültesinden sonra uzmanlık sınavıyla girilir.",
+  "first_job_timeline": "12+ ay",
+  "ai_impact_level": "dusuk",
+  "ai_shift_summary": "Takip ve egzersiz uygulamaları artıyor; muayene, tedavi planı ve hasta ile birebir çalışma insana dayanıyor.",
+  "future_outlook_short": "Yaşlanan toplumda ve spor yaralanmalarında rehabilitasyona ihtiyaç arttığı için alan gelişiyor.",
+  "standout_actions": [
+   "Anatomi ve kas–iskelet sistemi derslerini sağlam çalış.",
+   "Fizyoterapistlerle iş birliğini öğren; tedavi çoğu zaman ekip işidir.",
+   "Hastaya egzersizleri sade ve motive edici bir dille anlatmayı geliştir."
+  ],
+  "source_note": "{{AD}} editör değerlendirmesidir; resmî istatistik değildir. Güncel durum için YÖK Atlas ve ilgili meslek kuruluşlarına bak.",
+  "reviewed": false,
+  "typical_day_breakdown": [
+   {
+    "label": "Muayene",
+    "share": "%40",
+    "detail": "Ağrı ve hareket kısıtlılığı olan hastaları değerlendirir."
+   },
+   {
+    "label": "Tedavi planı",
+    "share": "%25",
+    "detail": "Egzersiz, cihaz ve girişim seçeneklerini belirler."
+   },
+   {
+    "label": "Girişim ve işlemler",
+    "share": "%20",
+    "detail": "Enjeksiyon gibi işlemleri uygular."
+   },
+   {
+    "label": "Takip ve kayıt",
+    "share": "%15",
+    "detail": "Hastaların ilerlemesini izler, dosyaları günceller."
+   }
+  ]
+ },
+ "tuik": null,
+ "egitim_rotalari": [
+  {
+   "id": "fizik-tedavi-uzmani-bolum-1",
+   "meslekId": "fizik-tedavi-uzmani",
+   "ad": "Lise → Tıp",
+   "asamalar": [
+    {
+     "sira": 1,
+     "seviye": "lise",
+     "programAdi": "Fen Lisesi ya da Anadolu Lisesi",
+     "sureYil": 4,
+     "girisKosulu": "Fen liseleri: merkezî sınav puanıyla; Anadolu liseleri: okula göre merkezî sınav puanıyla ya da yerel yerleştirmeyle",
+     "kazanilanUnvanBelge": "Lise diploması",
+     "liseTuruIdleri": [
+      "fen-lisesi",
+      "anadolu-lisesi"
+     ]
+    },
+    {
+     "sira": 2,
+     "seviye": "lisans",
+     "programAdi": "Tıp (lisans)",
+     "sureYil": 6,
+     "girisKosulu": "YKS (sayısal puan türü)",
+     "kazanilanUnvanBelge": "Tıp doktoru (hekim)"
+    }
+   ],
+   "oneriDurumu": "birincil",
+   "nedenOnerildi": "Fiziksel tıp ve rehabilitasyon uzmanı olmak için önce tıp fakültesi bitirilir; uzmanlık alanı daha sonra seçilir.",
+   "uyarilar": [
+    "Fiziksel tıp ve rehabilitasyon uzmanı olmak için tıp fakültesinden sonra Tıpta Uzmanlık Sınavı (TUS) ile uzmanlık eğitimi gerekir; bu aşama lise sonrasında değil, tıp fakültesinden sonra gelir."
+   ],
+   "kaynakIds": [
+    "yok-atlas",
+    "osym-yks"
+   ],
+   "dogrulamaDurumu": "dogrulanmadi"
+  }
+ ],
+ "fotograf": "/meslek-fotograflari/fizik-tedavi-uzmani.jpg",
+ "video": null,
+ "gelecegin_meslegi_id": null,
+ "beceriler": null,
+ "sayfa": {
+  "url": "https://www.meslekizi.com/meslekler/fizik-tedavi-uzmani",
+  "seo": {
+   "title": "Fiziksel tıp ve rehabilitasyon uzmanı | {{AD}}",
+   "description": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir.",
+   "og:title": "Fiziksel tıp ve rehabilitasyon uzmanı | {{AD}}",
+   "og:description": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir.",
+   "og:image": "https://www.meslekizi.com/meslek-fotograflari/fizik-tedavi-uzmani.jpg",
+   "canonical": "https://www.meslekizi.com/meslekler/fizik-tedavi-uzmani"
+  },
+  "bolumler": [],
+  "sss": [
+   {
+    "soru": "Fiziksel tıp ve rehabilitasyon uzmanı ne iş yapar?",
+    "cevap": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir. Başlıca işleri: hastanın hareket ve kas durumunu muayene etmek; fizik tedavi ve rehabilitasyon programı hazırlamak; fizyoterapistlerle birlikte tedaviyi yönetmek."
+   },
+   {
+    "soru": "Fiziksel tıp ve rehabilitasyon uzmanı nasıl olunur?",
+    "cevap": "Önerilen yol: Fen Lisesi ya da Anadolu Lisesi (4 yıl) → Tıp (6 yıl)."
+   },
+   {
+    "soru": "Fiziksel tıp ve rehabilitasyon uzmanı olmak için hangi liseye gitmek gerekir?",
+    "cevap": "Önerilen yolda Fen Lisesi ve Anadolu Lisesi yer alır."
+   },
+   {
+    "soru": "Fiziksel tıp ve rehabilitasyon uzmanı olmak için kaç yıl okumak gerekir?",
+    "cevap": "Önerilen yolda üniversite eğitimi: Tıp 6 yıl (lisans). Lise dahil bu yoldaki aşamaların toplamı 10 yıldır."
+   },
+   {
+    "soru": "Fiziksel tıp ve rehabilitasyon uzmanı mesleği bana uygun mu?",
+    "cevap": "{{AD}}’nin meslek testinde ilgi sorularını yanıtlayarak sana yakın alanları ve meslekleri görebilirsin. Bu meslek için 4 soruluk kısa bir keşif de var."
+   }
+  ],
+  "jsonld_occupation": {
+   "@context": "https://schema.org",
+   "@type": "Occupation",
+   "@id": "https://www.meslekizi.com/meslekler/fizik-tedavi-uzmani#meslek",
+   "name": "Fiziksel tıp ve rehabilitasyon uzmanı",
+   "description": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir.",
+   "responsibilities": "Hastanın hareket ve kas durumunu muayene etmek; Fizik tedavi ve rehabilitasyon programı hazırlamak; Fizyoterapistlerle birlikte tedaviyi yönetmek",
+   "url": "https://www.meslekizi.com/meslekler/fizik-tedavi-uzmani"
+  },
+  "ilgili_meslekler": {
+   "Sağlık alanındaki diğer meslekler": [
+    "acil-tip-uzmani",
+    "agiz-ve-dis-sagligi-teknikeri",
+    "aile-hekimi",
+    "ameliyathane-teknikeri",
+    "anestezi-teknikeri",
+    "anestezi-uzmani"
+   ],
+   "Başka alanlardaki bağlantılı meslekler": [
+    "egzersiz-ve-spor-bilimleri-uzmani",
+    "antrenor",
+    "beden-egitimi-ogretmeni",
+    "fitness-antrenoru",
+    "biyomedikal-muhendisi",
+    "gerontolog"
+   ]
+  }
+ },
+ "meslekte_1_gun": {
+  "nerede": [
+   "Hastane",
+   "Klinik",
+   "Aile sağlığı merkezi"
+  ],
+  "gozlem_aciklamasi": "Bir sağlık kurumunda, hasta mahremiyetine uygun alanlarda ekibin bir gününe eşlik edersin.",
+  "o_gun_neler": [
+   {
+    "zaman": "Sabah",
+    "ne": "Hastanın hareket ve kas durumunu muayene etmek"
+   },
+   {
+    "zaman": "Öğlen",
+    "ne": "Fizik tedavi ve rehabilitasyon programı hazırlamak"
+   },
+   {
+    "zaman": "Öğleden sonra",
+    "ne": "Fizyoterapistlerle birlikte tedaviyi yönetmek"
+   }
+  ]
+ },
+ "liste_karti": {
+  "rozetler": [],
+  "kategori": "Sağlık",
+  "ad": "Fiziksel tıp ve rehabilitasyon uzmanı",
+  "kisa": "Hareket sistemi sorunlarını ve felç, kırık sonrası gibi durumlarda kaybedilen işlevlerin geri kazanılmasını planlayan hekimdir."
+ }
+}
