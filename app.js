@@ -132,7 +132,11 @@
   // 24 Aralık 2026: Meslek İzi'nin yeni kataloğuyla aynı olan okul-eki kopyaları kaldırıldı; eski bağlantılar yeni kayda yönlenir.
   const ESKI_MESLEK_KIMLIKLERI = { 'yazilim-test-uzmani': 'yazilim-test-muhendisi', 'makine-ogrenmesi-uzmani': 'makine-ogrenmesi-muhendisi', 'pratisyen-hekim': 'aile-hekimi' };
   const ROTALAR = [
-    [/^\/?$/, (k) => anaSayfa(k), 0],
+    [/^\/?$/, (k) => (Oturum.kullanici() && MI.Portal ? MI.Portal.anaSayfa(k) : anaSayfa(k)), 0],
+    [/^\/planim$/, (k) => MI.Portal.anaSayfa(k), 0],
+    [/^\/tercihler$/, (k) => MI.Portal.tercihler(k), 0],
+    [/^\/yol-haritam(?:\/(ilgi|kesif))?$/, (k, m) => MI.Portal.yolHaritam(k, m[1]), 0],
+    [/^\/profilim$/, (k) => MI.Portal.profilim(k), 0],
     [/^\/ogrenci\/giris$/, (k) => MI.Test.giris(k), 1],
     [/^\/basla(?:\/([\w-]+))?$/, (k, m) => MI.Test.basla(k, m[1]), 1],
     [/^\/test(?:\/(\d+))?$/, (k, m) => MI.Test.test(k, m[1] || '1'), 2],
@@ -185,6 +189,7 @@
       } catch (e) { hataGoster(e); }
       break;
     }
+    if (MI.Portal) MI.Portal.rotaSonrasi();
     if (!bulundu) { adimGostergesi(0); bulunamadi(k); }
     if (oncekiYol !== yol) {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' });

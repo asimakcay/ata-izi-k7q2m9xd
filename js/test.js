@@ -87,7 +87,7 @@
   function giris(kok) {
     MI.sayfaBasligi('Öğrenci girişi');
     const k = Oturum.kullanici();
-    if (k && !k.misafir) return girisYapildi(kok, k);
+    if (k && !k.misafir) return yonlendir('#/planim');
     const hata = el('p', { class: 'form-hata', role: 'alert', id: 'giris-hata' });
     const no = el('input', { class: 'girdi', id: 'giris-no', name: 'no', autocomplete: 'username', inputmode: 'numeric', placeholder: 'Örn. 1024', required: true, 'aria-describedby': 'giris-hata' });
     const pin = el('input', { class: 'girdi', id: 'giris-pin', name: 'pin', type: 'password', autocomplete: 'current-password', inputmode: 'numeric', maxlength: '6', placeholder: '••••', 'aria-describedby': 'giris-hata' });
@@ -165,7 +165,7 @@
       const sinifSayi = parseInt(String(ogr.sinif || '').replace(/\D/g, ''), 10);
       Oturum.kullaniciYaz({ no: String(ogr.no), ad: ogr.ad || '', sinif: isNaN(sinifSayi) ? '' : String(sinifSayi), sube: ogr.sube || '', kademe: sinifSayi >= 9 ? 'lise' : sinifSayi >= 5 ? 'ortaokul' : '' });
       MI.uygulama && MI.uygulama.menuGuncelle();
-      girisYapildi(kok, Oturum.kullanici());
+      yonlendir('#/planim');
     }
 
     MI.temizle(kok).append(el('div', { class: 'sayfa dar' }, form));
